@@ -1,25 +1,31 @@
-🌅 Morning Briefing - Saturday, 28th November 2026
+🌅 Morning Briefing - Sunday, 29th November 2026
 
 ## Weather & Conditions (Islington)
 
-🌡️ Current: 7°C | High today: 10°C
-🌧️ Rain: ☀️ No umbrella needed
-🌅 Sunrise: 07:39 | 🌇 Sunset: 15:56
-🌊 Tides: High 03:56 (6.69mm), Low 10:46 (0.5mm)
+🌡️ Current: 10°C | High today: 11°C
+🌧️ Rain: 🌂 Take umbrella - rain likely
+   Peak rain: 3AM (82%)
+🌅 Sunrise: 07:40 | 🌇 Sunset: 15:56
+🌊 Tides: High 04:44 (6.53mm), Low 11:30 (0.53mm)
 
 ## News Highlights
 
-- [Two staff killed in Israeli strike on Gaza medical clinic, MSF says](https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss) - BBC World (5 hours ago)
-- [Eight killed in Peruvian military helicopter crash](https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss) - BBC World (11 hours ago)
-- [Millions lose access to benefits and pensions services after 'cyber incident'](https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o?at_medium=RSS&at_campaign=rss) - BBC Politics (19 hours ago)
-- [Weary of war but with no sign of backing down, Kyiv faces another punishing winter](https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss) - BBC World (21 hours ago)
-- [Zelensky criticises 'strange' Trump-Putin friendship in BBC interview](https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss) - BBC World (21 hours ago)
-- [Ex-council leader jailed for fraud and tax evasion](https://www.bbc.co.uk/news/articles/cmkgdjyd5j98o?at_medium=RSS&at_campaign=rss) - BBC Politics (22 hours ago)
-- [Tory candidates must sign pledge to scrap net-zero targets, says Badenoch](https://www.bbc.co.uk/news/articles/cmwy95295835o?at_medium=RSS&at_campaign=rss) - BBC Politics (23 hours ago)
-- [Reform politician seeks legal action over Senedd ban](https://www.bbc.co.uk/news/videos/cm8680n2x405o?at_medium=RSS&at_campaign=rss) - BBC Politics (23 hours ago)
+- [No10 shelves immediate plans to strip Lord Mandelson of his peerage](https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss) - BBC Politics (just now)
+- [Switzerland votes to ease strict arms export rules](https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss) - BBC World (1 hour ago)
+- [Education secretary says curriculum shake-up will help teenagers 'find their passion'](https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss) - BBC Politics (2 hours ago)
+- [Bondi Beach shooting hero awarded top bravery honour in Australia](https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss) - BBC World (10 hours ago)
+- ['They just kept killing': Ex-president's murder trial to re-open memories of violent drug war](https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss) - BBC World (16 hours ago)
+- [Costa Rica bars UN Special Rapporteur from entering country for award](https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss) - BBC World (18 hours ago)
+- [Dozens killed in Myanmar military strikes on wedding venue and school](https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss) - BBC World (23 hours ago)
+- [Burnham's No 10 influencer row shows reach matters - but so does scrutiny](https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss) - BBC Politics (23 hours ago)
 
 ## New Content (48h)
+### 📺 YouTube:
+
+- **AlecSteele**: [Too Small](https://www.youtube.com/watch?v=4AzrjnAO9QA) (19 hours ago)
+
 ### 📝 Articles:
 
-- **Simon Willison**: [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/) (15 hours ago)
-- **Simon Willison**: [datasette-mcp 0.4](https://simonwillison.net/2026/Nov/27/datasette-mcp/) (yesterday)
+- **Simon Willison**: [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) (22 hours ago)
+- **Simon Willison**: [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/) (yesterday)
+- **Simon Willison**: [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/) (yesterday)
