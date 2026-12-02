@@ -1,34 +1,34 @@
-🌅 Morning Briefing - Monday, 30th November 2026
+🌅 Morning Briefing - Wednesday, 2nd December 2026
 
 ## Weather & Conditions (Islington)
 
-🌡️ Current: 11°C | High today: 13°C
+🌡️ Current: 13°C | High today: 13°C
 🌧️ Rain: ☀️ No umbrella needed
-🌅 Sunrise: 07:42 | 🌇 Sunset: 15:55
-🌊 Tides: High 05:34 (6.36mm), Low 12:16 (0.62mm)
-
-## Markets
-
-Bitcoin: $58,044 (-3.9% 24h)
+🌅 Sunrise: 07:45 | 🌇 Sunset: 15:54
+🌊 Tides: High 07:33 (6.15mm), Low 01:19 (1.53mm)
 
 ## News Highlights
 
-- [Burnham warns AI reaching a 'tipping point' as he calls for new safeguards](https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
-- [Nick Eardley: Burnham wants to lead on AI security - but agreement won't be easy](https://www.bbc.co.uk/news/articles/c8n501602qwzo?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
-- [New curriculum will prepare 'children for the future', minister tells MPs](https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
-- [Chancellor to advise households to consider fixing energy prices ahead of January increase](https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss) - BBC Politics (4 hours ago)
-- [Army's Ajax armoured vehicle programme costs to rise to more than £8bn](https://www.bbc.co.uk/news/articles/cmvg2wrjxd1qo?at_medium=RSS&at_campaign=rss) - BBC Politics (5 hours ago)
-- [PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film](https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss) - BBC Politics (5 hours ago)
-- [Ukraine curbing of news reports on Russian strikes criticised by press freedom group](https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss) - BBC World (5 hours ago)
-- ['A new beginning': Sánchez resigns as Socialist Party leader](https://www.bbc.co.uk/news/videos/cqdj1rz8pr2mo?at_medium=RSS&at_campaign=rss) - BBC Politics (7 hours ago)
+- [Ministers consider tougher rules to remove eating disorder posts](https://www.bbc.co.uk/news/articles/ckg5rmydde2zo?at_medium=RSS&at_campaign=rss) - BBC Politics (8 hours ago)
+- [Welsh government accused of undermining UK-Israel relationship over arms restrictions](https://www.bbc.co.uk/news/articles/cw808xlmz5e7o?at_medium=RSS&at_campaign=rss) - BBC Politics (8 hours ago)
+- [UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict](https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss) - BBC World (9 hours ago)
+- [UK ambassador's residence in Kyiv hit by shrapnel in Russian attack](https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss) - BBC Politics (10 hours ago)
+- [Below-inflation public sector pay would be a 'disgrace', union says](https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss) - BBC Politics (10 hours ago)
+- [PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers](https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss) - BBC Politics (11 hours ago)
+- [Russia strikes key Ukrainian bridge in major daytime attack](https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss) - BBC World (11 hours ago)
+- ['People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso](https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss) - BBC World (12 hours ago)
 
 ## New Content (48h)
 ### 📺 YouTube:
 
-- **AlecSteele**: [More Big](https://www.youtube.com/watch?v=zR1NkhPBswo) (22 hours ago)
-- **AlecSteele**: [Too Small](https://www.youtube.com/watch?v=4AzrjnAO9QA) (yesterday)
+- **t3dotgg**: [So about Antigravity...](https://www.youtube.com/watch?v=jI25v3pp5aY) (6 hours ago)
 
 ### 📝 Articles:
 
-- **Simon Willison**: [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/) (19 hours ago)
-- **Simon Willison**: [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/) (21 hours ago)
+- **Simon Willison**: [Large CSV imports in Datasette (Datasette Advent Day 1)](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/) (3 hours ago)
+- **Simon Willison**: [datasette 1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2/) (4 hours ago)
+- **Simon Willison**: [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/) (5 hours ago)
+- **Simon Willison**: [AT Protocol: The Spaces Public Beta is Now Live](https://simonwillison.net/2026/Dec/1/at-protocol-spaces/) (6 hours ago)
+- **Simon Willison**: [Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/) (11 hours ago)
+- **Simon Willison**: [datasette 1.0a45](https://simonwillison.net/2026/Dec/1/datasette/) (yesterday)
+- **Simon Willison**: [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/) (yesterday)
