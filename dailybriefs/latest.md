@@ -1,34 +1,40 @@
-🌅 Morning Briefing - Wednesday, 2nd December 2026
+🌅 Morning Briefing - Thursday, 3rd December 2026
 
 ## Weather & Conditions (Islington)
 
-🌡️ Current: 13°C | High today: 13°C
-🌧️ Rain: ☀️ No umbrella needed
-🌅 Sunrise: 07:45 | 🌇 Sunset: 15:54
-🌊 Tides: High 07:33 (6.15mm), Low 01:19 (1.53mm)
+🌡️ Current: 9°C | High today: 11°C
+🌧️ Rain: 🌂 Take umbrella - rain likely
+   Peak rain: 12AM (90%)
+🌅 Sunrise: 07:46 | 🌇 Sunset: 15:53
+🌊 Tides: High 08:40 (6.16mm), Low 02:25 (1.6mm)
+
+## Markets
+
+Bitcoin: $56,244 (-6.6% 24h)
 
 ## News Highlights
 
-- [Ministers consider tougher rules to remove eating disorder posts](https://www.bbc.co.uk/news/articles/ckg5rmydde2zo?at_medium=RSS&at_campaign=rss) - BBC Politics (8 hours ago)
-- [Welsh government accused of undermining UK-Israel relationship over arms restrictions](https://www.bbc.co.uk/news/articles/cw808xlmz5e7o?at_medium=RSS&at_campaign=rss) - BBC Politics (8 hours ago)
-- [UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict](https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss) - BBC World (9 hours ago)
-- [UK ambassador's residence in Kyiv hit by shrapnel in Russian attack](https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss) - BBC Politics (10 hours ago)
-- [Below-inflation public sector pay would be a 'disgrace', union says](https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss) - BBC Politics (10 hours ago)
-- [PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers](https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss) - BBC Politics (11 hours ago)
-- [Russia strikes key Ukrainian bridge in major daytime attack](https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss) - BBC World (11 hours ago)
-- ['People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso](https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss) - BBC World (12 hours ago)
+- [Five things that could shape this year's Scottish Budget](https://www.bbc.co.uk/news/articles/c6ly5z0xnz58o?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
+- [Former RAF base could house 1,700 asylum seekers](https://www.bbc.co.uk/news/articles/c9vg280el354o?at_medium=RSS&at_campaign=rss) - BBC Politics (2 hours ago)
+- [Mayor says naked image claims are 'utter nonsense'](https://www.bbc.co.uk/news/articles/cm62pd7108n2o?at_medium=RSS&at_campaign=rss) - BBC Politics (2 hours ago)
+- [Watch: Moment drone strike hits near Kyiv Opera House](https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss) - BBC World (3 hours ago)
+- [German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say](https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss) - BBC World (8 hours ago)
+- [Rubio warns Ukraine war risks spreading into other countries](https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss) - BBC World (8 hours ago)
+- [Decision on Rosebank oil field likely to be pushed into next year](https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss) - BBC Politics (9 hours ago)
+- [Government risks relationship with military unless it 'has the back' of NI veterans - ex-Army chief](https://www.bbc.co.uk/news/articles/c9143vyyyye7o?at_medium=RSS&at_campaign=rss) - BBC Politics (10 hours ago)
 
 ## New Content (48h)
 ### 📺 YouTube:
 
-- **t3dotgg**: [So about Antigravity...](https://www.youtube.com/watch?v=jI25v3pp5aY) (6 hours ago)
+- **t3dotgg**: [So about Antigravity...](https://www.youtube.com/watch?v=jI25v3pp5aY) (yesterday)
 
 ### 📝 Articles:
 
-- **Simon Willison**: [Large CSV imports in Datasette (Datasette Advent Day 1)](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/) (3 hours ago)
-- **Simon Willison**: [datasette 1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2/) (4 hours ago)
-- **Simon Willison**: [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/) (5 hours ago)
-- **Simon Willison**: [AT Protocol: The Spaces Public Beta is Now Live](https://simonwillison.net/2026/Dec/1/at-protocol-spaces/) (6 hours ago)
-- **Simon Willison**: [Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/) (11 hours ago)
-- **Simon Willison**: [datasette 1.0a45](https://simonwillison.net/2026/Dec/1/datasette/) (yesterday)
-- **Simon Willison**: [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/) (yesterday)
+- **Simon Willison**: [Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/) (3 hours ago)
+- **Simon Willison**: [Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/) (8 hours ago)
+- **Simon Willison**: [datasette 1.0a47](https://simonwillison.net/2026/Dec/2/datasette/) (12 hours ago)
+- **Simon Willison**: [Large CSV imports in Datasette (Datasette Advent Day 1)](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/) (yesterday)
+- **Simon Willison**: [datasette 1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2/) (yesterday)
+- **Simon Willison**: [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/) (yesterday)
+- **Simon Willison**: [AT Protocol: The Spaces Public Beta is Now Live](https://simonwillison.net/2026/Dec/1/at-protocol-spaces/) (yesterday)
+- **Simon Willison**: [Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/) (yesterday)
