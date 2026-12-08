@@ -1,27 +1,33 @@
-🌅 Morning Briefing - Monday, 7th December 2026
+🌅 Morning Briefing - Tuesday, 8th December 2026
 
 ## Weather & Conditions (Islington)
 
-🌡️ Current: 8°C | High today: 9°C
+🌡️ Current: 9°C | High today: 10°C
 🌧️ Rain: ☀️ No umbrella needed
-🌅 Sunrise: 07:51 | 🌇 Sunset: 15:51
-🌊 Tides: High 00:14 (6.47mm), Low 06:41 (1.12mm)
+🌅 Sunrise: 07:52 | 🌇 Sunset: 15:51
+🌊 Tides: High 00:58 (6.53mm), Low 07:29 (0.97mm)
 
 ## News Highlights
 
-- [Peers reject call for Hillsborough Law duty of candour to cover MPs and Lords](https://www.bbc.co.uk/news/articles/cwe854ze5pgmo?at_medium=RSS&at_campaign=rss) - BBC Politics (2 hours ago)
-- [UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William](https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss) - BBC Politics (2 hours ago)
-- [Fighter jet downed near Hormuz was 'friendly fire' incident, US military says](https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss) - BBC World (9 hours ago)
-- [Hospitals given two years to eradicate corridor care](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss) - BBC Politics (11 hours ago)
-- [Warning ticket prices will rise if more budget airlines collapse](https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss) - BBC World (11 hours ago)
-- [New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show](https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss) - BBC World (19 hours ago)
-- [Criticism grows of potential BBC funding proposal as licence fee decision looms](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss) - BBC Politics (yesterday)
-- [Business secretary warns against laws to slow AI development](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss) - BBC Politics (yesterday)
+- [MPs set to vote on initial £3bn plan to revamp Parliament](https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
+- [World on borrowed time with AI safety, Microsoft warns](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss) - BBC World (1 hour ago)
+- [What we know about Burnham's meetings with Man City](https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
+- [Estonia questions whether Nato ready to fend off Russian threat by 2030](https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss) - BBC World (1 hour ago)
+- [Social media ban will be 'emergency brake' for online harm to children, government says](https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
+- [Far right takes power in German state for first time since World War Two](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss) - BBC World (2 hours ago)
+- [Household levy being considered for BBC funding, minister confirms](https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss) - BBC Politics (2 hours ago)
+- [Reform politician banned from Reddit](https://www.bbc.co.uk/news/videos/cqdj17mmy8l8o?at_medium=RSS&at_campaign=rss) - BBC Politics (2 hours ago)
 
 ## New Content (48h)
+### 📺 YouTube:
+
+- **colinfurze**: [Did you watch Scrapheap Challenge???](https://www.youtube.com/shorts/Xro230k-hQs) (2 hours ago)
+- **t3dotgg**: [Stop Trusting Gpt 6.2](https://www.youtube.com/watch?v=z2m8RI1upl4) (9 hours ago)
+
 ### 📝 Articles:
 
-- **Simon Willison**: [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) (14 hours ago)
-- **Simon Willison**: [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/) (22 hours ago)
-- **Simon Willison**: [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)](https://simonwillison.net/2026/Dec/5/datasette-agent/) (yesterday)
-- **Simon Willison**: [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/) (yesterday)
+- **Simon Willison**: [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/) (19 hours ago)
+- **Simon Willison**: [A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/) (21 hours ago)
+- **Simon Willison**: [datasette-llm 0.3a0](https://simonwillison.net/2026/Dec/7/datasette-llm-2/) (yesterday)
+- **Simon Willison**: [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) (yesterday)
+- **Simon Willison**: [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/) (yesterday)
