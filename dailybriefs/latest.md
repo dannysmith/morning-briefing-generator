@@ -1,33 +1,33 @@
-🌅 Morning Briefing - Saturday, 12th December 2026
+🌅 Morning Briefing - Sunday, 13th December 2026
 
 ## Weather & Conditions (Islington)
 
-🌡️ Current: 10°C | High today: 10°C
-🌧️ Rain: ☀️ No umbrella needed
-🌅 Sunrise: 07:56 | 🌇 Sunset: 15:51
-🌊 Tides: High 03:16 (6.58mm), Low 09:52 (0.9mm)
+🌡️ Current: 8°C | High today: 11°C
+🌧️ Rain: 🌂 Take umbrella - rain likely
+   Peak rain: 2AM (100%)
+🌅 Sunrise: 07:57 | 🌇 Sunset: 15:51
+🌊 Tides: High 03:49 (6.51mm), Low 10:23 (0.91mm)
 
 ## News Highlights
 
-- [BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding](https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss) - BBC Politics (4 hours ago)
+- [Merit in BBC being funded by everyone but council tax idea not 'great', director general says](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss) - BBC Politics (just now)
+- [Burnham won't walk out if Putin joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss) - BBC Politics (just now)
+- [Burnham rejects claims his Man City dealings look 'dodgy'](https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
+- [Burnham rejects claims his Man City dealings look 'dodgy'](https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
+- [Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss) - BBC World (1 hour ago)
+- [Ten-year plan will repair 'social vandalism' of austerity, says PM](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss) - BBC Politics (3 hours ago)
 - [Chris Mason: Burnham's Manchester City dealings are about much more than football](https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss) - BBC Politics (10 hours ago)
 - [Chris Mason: Burnham's Manchester City dealings are about much more than football](https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss) - BBC Politics (10 hours ago)
-- [Burnham releases list of 54 events showing dealings with Manchester City](https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss) - BBC Politics (14 hours ago)
-- [Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss) - BBC World (16 hours ago)
-- [Burnham insists 10-year-plan will show he can face up to decisions](https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss) - BBC Politics (16 hours ago)
-- [MP Sultana quits Your Party she founded with Corbyn](https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss) - BBC Politics (23 hours ago)
-- [Stray Kids say they feel really old after nine years in K-pop - despite all being under 30](https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss) - BBC World (23 hours ago)
 
 ## New Content (48h)
 ### 📺 YouTube:
 
-- **t3dotgg**: [holy sh*t, they're back](https://www.youtube.com/watch?v=yvVo3eq0UKE) (yesterday)
+- **colinfurze**: [Gift box better than the Gift!](https://www.youtube.com/shorts/UfSMCeGmS94) (6 hours ago)
 
 ### 📝 Articles:
 
-- **Simon Willison**: [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) (22 hours ago)
+- **Simon Willison**: [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) (just now)
+- **Simon Willison**: [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) (22 hours ago)
+- **Simon Willison**: [datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) (22 hours ago)
+- **Simon Willison**: [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) (yesterday)
 - **Simon Willison**: [GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/) (yesterday)
-- **Simon Willison**: [datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/) (yesterday)
-- **Simon Willison**: [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) (yesterday)
-- **Simon Willison**: [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) (yesterday)
-- **Simon Willison**: [sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils/) (yesterday)
