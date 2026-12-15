@@ -1,33 +1,38 @@
-🌅 Morning Briefing - Sunday, 13th December 2026
+🌅 Morning Briefing - Tuesday, 15th December 2026
 
 ## Weather & Conditions (Islington)
 
-🌡️ Current: 8°C | High today: 11°C
-🌧️ Rain: 🌂 Take umbrella - rain likely
-   Peak rain: 2AM (100%)
-🌅 Sunrise: 07:57 | 🌇 Sunset: 15:51
-🌊 Tides: High 03:49 (6.51mm), Low 10:23 (0.91mm)
+🌡️ Current: 13°C | High today: 14°C
+🌧️ Rain: ☀️ No umbrella needed
+🌅 Sunrise: 07:59 | 🌇 Sunset: 15:51
+🌊 Tides: High 04:58 (6.31mm), Low 11:26 (0.97mm)
+
+## Markets
+
+Bitcoin: $45,311 (-5.1% 24h)
 
 ## News Highlights
 
-- [Merit in BBC being funded by everyone but council tax idea not 'great', director general says](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss) - BBC Politics (just now)
-- [Burnham won't walk out if Putin joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss) - BBC Politics (just now)
-- [Burnham rejects claims his Man City dealings look 'dodgy'](https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
-- [Burnham rejects claims his Man City dealings look 'dodgy'](https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
-- [Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss) - BBC World (1 hour ago)
-- [Ten-year plan will repair 'social vandalism' of austerity, says PM](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss) - BBC Politics (3 hours ago)
-- [Chris Mason: Burnham's Manchester City dealings are about much more than football](https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss) - BBC Politics (10 hours ago)
-- [Chris Mason: Burnham's Manchester City dealings are about much more than football](https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss) - BBC Politics (10 hours ago)
+- [Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'](https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss) - BBC Politics (2 hours ago)
+- [Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'](https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss) - BBC World (2 hours ago)
+- [Equality body says it will not take action against Greens over 'Zionism is racism' motion](https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&at_campaign=rss) - BBC Politics (2 hours ago)
+- [Billionaire Warren Buffett leaves millions for longtime employees](https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss) - BBC World (3 hours ago)
+- [UK electric vehicle sales target to be cut by government](https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss) - BBC Politics (4 hours ago)
+- [Ex-MP's face 'turned evil' before alleged groping](https://www.bbc.co.uk/news/articles/cq1mdvkr0ekdo?at_medium=RSS&at_campaign=rss) - BBC Politics (7 hours ago)
+- [Some UK defence capabilities will soon be at lowest point, military chief warns](https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss) - BBC Politics (7 hours ago)
+- [Some UK defence capabilities will soon be at lowest point, military chief warns](https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss) - BBC World (7 hours ago)
 
 ## New Content (48h)
 ### 📺 YouTube:
 
-- **colinfurze**: [Gift box better than the Gift!](https://www.youtube.com/shorts/UfSMCeGmS94) (6 hours ago)
+- **AlecSteele**: [Therefractory Crackedimmediately](https://www.youtube.com/watch?v=prLrdbPYRpw) (4 hours ago)
+- **t3dotgg**: [Codex is so back (and I am too)](https://www.youtube.com/watch?v=DvNdeyHjQAs) (4 hours ago)
+- **colinfurze**: [Gift box better than the Gift!](https://www.youtube.com/shorts/UfSMCeGmS94) (yesterday)
 
 ### 📝 Articles:
 
-- **Simon Willison**: [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) (just now)
-- **Simon Willison**: [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) (22 hours ago)
-- **Simon Willison**: [datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) (22 hours ago)
-- **Simon Willison**: [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) (yesterday)
-- **Simon Willison**: [GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/) (yesterday)
+- **Simon Willison**: [Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/) (3 hours ago)
+- **Simon Willison**: [Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/) (3 hours ago)
+- **Simon Willison**: [sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/) (4 hours ago)
+- **Simon Willison**: [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) (yesterday)
+- **Simon Willison**: [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) (yesterday)
