@@ -1,43 +1,44 @@
-🌅 Morning Briefing - Wednesday, 16th December 2026
+🌅 Morning Briefing - Thursday, 17th December 2026
 
 ## Weather & Conditions (Islington)
 
-🌡️ Current: 10°C | High today: 13°C
-🌧️ Rain: ☀️ No umbrella needed
-🌅 Sunrise: 08:00 | 🌇 Sunset: 15:51
-🌊 Tides: High 05:36 (6.19mm), Low 11:58 (1.03mm)
+🌡️ Current: 10°C | High today: 10°C
+🌧️ Rain: 🌂 Take umbrella - rain likely
+   Peak rain: 12AM (65%)
+🌅 Sunrise: 08:01 | 🌇 Sunset: 15:51
+🌊 Tides: High 06:19 (6.07mm), Low 00:11 (1.52mm)
 
 ## Markets
 
-Bitcoin: $42,872 (-4.5% 24h)
+Bitcoin: $45,476 (+3.9% 24h)
 
 ## News Highlights
 
-- [Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss) - BBC World (just now)
-- [Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham](https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
-- [How much will the new BBC licence fee cost and who will pay?](https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
-- [Landlords who fail to fix properties face fast-track seizure](https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss) - BBC Politics (3 hours ago)
-- [US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap](https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss) - BBC World (3 hours ago)
-- [Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham](https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss) - BBC Politics (6 hours ago)
-- [Reform UK would abolish BBC licence fee, says Jenrick](https://www.bbc.co.uk/news/videos/c9zr5dx58e38o?at_medium=RSS&at_campaign=rss) - BBC Politics (6 hours ago)
-- [Burnham warns AI-led cyber attacks could target bank accounts](https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss) - BBC Politics (6 hours ago)
+- [At a glance: What's in Andy Burnham's 10-year plan?](https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss) - BBC Politics (just now)
+- [Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto](https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss) - BBC Politics (just now)
+- [Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto](https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss) - BBC Politics (just now)
+- [PM promises free bus fares for some teens as part of 10-year plan](https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
+- ['Council house building revolution': Burnham on new housing plan](https://www.bbc.co.uk/news/videos/c60744d77jmdo?at_medium=RSS&at_campaign=rss) - BBC Politics (1 hour ago)
+- [Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says](https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss) - BBC World (2 hours ago)
+- [Mitch McConnell portrait unveiled as veteran senator bows out of politics](https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss) - BBC World (3 hours ago)
+- [Burnham unveils 'plan to turn Britain around'](https://www.bbc.co.uk/news/videos/cm0jxx77jv70o?at_medium=RSS&at_campaign=rss) - BBC Politics (4 hours ago)
 
 ## New Content (48h)
 ### 📺 YouTube:
 
-- **t3dotgg**: [The Last Model Tier List of 2026 (I hope)](https://www.youtube.com/watch?v=B8VvqTBBnYE) (4 hours ago)
-- **t3dotgg**: [Talking To Models Shouldn't Suck](https://www.youtube.com/shorts/F-gYdGez1_M) (yesterday)
-- **t3dotgg**: [This Might Change Computers Forever](https://www.youtube.com/watch?v=UJMrCTgJi0I) (yesterday)
-- **AlecSteele**: [Therefractory Crackedimmediately](https://www.youtube.com/watch?v=prLrdbPYRpw) (yesterday)
+- **t3dotgg**: [My New Favorite Skill Is Effortless](https://www.youtube.com/watch?v=oOSVfJ3PUIs) (just now)
+- **t3dotgg**: [Neon's Performance Fixes Are Insane](https://www.youtube.com/shorts/jSa7wTzZ1Pg) (10 hours ago)
+- **t3dotgg**: [The Last Model Tier List of 2026 (I hope)](https://www.youtube.com/watch?v=B8VvqTBBnYE) (yesterday)
 
 ### 📝 Articles:
 
-- **Simon Willison**: [datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/) (12 hours ago)
-- **Simon Willison**: [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) (17 hours ago)
-- **Simon Willison**: [datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/) (18 hours ago)
-- **Simon Willison**: [datasette-agent-sandbox 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/) (18 hours ago)
-- **Simon Willison**: [datasette-secrets 0.3a1](https://simonwillison.net/2026/Dec/15/datasette-secrets/) (19 hours ago)
+- **Simon Willison**: [Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/) (13 hours ago)
+- **Simon Willison**: [datasette-enrichments 0.7a0](https://simonwillison.net/2026/Dec/16/datasette-enrichments/) (15 hours ago)
+- **Simon Willison**: [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/) (15 hours ago)
+- **Simon Willison**: [California Brown Pelican](https://simonwillison.net/2026/Dec/16/sighting-420517649/) (21 hours ago)
+- **Simon Willison**: [datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/) (yesterday)
+- **Simon Willison**: [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) (yesterday)
+- **Simon Willison**: [datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/) (yesterday)
+- **Simon Willison**: [datasette-agent-sandbox 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/) (yesterday)
+- **Simon Willison**: [datasette-secrets 0.3a1](https://simonwillison.net/2026/Dec/15/datasette-secrets/) (yesterday)
 - **Simon Willison**: [Ask HN: How do I stop getting dumber](https://simonwillison.net/2026/Dec/15/hn-50906511/) (yesterday)
-- **Simon Willison**: [Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/) (yesterday)
-- **Simon Willison**: [Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/) (yesterday)
-- **Simon Willison**: [sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/) (yesterday)
