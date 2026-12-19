@@ -1,8 +1,8 @@
 import { config, type YouTubeChannel } from '../config.ts'
 import { cleanText, firstLine, unlessInjection } from '../utils/clean.ts'
 import { fetchText } from '../utils/fetch.ts'
-import { gather, parseFeed, publishedAt, type Gathered } from '../utils/feed.ts'
-import { isWithinHours } from '../utils/time.ts'
+import { gather, recentItems, type Gathered } from '../utils/feed.ts'
+import { newestFirst } from '../utils/time.ts'
 
 export type Video = { channel: string; title: string; published: Date; link: string; summary: string }
 
@@ -15,25 +15,22 @@ export async function fetchVideos(now: Date): Promise<Gathered<Video>> {
       now,
     ),
   )
-  gathered.items.sort((a, b) => b.published.getTime() - a.published.getTime())
+  gathered.items.sort(newestFirst)
   return gathered
 }
 
-/** A channel feed's videos from within the YouTube window, without Shorts. */
+/** A channel feed's videos from within the YouTube window, without Shorts. Links are built from the video ID. */
 export async function parseVideos(xml: string, channel: YouTubeChannel, now: Date): Promise<Video[]> {
-  const videos: Video[] = []
-  for (const item of await parseFeed(xml)) {
-    const published = publishedAt(item)
-    if (!published || !isWithinHours(published, config.windowHours.youtube, now)) continue
-    if (item.link?.includes('/shorts/') || !/^[\w-]{11}$/.test(item.videoId ?? '')) continue
-
-    videos.push({
-      channel: channel.name,
-      title: cleanText(item.title, 150),
-      published,
-      link: `https://www.youtube.com/watch?v=${item.videoId}`,
-      summary: unlessInjection(firstLine(item.mediaGroup?.['media:description']?.[0], 200), channel.name),
-    })
-  }
-  return videos
+  return (await recentItems(xml, config.windowHours.youtube, now)).flatMap(({ item, published }) => {
+    if (item.link?.includes('/shorts/') || !/^[\w-]{11}$/.test(item.videoId ?? '')) return []
+    return [
+      {
+        channel: channel.name,
+        title: cleanText(item.title, 150),
+        published,
+        link: `https://www.youtube.com/watch?v=${item.videoId}`,
+        summary: unlessInjection(firstLine(item.mediaGroup?.['media:description']?.[0], 200), channel.name),
+      },
+    ]
+  })
 }

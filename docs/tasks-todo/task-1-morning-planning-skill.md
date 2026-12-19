@@ -133,6 +133,12 @@ Built 19 Dec, not yet committed. 19 tests pass, the type check is clean, and a l
 - [x] News ranking. There's no BBC "most read" feed (404), but the main top-stories feed (`feeds.bbci.co.uk/news/rss.xml`) is in front-page order. The section now lists the front page in that order with descriptions, then other UK, World and Technology headlines, newest first, as titles only.
 - [x] Techmeme ranking. The RSS feed has no ranking, so the generator reads the homepage's Top News section instead: the top 10 in Techmeme's order, each with its credit and the number of other outlets covering it ("More:"). Links are Techmeme permalinks.
 - [x] The papers. The BBC publishes "The Papers", a daily review of the national front pages, on its own topic feed (`feeds.bbci.co.uk/news/topics/cpml2v678pxt/rss.xml`). It's first published around 01:00 and updated by about 06:30, so the 04:47 run catches it. The generator takes the latest one from the last 24h and pulls the article's paragraphs (up to 3,000 chars) into its own section at the top of the news. The Bluesky account tomorrowspapersuk reposts the same review, which makes it a backup if the BBC feed ever lags.
+- [x] Techmeme cut to its top five stories. The BBC keeps its 24-hour window, and the skill picks what matters.
+- [x] Clean-up pass:
+  - oxlint and oxfmt, as in Danny's other Bun projects (no semicolons, single quotes, 120 columns). `bun run check` runs the type check, lint, format check and tests.
+  - Shared helpers for the repeated logic: `recentItems` (parse a feed and keep what's inside the window) and `newestFirst`.
+  - Removed the casts: `summary` is now on the feed item type, `errorMessage()` replaces `(reason as Error).message`, the entry point has no tuple cast, and the config uses `satisfies` instead of `as`.
+  - Dropped the dead iTunes fields.
 - [x] Better Bluesky buzz. Each topic now takes any mix of feeds, lists and search terms. AI reads Danny's own AI list, WebDev and CSS uses search (css, webdev, "web dev"), and atproto reads mackuba.eu's atproto feed. Only top-level posts count, with at least 5 likes. Feeds and lists are read 50 posts a page, up to 12 pages. Research, 19 Dec:
   - Danny is `danny.is` (`did:plc:aes3lokiqtv63fk62nwnjeuf`). He follows 835 accounts and owns two curated lists: "AI" (4 people) and "MilTwitter" (27).
   - Lists he's an item on, found with Constellation backlinks: "Software Talkers" (158, by brittanyellich.com) and "AtmosphereConf 2027" (320 attendees). The rest are a 22k-person general list, moderation lists and deleted lists.
@@ -188,6 +194,7 @@ Built 19 Dec, not yet committed. 19 tests pass, the type check is clean, and a l
 - [ ] Security review across both repos:
   - basic practices: secrets, tokens, the Action's permissions, dependencies
   - prompt injection and data exfiltration: what untrusted text reaches Claude, what private data sits alongside it, and every route out (curl, web fetch, connector writes)
+  - supply chain: pin the Action's third-party actions to commit SHAs, and consider `minimumReleaseAge` in `bunfig.toml` (as in astro-editor-plus)
   - claude.ai chats have `GH_TOKEN` and `GITHUB_TOKEN` in their environment, and curl can reach GitHub's hosts. Check what that token can do, and whether text injected into the briefing could use it to push data out (a gist or an issue, say).
 - [ ] Efficiency review of the generator by a subagent: quick, for low-hanging fruit only.
 - [ ] Fix what the reviews find.

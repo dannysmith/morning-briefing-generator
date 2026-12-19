@@ -93,7 +93,7 @@ export const config = {
       'WebDev and CSS': [{ search: 'css' }, { search: 'webdev' }, { search: '"web dev"' }],
       // mackuba.eu's atproto feed.
       'atproto and Bluesky': [{ feed: 'at://did:plc:oio4hkxaop4ao4wz2pp3f4cr/app.bsky.feed.generator/atproto' }],
-    } as Record<string, BlueskySource[]>,
+    } satisfies Record<string, BlueskySource[]>,
     postsPerTopic: 8,
     minLikes: 5,
     /** At most this many pages of 50 posts from each feed or list, newest first. */

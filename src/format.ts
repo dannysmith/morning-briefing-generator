@@ -8,6 +8,7 @@ import type { Tide } from './fetchers/tides.ts'
 import type { Weather } from './fetchers/weather.ts'
 import type { Video } from './fetchers/youtube.ts'
 import type { Gathered } from './utils/feed.ts'
+import { errorMessage } from './utils/fetch.ts'
 import { londonDate, londonDay, londonTime } from './utils/time.ts'
 
 /** Everything the generator fetched. A section that failed outright is a rejected result. */
@@ -63,8 +64,7 @@ export function formatBriefing(briefing: Briefing): string {
 
 /** A `##` section, or a line saying why it's unavailable. */
 function section<T>(title: string, result: PromiseSettledResult<T>, render: (value: T) => string[]): string {
-  const body =
-    result.status === 'fulfilled' ? render(result.value) : [`Unavailable: ${(result.reason as Error).message}`]
+  const body = result.status === 'fulfilled' ? render(result.value) : [`Unavailable: ${errorMessage(result.reason)}`]
   return [`## ${title}`, '', ...body, ''].join('\n')
 }
 

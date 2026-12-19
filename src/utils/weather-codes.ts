@@ -1,4 +1,5 @@
-export const weatherCodes: Record<number, string> = {
+/** WMO weather interpretation codes, as Open-Meteo uses them. */
+const weatherCodes: Record<number, string> = {
   0: 'Clear sky',
   1: 'Mainly clear',
   2: 'Partly cloudy',
@@ -30,5 +31,5 @@ export const weatherCodes: Record<number, string> = {
 }
 
 export function getWeatherDescription(code: number): string {
-  return weatherCodes[code] || `Unknown weather (${code})`
+  return weatherCodes[code] ?? `Unknown weather (${code})`
 }

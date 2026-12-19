@@ -13,7 +13,8 @@ import { fetchEpisodes } from './fetchers/podcasts.ts'
 import { fetchTides } from './fetchers/tides.ts'
 import { fetchWeather } from './fetchers/weather.ts'
 import { fetchVideos } from './fetchers/youtube.ts'
-import { formatBriefing, type Briefing } from './format.ts'
+import { formatBriefing } from './format.ts'
+import { errorMessage } from './utils/fetch.ts'
 import { londonDate } from './utils/time.ts'
 
 const now = new Date()
@@ -29,33 +30,17 @@ const [weather, tides, bitcoin, papers, bbc, techmeme, posts, videos, episodes, 
   fetchEpisodes(now),
   fetchBuzz(now),
 ])
-const briefing: Briefing = {
-  generated: now,
-  weather,
-  tides,
-  bitcoin,
-  papers,
-  bbc,
-  techmeme,
-  posts,
-  videos,
-  episodes,
-  buzz,
-}
+const sections = { weather, tides, bitcoin, papers, bbc, techmeme, posts, videos, episodes, buzz }
 
-const sections = Object.entries(briefing).filter(([name]) => name !== 'generated') as [
-  string,
-  PromiseSettledResult<unknown>,
-][]
-for (const [name, result] of sections) {
-  console.log(`${name}: ${result.status === 'fulfilled' ? 'ok' : `failed (${(result.reason as Error).message})`}`)
+for (const [name, result] of Object.entries(sections)) {
+  console.log(`${name}: ${result.status === 'fulfilled' ? 'ok' : `failed (${errorMessage(result.reason)})`}`)
 }
-if (sections.every(([, result]) => result.status === 'rejected')) {
+if (Object.values(sections).every((result) => result.status === 'rejected')) {
   console.error("Every section failed, so the briefing wasn't written.")
   process.exit(1)
 }
 
-const markdown = formatBriefing(briefing)
+const markdown = formatBriefing({ generated: now, ...sections })
 mkdirSync('dailybriefs', { recursive: true })
 writeFileSync(`dailybriefs/${londonDate(now)}.md`, markdown)
 writeFileSync('dailybriefs/latest.md', markdown)

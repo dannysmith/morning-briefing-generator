@@ -2,7 +2,7 @@ import { config, type Podcast } from '../config.ts'
 import { cleanText, unlessInjection } from '../utils/clean.ts'
 import { fetchJson } from '../utils/fetch.ts'
 import { gather, type Gathered } from '../utils/feed.ts'
-import { isWithinHours } from '../utils/time.ts'
+import { isWithinHours, newestFirst } from '../utils/time.ts'
 
 /** An episode. There's no link: Danny listens in his podcast app, and it keeps third-party links out. */
 export type Episode = { show: string; title: string; published: Date; duration: string; summary: string }
@@ -31,7 +31,7 @@ export async function fetchEpisodes(now: Date): Promise<Gathered<Episode>> {
     const { results } = await fetchJson<{ results: AppleResult[] }>(`https://itunes.apple.com/lookup?${params}`)
     return parseEpisodes(results, podcast, now)
   })
-  gathered.items.sort((a, b) => b.published.getTime() - a.published.getTime())
+  gathered.items.sort(newestFirst)
   return gathered
 }
 

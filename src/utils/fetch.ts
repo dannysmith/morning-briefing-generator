@@ -14,3 +14,8 @@ export async function fetchText(url: string): Promise<string> {
 export async function fetchJson<T>(url: string): Promise<T> {
   return (await (await fetchOk(url)).json()) as T
 }
+
+/** The message from a failed fetch or parse, whatever was thrown. */
+export function errorMessage(reason: unknown): string {
+  return reason instanceof Error ? reason.message : String(reason)
+}

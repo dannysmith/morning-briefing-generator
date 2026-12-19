@@ -42,8 +42,13 @@ export function londonDay(date: Date): string {
   return `${weekday} ${day} ${month} ${year}`
 }
 
-/** Whether `date` is within the `hours` before `now`. Dates in the future don't count. */
+/** Whether `date` is within the `hours` before `now`. Future and invalid dates don't count. */
 export function isWithinHours(date: Date, hours: number, now: Date): boolean {
   const age = now.getTime() - date.getTime()
   return age >= 0 && age <= hours * 3_600_000
+}
+
+/** Sorts items newest first: `items.sort(newestFirst)`. */
+export function newestFirst(a: { published: Date }, b: { published: Date }): number {
+  return b.published.getTime() - a.published.getTime()
 }

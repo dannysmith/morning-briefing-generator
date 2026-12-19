@@ -1,8 +1,8 @@
 import { config } from '../config.ts'
 import { cleanText, linkOn, unlessInjection } from '../utils/clean.ts'
 import { fetchText } from '../utils/fetch.ts'
-import { gather, parseFeed, publishedAt, type FeedItem } from '../utils/feed.ts'
-import { isWithinHours } from '../utils/time.ts'
+import { gather, recentItems } from '../utils/feed.ts'
+import { newestFirst } from '../utils/time.ts'
 
 /** A BBC headline. `section` is the feed it came from: "Front page", "UK", "World" or "Technology". */
 export type Headline = { section: string; title: string; published: Date; link: string; summary: string }
@@ -27,7 +27,7 @@ export async function fetchBbc(now: Date): Promise<BbcNews> {
     ...Object.entries(config.bbc.sections).map(([name, feed]) => ({ name, feed })),
   ]
   const { items, failed } = await gather(sources, async ({ name, feed }) =>
-    (await recentItems(await fetchText(feed), config.windowHours.news, now)).flatMap(([item, published]) => {
+    (await recentItems(await fetchText(feed), config.windowHours.news, now)).flatMap(({ item, published }) => {
       const link = linkOn(item.link, 'bbc.co.uk') ?? linkOn(item.link, 'bbc.com')
       // The front-page feed includes sport, iPlayer and the like; keep news only.
       if (!link || !new URL(link).pathname.startsWith('/news/')) return []
@@ -36,27 +36,27 @@ export async function fetchBbc(now: Date): Promise<BbcNews> {
     }),
   )
 
+  // A story can be in several feeds, sometimes under a slightly different link, so match on
+  // either the link or the title.
   const frontPage = items.filter((headline) => headline.section === 'Front page')
   const seen = new Set(frontPage.flatMap(({ link, title }) => [link, title]))
-  const others = items
-    .filter((headline) => headline.section !== 'Front page')
-    .sort((a, b) => b.published.getTime() - a.published.getTime())
-    .filter(({ link, title }) => {
-      const repeat = seen.has(link) || seen.has(title)
-      seen.add(link).add(title)
-      return !repeat
-    })
+  const others: Headline[] = []
+  for (const headline of items.filter(({ section }) => section !== 'Front page').sort(newestFirst)) {
+    if (seen.has(headline.link) || seen.has(headline.title)) continue
+    seen.add(headline.link).add(headline.title)
+    others.push(headline)
+  }
   return { frontPage, others, failed }
 }
 
 /** Today's newspaper review from the BBC, or undefined if there isn't one in the window yet. */
 export async function fetchPapers(now: Date): Promise<Papers | undefined> {
   const [latest] = await recentItems(await fetchText(config.bbc.papers), config.windowHours.papers, now)
-  const link = latest && linkOn(latest[0].link, 'bbc.co.uk')
+  const link = latest && linkOn(latest.item.link, 'bbc.co.uk')
   if (!link) return undefined
   return {
-    title: cleanText(latest[0].title, 150),
-    published: latest[1],
+    title: cleanText(latest.item.title, 150),
+    published: latest.published,
     link,
     paragraphs: articleParagraphs(await fetchText(link)).map((paragraph) => unlessInjection(paragraph, 'BBC papers')),
   }
@@ -114,12 +114,4 @@ export function parseTechmeme(html: string): TechStory[] {
         },
       ]
     })
-}
-
-/** The feed's items from within the last `hours`, in feed order, with their publication times. */
-async function recentItems(xml: string, hours: number, now: Date): Promise<[FeedItem, Date][]> {
-  return (await parseFeed(xml)).flatMap((item) => {
-    const published = publishedAt(item)
-    return published && isWithinHours(published, hours, now) ? [[item, published] as [FeedItem, Date]] : []
-  })
 }
