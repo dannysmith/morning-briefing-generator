@@ -23,8 +23,8 @@ Both reviews were done on 19 Dec by fresh subagents, and their main claims were 
 
 ### Danny
 
-- [ ] Block the Google Calendar connector's write tools on claude.ai (create, update, delete and respond), because an invite can email text to anyone.
-- [ ] Re-upload `dist/morning-planning.zip`: the skill's rules changed after the security review.
+- [x] The Google Calendar connector's write tools need approval on claude.ai, because an invite can email text to anyone.
+- [x] Re-upload `dist/morning-planning.zip` after the security review.
 - [ ] Try the skill for real in a morning, on claude.ai and in voice mode. Does it trigger without being named? How long before it starts talking? Is the voice briefing really about a minute? Then fix what's rough.
 - [ ] Delete the `#test` entries from the 17 and 18 Dec notes. The skill reads them as real plans.
 - [ ] Then move this doc to `docs/tasks-done/`.
