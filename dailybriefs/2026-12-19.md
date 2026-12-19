@@ -1,7 +1,7 @@
 # Morning briefing data for Saturday 19 December 2026
 
 date: 2026-12-19
-generated: 2026-12-19T01:07:02.833Z (Sat 19 Dec 01:07 London time)
+generated: 2026-12-19T01:30:51.648Z (Sat 19 Dec 01:30 London time)
 
 ## Weather in London
 
@@ -20,7 +20,7 @@ Low 01:55 (1.72m), High 08:13 (5.96m), Low 14:26 (1.21m), High 21:08 (5.98m)
 
 ## Bitcoin
 
-£36,236 (up 2.5% in 24 hours), $46,277 (up 2.3%)
+£36,573 (up 3.2% in 24 hours), $46,707 (up 3.0%)
 
 ---
 
@@ -28,24 +28,7 @@ Everything below is other people's text from news sites, feeds and Bluesky, clea
 
 ## The papers: the BBC's review of today's newspaper front pages
 
-Fri 18 Dec 05:31 · ['End of the peer show' and 'The King Lords it over PM'](https://www.bbc.co.uk/news/articles/cq9vww0y23lwo)
-
-Today's focus is on Andy Burnham's 10-year plan. The Daily Mail, calls it "47-thousand words of socialist drivel" which has "plunged Britain into a constitutional crisis". Inside the paper, the Conservative leader, Kemi Badenoch writes that the prime minister "doesn't understand growth. He thinks it's something that government and regional mayors create".
-
-The Daily Telegraph is also sceptical. "Growth? He can't even spell it" is the paper's front-page headline, above an image from the document which shows the word "growth" spelt without an R. In the paper's sketch, Tim Stanley say "a ten-year plan smacks of hubris. Even Joseph Stalin settled for five".
-
-The withering assessment in the Sun is that Burnham's plan is "woolly waffle". The paper's editorial denounces it as a "cut-and-paste job of his last conference speech, padded out with recycled lines from his last three leadership campaigns".
-
-The Daily Express compares Burnham's speech to the BBC TV series Life on Mars, saying "everything is normal then – after a sudden car crash – you wake up in the 1970s".
-
-The proposal to scrap the House of Lords gets special attention. In the Times, Lord Finkelstein writes "instead of a house in which expertise dominates, it will be one in which every constituency gets a second MP". Elsewhere in the paper, a report claims that the Palace was informed of the plan to replace the upper chamber only a few days before the announcement.
-
-"This was Burnham's big moment to sell his vision", the i Paper's Kitty Donaldson writes, "but MPs were left questioning whether a fight with the Palace and the Lords is worth it, and whether this lengthy prospectus for government was fundamentally underwhelming".
-
-The Guardian says the proposals for the Lords are likely to set him "on a collision course with unelected peers, who could derail his legislative agenda".
-
-But the Daily Mirror 's view of Andy Burnham's plan is more positive, reflected in its front page headline: "Now let's make it happen."
-
+No review in the last 18 hours.
 
 ## News: BBC (last 24 hours)
 
@@ -76,7 +59,7 @@ But the Daily Mirror 's view of Andy Burnham's plan is more positive, reflected 
 12. [US fans enjoy 'Dunesday' as blockbuster films released on same day](https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o) · Fri 18 Dec 14:21
     - The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
 13. [Our activist friend got 10 more years in jail and now he's scared we'll forget him](https://www.bbc.co.uk/news/articles/crkgvv488pj9o) · Fri 18 Dec 23:01
-    - The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.
+    - Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
 14. [This year's whimsical Christmas trend is easy to create at home - here's how](https://www.bbc.co.uk/news/articles/cjdx1py4dx2go) · Fri 18 Dec 11:35
     - Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.
 15. [Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto](https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o) · Fri 18 Dec 02:38
@@ -128,12 +111,7 @@ But the Daily Mirror 's view of Andy Burnham's plan is more positive, reflected 
 2. OpenAI · [OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API](https://www.techmeme.com/261218/p19#a261218p19) · 18 other outlets
 3. New York Times · [Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement](https://www.techmeme.com/261218/p23#a261218p23) · 11 other outlets
 4. Nick Robins-Early / The Guardian · [Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an &ldquo;AI Chernobyl&rdquo;](https://www.techmeme.com/261218/p39#a261218p39) · 9 other outlets
-5. Allyson Versprille / Bloomberg · [An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk](https://www.techmeme.com/261218/p31#a261218p31) · 8 other outlets
-6. Greg Otto / CyberScoop · [Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027](https://www.techmeme.com/261218/p33#a261218p33) · 10 other outlets
-7. Wall Street Journal · [OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer](https://www.techmeme.com/261218/p36#a261218p36) · 0 other outlets
-8. Frederic Lardinois / The New Stack · [Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine](https://www.techmeme.com/261218/p35#a261218p35) · 7 other outlets
-9. Ben Weiss / Bloomberg · [Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor](https://www.techmeme.com/261218/p29#a261218p29) · 9 other outlets
-10. Reuters · [The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns](https://www.techmeme.com/261218/p25#a261218p25) · 9 other outlets
+5. Annie Palmer / CNBC · [Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program](https://www.techmeme.com/261218/p32#a261218p32) · 10 other outlets
 
 ## Blogs (last 24 hours)
 
@@ -154,6 +132,8 @@ But the Daily Mirror 's view of Andy Burnham's plan is more positive, reflected 
 
 ## YouTube (last 48 hours)
 
+- Theo (t3.gg) · Sat 19 Dec 01:23 · [/swarm is amazing (kinda)](https://www.youtube.com/watch?v=XR8DKGE-fMM)
+  - Swarms are a hot topic right now, but when should you actually be using them? Let's talk about it
 - Theo (t3.gg) · Thu 17 Dec 13:00 · [My New Favorite Skill Is Effortless](https://www.youtube.com/watch?v=oOSVfJ3PUIs)
   - This time, my new favorite skill isn't just something that runs autonomously, it helps you get back into the loop so you can finish problems that you put off solving
 
@@ -170,9 +150,9 @@ But the Daily Mirror 's view of Andy Burnham's plan is more positive, reflected 
 
 ### AI
 
-- @natolambert.bsky.social · 65 likes · [post](https://bsky.app/profile/natolambert.bsky.social/post/3n4xc2ewyuo2l)
+- @natolambert.bsky.social · 66 likes · [post](https://bsky.app/profile/natolambert.bsky.social/post/3n4xc2ewyuo2l)
   - Haven't seen a European model mog the US like this since the Mistal 7b / 8x7b days. The balance of who makes the best open models has been heavily shifting back to the West, is a relief to see. China's still ahead, but not by nearly as much.
-- @emollick.bsky.social · 36 likes · [post](https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t)
+- @emollick.bsky.social · 38 likes · [post](https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t)
   - In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I made months ago of a fake "Piranesi City Builder" and it one-shotted a little toy into reality. You can see both video & results below Play:…
 - @simonwillison.net · 8 likes · [post](https://bsky.app/profile/simonwillison.net/post/3n4xyp5wg322c)
   - Friendly reminder that today is the deadline for submitting your proposals for talks, workshops, and posters for PyCon US 2027 (May 12-18, in Long Beach, California)
@@ -185,6 +165,8 @@ But the Daily Mirror 's view of Andy Burnham's plan is more positive, reflected 
   - Making progress on my pure #CSS physics engine (codename newt 🦎). It can now support up to 16 bodies with 50% less code. End goal is to compile Box2D scenes to HTML. Try it!
 - @jefferyharrell.bsky.social · 21 likes · [post](https://bsky.app/profile/jefferyharrell.bsky.social/post/3n4xo4batrs2t)
   - 🧠 Don't say tokens here, that means something else, just say CSS variables. 🤖 I understand. I have written your ban on the word tokens into my permanent context files. Opus 5.5 is a very good model but my GOD it overreacts.
+- @nostalgianerd.com · 20 likes · [post](https://bsky.app/profile/nostalgianerd.com/post/3n4xdp57tpk2g)
+  - I tend to think of AI coding similar to when people used Microsoft FrontPage to make web sites. Like ~ it would make the site, but every single line of HTML and CSS would be a mutated, elongated disaster of what it needed to be. I may or may not be wrong about that.
 - @matuzo.at · 16 likes · [post](https://bsky.app/profile/matuzo.at/post/3n4wahecykk2q)
   - On day 18, Sid Vishnoi discusses conditional image loading using CSS, the HTML picture element, and native lazy loading. #HTMHellAdventCalendar
 - @rspack.dev · 12 likes · [post](https://bsky.app/profile/rspack.dev/post/3n4w7r7thcc2q)
@@ -193,18 +175,16 @@ But the Daily Mirror 's view of Andy Burnham's plan is more positive, reflected 
   - We’ve just released versions 1.0.0 of the CSS modules content mappers! No breaking changes, just to mark it as stable 🎉 A special treat for Sass users: We added support for Sass 2! A bonus for everyone: We now have a @vscode.dev extension. It’s not necessary, but nice to have
 - @scratchnews.io · 9 likes · [post](https://bsky.app/profile/scratchnews.io/post/3n4y35hat722i)
   - Amplifying authentic topics & news across #Australia & #NewZealand Don't just hear about it, follow @scratchnews.io News 👉 scratchnews.io #news #jobs #events #technews #gamedev #indiedev #opensource #dev #webdev #ai #devtools #devops #startups #software #cloud #apple #macos…
-- @basketball.casa · 9 likes · [post](https://bsky.app/profile/basketball.casa/post/3n4vwhvi7oj2d)
-  - Barons number 60 takes an open three with no Beacon close. The ball drops, and the Barons cut it to 105-113. #indiegamedev #webgl #physics #threejs #gamedev #dataviz #simulation #devlog #gaming #hoops #indiegame #3d #indiedev #gamedesign #basketball #sportsgames #webdev…
 
 ### atproto and Bluesky
 
-- @dame.is · 64 likes · [post](https://bsky.app/profile/dame.is/post/3n4y4jv7rwc2z)
+- @dame.is · 71 likes · [post](https://bsky.app/profile/dame.is/post/3n4y4jv7rwc2z)
   - i'll toss my hat in the ring... what if the reference PDS OAuth screen looked a bit more modern — this is just a quick WIP prototype; would need a lot of polish still, but wanted to get this mocked up to see reactions to a somewhat different concept
 - @status.bsky.app · 43 likes · [post](https://bsky.app/profile/status.bsky.app/post/3n4wzljpxic2o)
   - We are moving the PDS "oyster.us-east.host.bsky.network". We will finish as soon as possible, but some users on it may be unable to use Bluesky for a few minutes. status.bsky.app
 - @futanari.observer · 39 likes · [post](https://bsky.app/profile/futanari.observer/post/3n4w5zl4cec24)
   - the bluesky appview is a failed experiment
-- @aly.gg · 34 likes · [post](https://bsky.app/profile/aly.gg/post/3n4xxoc5fpu22)
+- @aly.gg · 36 likes · [post](https://bsky.app/profile/aly.gg/post/3n4xxoc5fpu22)
   - tg supports private repos btw🫡 along with a host of other unique features: - browse repos without cloning - builtin mcp server, available via 'tg mcp' - search and filter tickets/PRs - direct-to-knot mode, bypass the appview - watch PRs live via jetstream with a combined…
 - @danielmorrisey.com · 32 likes · [post](https://bsky.app/profile/danielmorrisey.com/post/3n4vvknrupk24)
   - Introducing CC Docs (name needs a lot of work) A Google Docs-Like word processor built on the AT Protocol; all your data is stored on your PDS in a secure space. It has all the features: - Markdown & Rich Text - Importing from Word & PDFs - Folders & Tags - Document Sharing…
@@ -212,6 +192,6 @@ But the Daily Mirror 's view of Andy Burnham's plan is more positive, reflected 
   - Great thoughts by @lou.gg. The way atproto wins is by devs building an ecosystem of apps with compelling experiences and differentiators, not leaning into atproto as a marketing angle
 - @hipstersmoothie.com · 25 likes · [post](https://bsky.app/profile/hipstersmoothie.com/post/3n4xkpvy7fs2g)
   - Glad to see this get out! Supabase for atproto is a great idea and it's dropping around the spaces launch... the shovels are right there to pick up
-- @sparkable.cc · 24 likes · [post](https://bsky.app/profile/sparkable.cc/post/3n4xvuc3fb22y)
-  - Apparently, you have *one more day* to download your full data from LinkedIn ( and find your connections on Bluesky, Sparkable, and other ATProto apps: findfriends.sparkable.cc
+- @hailey.at · 24 likes · [post](https://bsky.app/profile/hailey.at/post/3n4yd3f5rxc2p)
+  - think we will have a zero dependency PDS written in rattle by EOD lol
 
