@@ -79,7 +79,7 @@ export const config = {
   },
 
   /** Techmeme's homepage lists its top stories in rank order. Its RSS feed has no ranking. */
-  techmeme: { homepage: "https://www.techmeme.com/", stories: 10 },
+  techmeme: { homepage: "https://www.techmeme.com/", stories: 5 },
 
   bluesky: {
     /**
