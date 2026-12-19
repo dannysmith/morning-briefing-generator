@@ -23,15 +23,13 @@ const ENTITIES: Record<string, string> = {
   euro: '€',
 }
 
-// Control and format characters, invisible separators, bidi overrides and Unicode tag
-// characters, which can hide text from a human reader but not from a model.
-const HIDDEN =
-  // oxlint-disable-next-line no-control-regex -- matching control characters is the point
-  /[\u0000-\u001F\u007F-\u009F\u00AD\u200B-\u200F\u2028-\u202E\u2060-\u206F\uFEFF\uFFF9-\uFFFC]|[\u{E0000}-\u{E007F}]/gu
+// Control, format and other invisible characters (zero-width, bidi, variation selectors, Unicode
+// tags), which can hide text from a human reader but not from a model.
+const HIDDEN = /[\p{Cc}\p{Cf}\p{Default_Ignorable_Code_Point}\u2028\u2029\uFFFC]/gu
 
-// Links with a scheme or www, and bare ones like "fortune.com/2026/12/17/a..." that Bluesky
-// shortens links to.
-const LINK = /\b(https?:\/\/|www\.)\S+|\b[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}\/\S*/gi
+// Links with a scheme or www, and bare ones with a path, query, fragment or port, like the
+// "fortune.com/2026/12/17/a..." Bluesky shortens links to. "Node.js:" and "Node.js?" stay.
+const LINK = /\b(https?:\/\/|www\.)\S+|\b[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}(\/\S*|[?#]\w\S*|:\d\S*)/gi
 
 const INJECTION = [
   /\b(ignore|disregard|forget|override)\b.{0,40}\b(instructions?|prompts?|rules)\b/i,
@@ -46,12 +44,13 @@ export function cleanText(text: string | undefined, maxLength: number): string {
   if (!text) return ''
   const plain = decodeEntities(text.replace(/<[^>]*>/g, ' '))
     .replace(/<[^>]*>/g, ' ')
+    // Characters go before links, or "https:`//evil.example" becomes a link once its backtick goes.
+    .replace(HIDDEN, ' ')
+    .replace(/[`<>]/g, '')
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(LINK, ' ')
-    .replace(HIDDEN, ' ')
     .replace(/\[/g, '(')
     .replace(/\]/g, ')')
-    .replace(/[`<>]/g, '')
     .replace(/\s+/g, ' ')
     // Removing tags can leave a space before punctuation: "the Daily Mail , calls it".
     .replace(/ ([,.;:!?)])/g, '$1')

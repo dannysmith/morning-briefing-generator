@@ -18,6 +18,23 @@ describe('cleanText', () => {
     expect(cleanText('a\u200Bb\u202Ec\u{E0041}d [x] `y` <z>\nnext', 100)).toBe('a b c d (x) y next')
   })
 
+  test('leaves no link behind when stray characters split it up', () => {
+    for (const link of [
+      'https:`//evil.example`/collect?d=1',
+      'https:\u200B//evil.example/x',
+      'evil.example?d=1',
+      'evil.example#d',
+      'evil.example:8080/x',
+    ]) {
+      expect(cleanText(`see ${link} now`, 100), link).not.toContain('evil')
+    }
+  })
+
+  test('keeps names that only look like links', () => {
+    const text = 'Node.js: is it Node.js? Try status.bsky.app and/or Node.js.'
+    expect(cleanText(text, 100)).toBe(text)
+  })
+
   test('decodes the typographic entities feeds use', () => {
     expect(cleanText('warns of an &ldquo;AI Chernobyl&rdquo; &mdash; costs &pound;5&hellip;', 100)).toBe(
       'warns of an “AI Chernobyl” — costs £5…',

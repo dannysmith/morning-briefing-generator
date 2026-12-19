@@ -66,7 +66,7 @@ async function sourcePosts(source: BlueskySource, since: Date): Promise<PostView
   const posts: PostView[] = []
   let cursor: string | undefined
   for (let page = 0; page < config.bluesky.maxPages; page++) {
-    const params = new URLSearchParams({ [key]: uri, limit: '50', ...(cursor ? { cursor } : {}) })
+    const params = new URLSearchParams({ [key]: uri, limit: '100', ...(cursor ? { cursor } : {}) })
     const response = await fetchJson<FeedResponse>(`https://public.api.bsky.app/xrpc/app.bsky.feed.${method}?${params}`)
     // Items with a `reason` are reposts.
     const batch = response.feed.filter((item) => !item.reason).map((item) => item.post)
@@ -82,16 +82,17 @@ export function buzzPosts(views: PostView[], since: Date): BuzzPost[] {
   return views.flatMap((view) => {
     const likes = view.likeCount ?? 0
     const text = cleanText(view.record.text, 280)
+    const name = cleanText(view.author.displayName, 60)
     const author = postAuthor(view.uri, view.author.handle)
     if (view.record.reply || new Date(view.indexedAt) < since || likes < config.bluesky.minLikes) return []
     if (!text || !author) return []
-    if (looksLikeInjection(text)) {
+    if (looksLikeInjection(text) || looksLikeInjection(name)) {
       console.warn(`Dropped a Bluesky post by ${author.profile} that reads like instructions`)
       return []
     }
     return [
       {
-        name: cleanText(view.author.displayName, 60),
+        name,
         handle: author.profile,
         likes,
         text,

@@ -96,7 +96,7 @@ export const config = {
     } satisfies Record<string, BlueskySource[]>,
     postsPerTopic: 8,
     minLikes: 5,
-    /** At most this many pages of 50 posts from each feed or list, newest first. */
-    maxPages: 12,
+    /** At most this many pages of 100 posts from each feed or list, newest first. They load one after another. */
+    maxPages: 6,
   },
 }
