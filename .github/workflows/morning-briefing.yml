@@ -4,7 +4,7 @@ on:
   schedule:
     # 04:47 UTC: after Danny's late nights and before he plans, in both GMT and BST. The odd
     # minute avoids the queue of jobs scheduled on the hour.
-    - cron: "47 4 * * *"
+    - cron: '47 4 * * *'
   workflow_dispatch:
 
 jobs:

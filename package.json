@@ -1,18 +1,21 @@
 {
   "name": "morning-briefing-generator",
   "private": true,
-  "type": "module",
   "description": "Gathers the data for Danny's morning planning skill into dailybriefs/latest.md",
+  "type": "module",
   "scripts": {
     "generate": "bun src/index.ts",
     "test": "bun test",
-    "check": "tsc --noEmit"
+    "format": "oxfmt",
+    "check": "tsc --noEmit && oxlint --deny-warnings && oxfmt --check && bun test"
   },
   "dependencies": {
     "rss-parser": "^3.13.0"
   },
   "devDependencies": {
     "@types/bun": "^1.4.3",
+    "oxfmt": "^0.66.0",
+    "oxlint": "^1.81.0",
     "typescript": "^7.0.2"
   }
 }

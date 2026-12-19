@@ -26,9 +26,9 @@ export const weatherCodes: Record<number, string> = {
   86: 'Heavy snow showers',
   95: 'Thunderstorm',
   96: 'Thunderstorm with slight hail',
-  99: 'Thunderstorm with heavy hail'
-};
+  99: 'Thunderstorm with heavy hail',
+}
 
 export function getWeatherDescription(code: number): string {
-  return weatherCodes[code] || `Unknown weather (${code})`;
+  return weatherCodes[code] || `Unknown weather (${code})`
 }
