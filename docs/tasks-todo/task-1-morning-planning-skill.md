@@ -18,13 +18,15 @@ Both reviews were done on 19 Dec by fresh subagents, and their main claims were 
   - `.claude/settings.local.json` is no longer tracked
 - [x] GitHub tokens in claude.ai chats: Anthropic's docs say the variables hold a placeholder, and a proxy adds the real credential only for repositories attached to the session. That fits `api.github.com` returning 403 in Phase 1.
 - [x] Efficiency review. Bluesky now loads 100 posts a page instead of 50, which takes a run from about 8 seconds to 5. The job has a 10-minute timeout.
-- [ ] Day Log fixes from the security review, in `~/dev/dailynote-claude`.
+- [x] Day Log fixes from the security review, deployed 19 Dec (`e236a13` in `~/dev/dailynote-claude`): connecting now asks first, and entries can't contain images or HTML. Checked live.
+- [x] The old `personal:morning` skill is gone from the marketplace plugin (v1.5.0), and the README in `~/dev/claude-account-skills` says where this skill lives.
 
 ### Danny
 
+- [ ] Block the Google Calendar connector's write tools on claude.ai (create, update, delete and respond), because an invite can email text to anyone.
+- [ ] Re-upload `dist/morning-planning.zip`: the skill's rules changed after the security review.
 - [ ] Try the skill for real in a morning, on claude.ai and in voice mode. Does it trigger without being named? How long before it starts talking? Is the voice briefing really about a minute? Then fix what's rough.
 - [ ] Delete the `#test` entries from the 17 and 18 Dec notes. The skill reads them as real plans.
-- [ ] Remove `personal:morning` from the marketplace plugin (`~/dev/claude-marketplace/plugins/personal/skills/morning/SKILL.md`).
 - [ ] Then move this doc to `docs/tasks-done/`.
 
 ## How it works
