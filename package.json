@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "generate": "bun src/index.ts",
+    "build:skill": "bun scripts/build-skill.ts",
     "test": "bun test",
     "format": "oxfmt",
     "check": "tsc --noEmit && oxlint --deny-warnings && oxfmt --check && bun test"

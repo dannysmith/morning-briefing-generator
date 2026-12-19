@@ -8,13 +8,18 @@ The skill reads that one file with curl, so it stays quick on every surface, voi
 
 Everything the briefing covers is in `src/config.ts`: the location, the time window for each section, the YouTube channels, podcasts (by Apple Podcasts ID) and blogs, the news sources, and the Bluesky feeds, lists and search terms for each topic. To follow something new, add an entry there. A source's `note` tells the skill how to treat its items. The Bluesky AI topic reads my own "AI" list, so adding someone to that list in the Bluesky app adds them here.
 
+## The skill
+
+`skill/SKILL.template.md` is the morning planning skill. `bun run build:skill` fills in its "Sources" section from `src/config.ts` and writes `dist/morning-planning.zip`, ready to upload on claude.ai under Customize → Skills. Rebuild and re-upload after changing the template or the sources. Only the `{{SOURCES}}` placeholder is generated, so the rest of the template can be edited freely.
+
 ## Running
 
 ```sh
 bun install
-bun run generate   # writes dailybriefs/YYYY-MM-DD.md and dailybriefs/latest.md
-bun test
-bun run check      # type-check
+bun run generate      # writes dailybriefs/YYYY-MM-DD.md and dailybriefs/latest.md
+bun run build:skill   # writes dist/morning-planning.zip
+bun run check         # types, lint, formatting and tests
+bun run format
 ```
 
 The Action runs `bun run generate` and commits the result. Run it by hand from the Actions tab with "Run workflow".

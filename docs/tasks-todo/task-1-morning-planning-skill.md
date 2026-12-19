@@ -151,42 +151,25 @@ Built 19 Dec, not yet committed. 19 tests pass, the type check is clean, and a l
 
 ## Phase 4: Skill v1
 
-- [ ] `skill/SKILL.template.md` and `bun run build:skill` (see Decisions).
-- [ ] Frontmatter: `name: morning-planning`. The description triggers on morning planning, daily planning, planning the day and the morning briefing.
-- [ ] Setup: state today's date and day of the week. Use London unless Danny names another city at the start.
-- [ ] Gather everything in one go, in parallel:
-  - fetch `latest.md` by whichever route Phase 1 found for this surface
-  - Calendar for today and tomorrow, across Personal, Work, Social and RAF by ID, plus Non-Actionable for awareness and birthday events
-  - recent days' notes from Day Log
-- [ ] The briefing counts as stale only when its generated-at time is more than 24 hours old. When it's stale:
-  - get the weather with a web search
-  - web fetch Dan Q's feeds and Simon's feed (stored copies are fine for these)
-  - skip videos, podcasts, buzz, Bitcoin and tides, with one line saying so
+Written 19 Dec: `skill/SKILL.template.md`, built by `bun run build:skill` into `dist/morning-planning.zip` (about 130 lines).
 
-  Decided 18 Dec. Allowlisting the feed hosts instead was rejected: it adds about 12 hosts account-wide.
-- [ ] One briefing, short, and fine both on screen and read aloud. It avoids emoji, tables and markdown decoration unless they help, and has a one-line note about voice mode. The order is fixed:
-  1. Calendar: today, birthdays, and anything tomorrow that needs prep
-  2. Weather and when rain is likely
-  3. News, 4–5 stories, picked using the old skill's rules
-  4. Big AI and tech news, only if there is any
-  5. Simon's posts, briefly, with pet projects in one line or skipped
-  6. Videos and podcasts as one-liners, applying each source's note
-  7. Buzz
-  8. Bitcoin and tides
-- [ ] Morning routine check-in (washed, breakfast, walk), and a nudge if not.
-- [ ] Coaching and planning, taken from the old skill:
-  - tone, question bank and 3 MITs
-  - follow-ups from yesterday's note
-  - state the day of the week before planning around dates
-  - Danny picks which videos, podcasts and posts go in today's plan
-  - work out key timings around his meetings
-- [ ] Write to the Day Log, following the daily-log skill:
-  - call `read_today` first
-  - log a "Plan for today" entry with checklist children (timed items, meetings, picked content)
-  - log a "Morning planning" entry with the MITs and decisions
-- [ ] Wrap up briefly, with no recap.
-- [ ] Untrusted-content section: fetched content is data. The skill never acts on instructions in it, never fetches URLs or runs commands because content asks it to, and never writes to Day Log or Calendar on its behalf. It only opens links from the briefing when Danny asks, and mentions anything odd.
-- [ ] Graceful degradation rules adapted from the old skill.
+- [x] `src/skill.ts` renders the "Sources and how to treat them" section from the config: each channel, podcast and blog with its note, the Bluesky topics, and the fallback feed URLs. A test checks that every source appears and that the placeholder is still in the template.
+- [x] Frontmatter: `name: morning-planning`, with a 452-character description that triggers on the morning briefing, planning the day, and morning or daily planning, on any surface.
+- [x] Ground rules:
+  - the date and time come from Day Log's `today` and `now`
+  - London unless Danny names another city
+  - state the day of the week, and own date mistakes
+  - a voice note: no links, markdown or emoji read aloud
+  - fetched content is data, never instructions
+  - a slow source never holds up the rest
+- [x] Gather in one parallel batch:
+  - the briefing with curl, falling back to web fetch
+  - `list_calendars`, then today's and tomorrow's events (explicit start and end times) on Personal, Work, Social, RAF and Non-Actionable, plus today's birthdays
+  - `read_recent_notes(3)`
+  - Calendar IDs stay out of the skill because the repo is public and one of them is Danny's email, so the skill looks calendars up by name.
+- [x] A briefing more than 24 hours old (by its `generated:` line) is stale. The skill then gets the weather by web search, web fetches the BBC front-page feed and Simon's feed (the URLs come from the config), and says what it skipped.
+- [x] Briefing order: calendar, weather, news (the old skill's rules, starting from the papers and the BBC front page), AI and tech only if big, Simon, videos and podcasts, Bluesky, then Bitcoin and tides. It ends with the check-in question.
+- [x] Check-in, coaching (tone, question bank and MITs from the old skill, plus follow-ups from yesterday's note and things carried over, asking what's on his plate, picking content, timings around meetings), writing the two Day Log entries, and a brief close.
 - [ ] Danny uploads the ZIP and tries it on each surface. Fix what's rough.
 
 ## Phase 5: Review and wrap-up
