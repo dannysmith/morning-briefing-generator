@@ -18,8 +18,12 @@ export const config = {
   location: { name: "London", latitude: 51.5072, longitude: -0.1276, timeZone: "Europe/London" },
   tides: { place: "London Bridge", feed: "https://www.tidetimes.org.uk/london-bridge-tower-pier-tide-times.rss" },
 
-  /** How many hours back an item still counts as new, per section. */
-  windowHours: { youtube: 48, podcasts: 72, blogs: 24, news: 24, papers: 24, bluesky: 24 },
+  /**
+   * How many hours back an item still counts as new, per section. The papers review goes up
+   * between about 23:30 and 03:00 and is updated until about 06:30, so 18 hours catches today's
+   * at 04:47 but never yesterday's.
+   */
+  windowHours: { youtube: 48, podcasts: 72, blogs: 24, news: 24, papers: 18, bluesky: 24 },
 
   youtube: [
     {
