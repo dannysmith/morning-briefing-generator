@@ -154,7 +154,10 @@ function formatPost(post: Post): string[] {
 
 function formatTopic({ topic, posts }: BuzzTopic): string[] {
   const lines = posts.flatMap((post) =>
-    item([`@${post.handle}`, `${post.likes} likes`, `[post](${post.link})`], post.text),
+    item(
+      [post.name ? `${post.name} (@${post.handle})` : `@${post.handle}`, `${post.likes} likes`, `[post](${post.link})`],
+      post.text,
+    ),
   )
   return [`### ${topic}`, '', ...(lines.length > 0 ? lines : ['Nothing with enough likes.']), '']
 }

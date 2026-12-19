@@ -18,6 +18,12 @@ describe('cleanText', () => {
     expect(cleanText('a\u200Bb\u202Ec\u{E0041}d [x] `y` <z>\nnext', 100)).toBe('a b c d (x) y next')
   })
 
+  test('decodes the typographic entities feeds use', () => {
+    expect(cleanText('warns of an &ldquo;AI Chernobyl&rdquo; &mdash; costs &pound;5&hellip;', 100)).toBe(
+      'warns of an “AI Chernobyl” — costs £5…',
+    )
+  })
+
   test('closes up the space removing a tag leaves before punctuation', () => {
     expect(cleanText('The <a href="x">Daily Mail</a>, calls it <a href="y">"waffle"</a>.', 100)).toBe(
       'The Daily Mail, calls it "waffle".',

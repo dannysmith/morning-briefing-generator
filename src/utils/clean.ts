@@ -4,7 +4,24 @@
  * injected instruction could do: no markup, no links, no hidden characters, and little room.
  */
 
-const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' }
+// Named entities that turn up in feeds. Numbered ones (&#39; and &#x27;) are decoded generally.
+const ENTITIES: Record<string, string> = {
+  amp: '&',
+  lt: '<',
+  gt: '>',
+  quot: '"',
+  apos: "'",
+  nbsp: ' ',
+  lsquo: '‘',
+  rsquo: '’',
+  ldquo: '“',
+  rdquo: '”',
+  ndash: '–',
+  mdash: '—',
+  hellip: '…',
+  pound: '£',
+  euro: '€',
+}
 
 // Control and format characters, invisible separators, bidi overrides and Unicode tag
 // characters, which can hide text from a human reader but not from a model.

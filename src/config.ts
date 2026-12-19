@@ -61,7 +61,7 @@ export const config = {
       host: 'simonwillison.net',
       note:
         'Brief the interesting posts. Release notes and posts about his own projects (tagged datasette, llm ' +
-        'or sqlite-utils) get one line at most, or skip them.',
+        'or sqlite-utils) get one line between them at most, or skip them.',
     },
   ] satisfies Blog[],
 

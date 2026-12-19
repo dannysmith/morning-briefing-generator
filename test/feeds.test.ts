@@ -119,7 +119,7 @@ describe('Bluesky', () => {
   const since = new Date('2026-12-18T05:00:00Z')
   const view = (rkey: string, overrides: Partial<PostView> & { text?: string; reply?: boolean } = {}): PostView => ({
     uri: `at://did:plc:abc/app.bsky.feed.post/${rkey}`,
-    author: { handle: 'someone.bsky.social' },
+    author: { handle: 'someone.bsky.social', displayName: 'Some <b>One</b>' },
     record: { text: overrides.text ?? 'A post about CSS', ...(overrides.reply ? { reply: {} } : {}) },
     likeCount: overrides.likeCount ?? 20,
     indexedAt: overrides.indexedAt ?? '2026-12-18T20:00:00Z',
@@ -139,6 +139,7 @@ describe('Bluesky', () => {
     )
     expect(posts).toEqual([
       {
+        name: 'Some One',
         handle: 'someone.bsky.social',
         likes: 20,
         text: 'A post about CSS',

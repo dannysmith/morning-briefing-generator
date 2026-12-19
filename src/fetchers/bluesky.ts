@@ -3,13 +3,14 @@ import { cleanText, looksLikeInjection } from '../utils/clean.ts'
 import { fetchJson } from '../utils/fetch.ts'
 import { gather, type Gathered } from '../utils/feed.ts'
 
-export type BuzzPost = { handle: string; likes: number; text: string; link: string }
+/** `name` is the author's display name, or "" if they haven't set one: easier to say aloud than a handle. */
+export type BuzzPost = { name: string; handle: string; likes: number; text: string; link: string }
 export type BuzzTopic = { topic: string; posts: BuzzPost[] }
 
 /** A post as the AppView returns it, with only the fields we use. */
 export type PostView = {
   uri: string
-  author: { handle: string }
+  author: { handle: string; displayName?: string }
   record: { text?: string; reply?: unknown }
   likeCount?: number
   indexedAt: string
@@ -89,7 +90,13 @@ export function buzzPosts(views: PostView[], since: Date): BuzzPost[] {
       return []
     }
     return [
-      { handle: author.profile, likes, text, link: `https://bsky.app/profile/${author.profile}/post/${author.rkey}` },
+      {
+        name: cleanText(view.author.displayName, 60),
+        handle: author.profile,
+        likes,
+        text,
+        link: `https://bsky.app/profile/${author.profile}/post/${author.rkey}`,
+      },
     ]
   })
 }

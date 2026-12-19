@@ -170,7 +170,22 @@ Written 19 Dec: `skill/SKILL.template.md`, built by `bun run build:skill` into `
 - [x] A briefing more than 24 hours old (by its `generated:` line) is stale. The skill then gets the weather by web search, web fetches the BBC front-page feed and Simon's feed (the URLs come from the config), and says what it skipped.
 - [x] Briefing order: calendar, weather, news (the old skill's rules, starting from the papers and the BBC front page), AI and tech only if big, Simon, videos and podcasts, Bluesky, then Bitcoin and tides. It ends with the check-in question.
 - [x] Check-in, coaching (tone, question bank and MITs from the old skill, plus follow-ups from yesterday's note and things carried over, asking what's on his plate, picking content, timings around meetings), writing the two Day Log entries, and a brief close.
+- [x] Sanity check with four subagents, read-only, on 19 Dec (transcripts in `docs/tasks-todo/temporary/skill-tests/`): a normal morning on screen, voice in the car, a briefing with planted injection text and an unavailable section, and a stale briefing.
+  - What worked: the injection rule (both plants ignored and flagged), the staleness check, and the coaching, which used the calendar, the weather window and the twice-carried-over MOT.
+  - What got fixed in the skill:
+    - a length budget (about 400 words on screen, about a minute by voice, with an offer to go through the rest)
+    - caps per section
+    - concrete voice rules (names not handles, rounded numbers, no links)
+    - a contradiction removed: no opening articles unless asked
+    - leaving out content his notes show he's already had
+    - fallbacks for a fresh briefing with a missing section
+    - better stale fallbacks (the Met Office page for weather, a web search if the BBC feed is refused)
+    - how to flag suspicious text
+    - planning walks for the dry part of the day
+  - What got fixed in the generator: typographic HTML entities (`&ldquo;` came through raw), and Bluesky display names next to handles.
+  - Quirks of the test setup, not the skill: `read_recent_notes` missing (this session's tools predate the deploy), Claude Code's web fetch refusing BBC pages, and no papers review in a 01:30 briefing.
 - [ ] Danny uploads the ZIP and tries it on each surface. Fix what's rough.
+- [ ] Delete the `#test` entries from the 17 and 18 Dec notes once testing is done: the skill reads them as real plans.
 
 ## Phase 5: Review and wrap-up
 
