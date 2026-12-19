@@ -1,32 +1,20 @@
 # Morning Briefing Generator
 
-A TypeScript application that generates a daily morning briefing with weather, news, YouTube videos, RSS feeds, and other useful information. Runs automatically via GitHub Actions at 7 AM UTC daily.
+Gathers the data for my morning planning skill into `dailybriefs/latest.md`: weather, tides, Bitcoin, new YouTube videos, podcast episodes and blog posts, BBC and Techmeme headlines, and the most-liked Bluesky posts on a few topics. A GitHub Action runs it at 04:47 UTC each day.
+
+The skill reads that one file with curl, so it stays quick on every surface, voice included. The generator does the mechanical work (what's new, what's in the window) and the skill does the judgement (which news matters, what to say about each item). Third-party text is cleaned before it goes in the file: no HTML, links, hidden characters or long passages, and descriptions that read like instructions to an AI are withheld.
 
 ## Configuration
 
-Edit `src/config.ts` to customize:
-- Location coordinates and timezone
-- YouTube channels to monitor
-- RSS feeds to check
-- News sources and keywords
-- Weather and Bitcoin alert thresholds
+Everything the briefing covers is in `src/config.ts`: the location, the time window for each section, the YouTube channels, podcasts and blogs, the news feeds and the Bluesky search terms. To follow something new, add an entry there. A source's `note` tells the skill how to treat its items.
 
 ## Running
 
-```bash
-# Development (fastest for testing)
-npm install
-npm run dev
-
-# Production build
-npm run build-bundle
-npm run generate-bundled
+```sh
+bun install
+bun run generate   # writes dailybriefs/YYYY-MM-DD.md and dailybriefs/latest.md
+bun test
+bun run check      # type-check
 ```
 
-## GitHub Actions
-
-The bundled script at `scripts/generate-briefing.js` runs automatically via GitHub Actions. After making changes to the source code, run `npm run build-bundle` to update the bundled version.
-
-Files are saved to:
-- `dailybriefs/YYYY-MM-DD.md` - permanent archive
-- `dailybriefs/latest.md` - always the most recent briefing
+The Action runs `bun run generate` and commits the result. Run it by hand from the Actions tab with "Run workflow".

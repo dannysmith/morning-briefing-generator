@@ -1,118 +1,46 @@
-import { fetchWeather, getUmbrellaRecommendation, getRainTiming } from './fetchers/weather.js';
-import { fetchBitcoin } from './fetchers/bitcoin.js';
-import { fetchTides } from './fetchers/tides.js';
-import { fetchYouTubeVideos } from './fetchers/youtube.js';
-import { fetchNews } from './fetchers/news.js';
-import { fetchRSSFeeds } from './fetchers/rss.js';
-import { formatBriefing } from './utils/formatter.js';
-import { formatLondonTime } from './utils/date.js';
-import type { BriefingData } from './types/index.js';
-import { writeFileSync, mkdirSync, existsSync } from 'fs';
-import { join } from 'path';
-import { format } from 'date-fns';
-import { formatInTimeZone } from 'date-fns-tz';
-import { config } from './config.js';
+/**
+ * Generates the morning briefing data: fetches every section in parallel, then writes
+ * `dailybriefs/YYYY-MM-DD.md` and `dailybriefs/latest.md`, which the morning planning skill
+ * reads. A section that fails is marked unavailable rather than stopping the rest. If every
+ * section fails, nothing is written, so the skill sees yesterday's file as stale.
+ */
+import { mkdirSync, writeFileSync } from "node:fs";
+import { fetchBitcoin } from "./fetchers/bitcoin.ts";
+import { fetchPosts } from "./fetchers/blogs.ts";
+import { fetchBuzz } from "./fetchers/bluesky.ts";
+import { fetchBbc, fetchTechmeme } from "./fetchers/news.ts";
+import { fetchEpisodes } from "./fetchers/podcasts.ts";
+import { fetchTides } from "./fetchers/tides.ts";
+import { fetchWeather } from "./fetchers/weather.ts";
+import { fetchVideos } from "./fetchers/youtube.ts";
+import { formatBriefing, type Briefing } from "./format.ts";
+import { londonDate } from "./utils/time.ts";
 
-async function generateBriefing(): Promise<void> {
-  console.log('🌅 Generating morning briefing...\n');
+const now = new Date();
+const [weather, tides, bitcoin, videos, episodes, posts, bbc, techmeme, buzz] = await Promise.allSettled([
+  fetchWeather(),
+  fetchTides(),
+  fetchBitcoin(),
+  fetchVideos(now),
+  fetchEpisodes(now),
+  fetchPosts(now),
+  fetchBbc(now),
+  fetchTechmeme(now),
+  fetchBuzz(now),
+]);
+const briefing: Briefing = { generated: now, weather, tides, bitcoin, videos, episodes, posts, bbc, techmeme, buzz };
 
-  // Fetch all data in parallel
-  const [
-    weatherData,
-    bitcoinData,
-    tidesData,
-    videosData,
-    newsData,
-    articlesData
-  ] = await Promise.allSettled([
-    fetchWeather(),
-    fetchBitcoin(),
-    fetchTides(),
-    fetchYouTubeVideos(),
-    fetchNews(),
-    fetchRSSFeeds()
-  ]);
-
-  // Process weather data
-  const weather = weatherData.status === 'fulfilled' && weatherData.value ? {
-    current: Math.round(weatherData.value.current.temperature_2m),
-    high: Math.round(weatherData.value.daily.temperature_2m_max[0]),
-    umbrellaRecommendation: getUmbrellaRecommendation(weatherData.value.hourly.precipitation_probability),
-    rainTiming: getRainTiming(weatherData.value.hourly.time, weatherData.value.hourly.precipitation_probability),
-    sunrise: formatLondonTime(weatherData.value.daily.sunrise[0]),
-    sunset: formatLondonTime(weatherData.value.daily.sunset[0])
-  } : {
-    current: 0,
-    high: 0,
-    umbrellaRecommendation: '❓ Weather data unavailable',
-    rainTiming: 'Weather data unavailable',
-    sunrise: 'N/A',
-    sunset: 'N/A'
-  };
-
-  // Extract successful results, defaulting to empty arrays for failures
-  const bitcoin = bitcoinData.status === 'fulfilled' ? bitcoinData.value : undefined;
-  const tides = tidesData.status === 'fulfilled' ? tidesData.value : [];
-  const videos = videosData.status === 'fulfilled' ? videosData.value : [];
-  const news = newsData.status === 'fulfilled' ? newsData.value : [];
-  const articles = articlesData.status === 'fulfilled' ? articlesData.value : [];
-
-  // Build briefing data
-  const briefing: BriefingData = {
-    weather,
-    tides,
-    bitcoin,
-    news,
-    videos,
-    articles
-  };
-
-  // Generate the briefing
-  const formattedBriefing = formatBriefing(briefing);
-  
-  // Create dailybriefs directory if it doesn't exist
-  const dailyBriefsDir = join(process.cwd(), 'dailybriefs');
-  if (!existsSync(dailyBriefsDir)) {
-    mkdirSync(dailyBriefsDir, { recursive: true });
-    console.log('📁 Created dailybriefs directory');
-  }
-
-  // Generate filename with date in London timezone
-  const dateString = formatInTimeZone(new Date(), config.location.timezone, 'yyyy-MM-dd');
-  const datedFilename = join(dailyBriefsDir, `${dateString}.md`);
-  const latestFilename = join(dailyBriefsDir, 'latest.md');
-
-  // Check if today's briefing already exists (duplicate run protection)
-  if (existsSync(datedFilename)) {
-    console.log(`⚠️  Today's briefing already exists: ${dateString}.md`);
-    console.log('   Updating latest.md only...');
-    writeFileSync(latestFilename, formattedBriefing, 'utf8');
-    console.log(`📝 Updated: dailybriefs/latest.md`);
-  } else {
-    // Write to both files
-    writeFileSync(datedFilename, formattedBriefing, 'utf8');
-    writeFileSync(latestFilename, formattedBriefing, 'utf8');
-    
-    console.log(`📝 Morning briefing written to:`);
-    console.log(`   - dailybriefs/${dateString}.md (archived)`);
-    console.log(`   - dailybriefs/latest.md (always current)`);
-  }
-
-  // Log summary statistics
-  console.log('\n📊 Summary:');
-  console.log(`- Weather: ${weather.current > 0 ? '✅' : '❌'} Available`);
-  console.log(`- Bitcoin: ${bitcoin ? '✅' : '❌'} ${bitcoin ? 'Significant change' : 'No significant change'}`);
-  console.log(`- Tides: ${tides.length} entries`);
-  console.log(`- News: ${news.length} articles`);
-  console.log(`- Videos: ${videos.length} new videos`);
-  console.log(`- Articles: ${articles.length} new articles`);
-  
-  // Exit successfully
-  process.exit(0);
+const sections = Object.entries(briefing).filter(([name]) => name !== "generated") as [string, PromiseSettledResult<unknown>][];
+for (const [name, result] of sections) {
+  console.log(`${name}: ${result.status === "fulfilled" ? "ok" : `failed (${(result.reason as Error).message})`}`);
+}
+if (sections.every(([, result]) => result.status === "rejected")) {
+  console.error("Every section failed, so the briefing wasn't written.");
+  process.exit(1);
 }
 
-// Run the briefing generator
-generateBriefing().catch(error => {
-  console.error('❌ Failed to generate briefing:', error);
-  process.exit(1);
-});
+const markdown = formatBriefing(briefing);
+mkdirSync("dailybriefs", { recursive: true });
+writeFileSync(`dailybriefs/${londonDate(now)}.md`, markdown);
+writeFileSync("dailybriefs/latest.md", markdown);
+console.log(`Wrote dailybriefs/${londonDate(now)}.md and dailybriefs/latest.md`);

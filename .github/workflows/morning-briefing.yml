@@ -2,41 +2,29 @@ name: Morning Briefing
 
 on:
   schedule:
-    - cron: '0 7 * * *'  # 7 AM UTC daily (8 AM BST / 7 AM GMT)
-  workflow_dispatch:      # Manual trigger
+    # 04:47 UTC: after Danny's late nights and before he plans, in both GMT and BST. The odd
+    # minute avoids the queue of jobs scheduled on the hour.
+    - cron: "47 4 * * *"
+  workflow_dispatch:
 
 jobs:
   generate-briefing:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    env:
-      TZ: Europe/London
-    
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-      
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '24'
-      
-      - name: Generate morning briefing
-        run: node scripts/generate-briefing.js
-      
-      - name: Commit and push morning briefing
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bun run generate
+      - name: Commit and push the briefing
         run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "Morning Briefing Bot"
-          git add dailybriefs/*.md
+          git config user.email "action@github.com"
+          git config user.name "Morning Briefing Bot"
+          git add dailybriefs
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
-            CURRENT_DATE=$(TZ=Europe/London date +'%Y-%m-%d')
-            git commit -m "Add morning briefing for $CURRENT_DATE"
+            git commit -m "Add morning briefing for $(TZ=Europe/London date +%Y-%m-%d)"
             git push
-            echo "Morning briefing committed and pushed successfully"
           fi

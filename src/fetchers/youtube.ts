@@ -1,64 +1,35 @@
-import Parser from 'rss-parser';
-import type { VideoItem } from '../types/index.js';
-import { isWithin48Hours } from '../utils/date.js';
-import { config } from '../config.js';
+import { config, type YouTubeChannel } from "../config.ts";
+import { cleanText, firstLine, unlessInjection } from "../utils/clean.ts";
+import { fetchText } from "../utils/fetch.ts";
+import { gather, parseFeed, publishedAt, type Gathered } from "../utils/feed.ts";
+import { isWithinHours } from "../utils/time.ts";
 
-const parser = new Parser({
-  timeout: 10000,
-  headers: {
-    'User-Agent': 'Morning-Briefing-Generator/1.0'
-  }
-});
+export type Video = { channel: string; title: string; published: Date; link: string; summary: string };
 
-async function fetchChannelVideos(channelName: string, channelId: string): Promise<VideoItem[]> {
-  const url = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
-  
-  try {
-    const feed = await parser.parseURL(url);
-    const videos: VideoItem[] = [];
-
-    for (const item of feed.items || []) {
-      if (!item.pubDate) continue;
-      
-      // Filter for videos from last 48 hours
-      if (isWithin48Hours(item.pubDate)) {
-        videos.push({
-          channel: channelName,
-          title: item.title || 'Untitled',
-          published: item.pubDate,
-          link: item.link || ''
-        });
-      }
-    }
-
-    return videos;
-  } catch (error) {
-    console.error(`Failed to fetch ${channelName} videos:`, error);
-    return [];
-  }
+/** New videos from every configured channel, newest first. Shorts are left out. */
+export async function fetchVideos(now: Date): Promise<Gathered<Video>> {
+  const gathered = await gather(config.youtube, async (channel) =>
+    parseVideos(await fetchText(`https://www.youtube.com/feeds/videos.xml?channel_id=${channel.channelId}`), channel, now),
+  );
+  gathered.items.sort((a, b) => b.published.getTime() - a.published.getTime());
+  return gathered;
 }
 
-export async function fetchYouTubeVideos(): Promise<VideoItem[]> {
-  const promises = Object.entries(config.youtubeChannels).map(([name, id]) =>
-    fetchChannelVideos(name, id)
-  );
+/** A channel feed's videos from within the YouTube window, without Shorts. */
+export async function parseVideos(xml: string, channel: YouTubeChannel, now: Date): Promise<Video[]> {
+  const videos: Video[] = [];
+  for (const item of await parseFeed(xml)) {
+    const published = publishedAt(item);
+    if (!published || !isWithinHours(published, config.windowHours.youtube, now)) continue;
+    if (item.link?.includes("/shorts/") || !/^[\w-]{11}$/.test(item.videoId ?? "")) continue;
 
-  try {
-    const results = await Promise.allSettled(promises);
-    const allVideos: VideoItem[] = [];
-
-    results.forEach((result) => {
-      if (result.status === 'fulfilled') {
-        allVideos.push(...result.value);
-      }
+    videos.push({
+      channel: channel.name,
+      title: cleanText(item.title, 150),
+      published,
+      link: `https://www.youtube.com/watch?v=${item.videoId}`,
+      summary: unlessInjection(firstLine(item.mediaGroup?.["media:description"]?.[0], 200), channel.name),
     });
-
-    // Sort by publication date (newest first)
-    return allVideos.sort((a, b) => 
-      new Date(b.published).getTime() - new Date(a.published).getTime()
-    );
-  } catch (error) {
-    console.error('Failed to fetch YouTube videos:', error);
-    return [];
   }
+  return videos;
 }

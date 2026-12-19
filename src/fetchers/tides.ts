@@ -1,48 +1,18 @@
-import Parser from 'rss-parser';
-import type { TideData } from '../types/index.js';
-import { config } from '../config.js';
+import { config } from "../config.ts";
+import { fetchText } from "../utils/fetch.ts";
+import { parseFeed } from "../utils/feed.ts";
 
-const parser = new Parser({
-  timeout: 10000,
-  headers: {
-    'User-Agent': 'Morning-Briefing-Generator/1.0'
-  }
-});
+export type Tide = { time: string; type: "High" | "Low"; height: string };
 
-export async function fetchTides(): Promise<TideData[]> {
-  const url = config.tideFeed;
-
-  try {
-    const feed = await parser.parseURL(url);
-    
-    if (!feed.items || feed.items.length === 0) {
-      console.error('No tide data found in RSS feed');
-      return [];
-    }
-
-    const todayItem = feed.items[0];
-    if (!todayItem.content) {
-      console.error('No tide content found in RSS item');
-      return [];
-    }
-
-    // Parse tide times from description
-    // Format: "HH:MM - Tide Type (Height)" e.g., "10:07 - High Tide (5.51m)"
-    const tideRegex = /(\d{2}:\d{2}) - (High|Low) Tide \(([^)]+)\)/g;
-    const tides: TideData[] = [];
-    
-    let match;
-    while ((match = tideRegex.exec(todayItem.content)) !== null) {
-      tides.push({
-        time: match[1],
-        type: match[2] as 'High' | 'Low',
-        height: match[3]
-      });
-    }
-
-    return tides.sort((a, b) => a.time.localeCompare(b.time));
-  } catch (error) {
-    console.error('Failed to fetch tide times:', error);
-    return [];
-  }
+/**
+ * Today's high and low tides, in time order. The feed's one item lists them as lines like
+ * "08:13 - High Tide (5.96m)".
+ */
+export async function fetchTides(): Promise<Tide[]> {
+  const [today] = await parseFeed(await fetchText(config.tides.feed));
+  const tides = [...(today?.contentSnippet ?? "").matchAll(/(\d{2}:\d{2}) - (High|Low) Tide \((\d+(?:\.\d+)?m)\)/g)].map(
+    ([, time, type, height]) => ({ time, type: type as Tide["type"], height }),
+  );
+  if (tides.length === 0) throw new Error("no tide times in the feed");
+  return tides.sort((a, b) => a.time.localeCompare(b.time));
 }

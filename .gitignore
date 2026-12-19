@@ -4,7 +4,4 @@ dist/
 .env
 .env.local
 .DS_Store
-
-# Keep the bundled script for GitHub Actions
-!scripts/generate-briefing.js
-!scripts/package.json
+docs/tasks-todo/temporary/

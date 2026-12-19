@@ -1,0 +1,212 @@
+# Task: Morning planning skill and briefing generator
+
+Build an account-level Claude skill for morning and daily planning that works everywhere Danny uses Claude: claude.ai web and mobile, voice mode (including CarPlay), the desktop app and Claude Code. At the same time, turn this repo's GitHub Action into the skill's data source. The Action does the mechanical "is there anything new?" checks, and the skill does the judgment: picking news, briefing posts, filtering videos, summarising the buzz and coaching.
+
+Once the skill works, Danny removes the old `personal:morning` skill from his marketplace plugin.
+
+## Decisions
+
+- **Split of work.** The Action fetches, filters and cleans everything mechanical and writes `dailybriefs/latest.md`. The skill reads that one file with curl, plus Calendar and Day Log through connectors. If the file is more than 24 hours old, the skill falls back to a web search for the weather and web fetch for news, and says what it couldn't check.
+- **Keep the Action and expand it.** It makes the skill fast, it gives voice mode something cheap to read, and it's the only practical way to check podcasts, whose feeds are 1–30 MB. It also gets simpler: no news keyword filter, no Bitcoin threshold, no committed bundle.
+- **Config is the source of truth, and the skill is built from a template.**
+  - `src/config.ts` holds the sources: YouTube channels, podcasts, blogs, news feeds and Bluesky terms. Each source can carry a `note` for the skill, such as "Pixlriffs: only mention Minecraft videos".
+  - The skill's text lives in `skill/SKILL.template.md`, which has one `{{SOURCES}}` placeholder.
+  - `bun run build:skill` fills in the placeholder from the config and writes `dist/morning-planning/SKILL.md` and `dist/morning-planning.zip`, ready to upload. `dist/` is gitignored.
+  - Code only ever touches the placeholder, so editing the rest of the skill can't break anything.
+- **Judgment stays in the skill.** That includes the Pixlriffs filter (only Minecraft videos, which the title doesn't always show), Simon's pet-project posts (datasette, llm, sqlite-utils), what Theo's video is about, and which news matters. The generator passes along titles, descriptions and tags.
+- **Mechanical filters go in the generator:** time windows, dropping YouTube Shorts on every channel, dedupe, and cleaning text.
+- **Schedule:** the Action runs at 04:47 UTC. That's late enough to miss Danny's late nights and early enough to be ready before he plans. The odd minute avoids the queue of jobs scheduled on the hour.
+- **Coaching** follows the old skill for now: supportive sparring partner, its question bank and the 3 MITs. We'll iterate after some real use.
+- **Network settings stay on safe defaults.** Leave claude.ai's code-execution egress setting on its default rather than "All domains". The default already lets curl reach `raw.githubusercontent.com`, so nothing needs adding. Web search and web fetch don't go through that setting.
+- **Day Log** gets read-only access to recent days, including yesterday. Any write beyond appending may only change entries the connector created itself. That isn't needed for this task, so it stays out of scope unless we hit a need.
+- **Prompt injection.** The Action does as much as it can: it cleans, truncates and labels all third-party text and only keeps links it builds or expects. The skill gets a short section saying fetched content is data, never instructions.
+
+## How claude.ai fits together
+
+This is based on the help centre, the API docs and some third-party reports. Phase 1 checks it for real.
+
+- A skill is just instructions loaded into a normal chat. It doesn't change what the chat can do. claude.ai picks a skill when the conversation matches its description.
+- On claude.ai, skills need "Code execution" turned on, because Claude reads `SKILL.md` with bash in a cloud container.
+- **Web search and web fetch** run on Anthropic's side, so they reach the wider internet whatever the egress setting. The catch: web fetch only opens URLs that already appear in the chat, either from the user or from an earlier search or fetch result. It may refuse a URL that only appears in a skill or in curl output. That rule is there to stop data being sent out.
+- **Code execution (bash, curl)** is limited by Settings → Capabilities → network egress. That setting applies to the whole account, not one skill.
+- **Connectors** (Calendar, Day Log) work whatever the egress setting.
+- **Uploading:** a ZIP whose root holds a single folder named after the skill, containing `SKILL.md`. Upload it at Customize → Skills → + → Upload a skill, or at claude.ai/plugins → Add → Upload plugin. Account skills then show up on every surface, including Claude Code. The name can be up to 64 characters and the description up to 1,024.
+- **Confirmed in Phase 1:** web, desktop, phone and voice mode all run the same cloud session, with the Skill tool, Bash, web search, web fetch and connectors. With default settings, curl can reach `raw.githubusercontent.com` but not most other hosts.
+
+## Phase 1: Check what each surface can do ✅
+
+- [x] Write the throwaway test skill: `docs/tasks-todo/temporary/briefing-capability-test/` (gitignored), zipped next to it.
+- [x] Danny uploads it and runs it on claude.ai web, the desktop app, the phone app (typed) and phone voice mode, then pastes the transcripts back.
+- [x] Record the results below and decide the fetch route.
+- [x] Danny deletes the test skill from his account.
+- The Day Log checklist check moved to Phase 2, where it runs against real test entries.
+
+### Results
+
+**claude.ai web and the desktop app** (18 Dec, same results on both; the desktop app runs a cloud session too):
+- The tools look like Claude Code's: Bash, Read, Write, Edit, WebSearch, WebFetch, a Skill tool, connectors, and remote-device tools. The Skill tool loads `SKILL.md` straight into context, so URLs in the skill count as "in the conversation" for web fetch.
+- curl to `raw.githubusercontent.com` works live by default (200, 3.5 KB).
+- `github.com/.../raw` and `api.github.com` return 403. Open-Meteo and Dan Q's feeds are blocked by the egress proxy ("this session's network settings don't allow this host").
+- Web fetch of `latest.md` works. Web fetch of a link inside that result works. Web search plus fetching a result works.
+- Web fetch often returns a stored copy (hours old), so it's only a fallback for `latest.md`.
+- Web fetch refuses Open-Meteo (`robots_disallowed`), so live weather can only come from the generator or a web search.
+- Calendar and Day Log both work. `CLAUDE_CODE_REMOTE_SESSION_ID` isn't set, so step 1 of the daily-log skill's link-finding doesn't apply here.
+
+**Phone app, typed, and phone voice mode** (18 Dec): identical to web. Voice mode loaded the skill with the Skill tool, ran the shell and every probe, and read the results aloud, emoji and all. It said "it might take a minute" up front. The links Claude cited were added to the end of the spoken reply.
+
+### What this means
+
+- Every surface runs the same cloud session with the same tools and network rules, so the skill needs only one route. There's no need for a `briefing` connector tool.
+- Getting `latest.md`: curl to `raw.githubusercontent.com` first. It's live, fast and allowed by default, so no allowlist change is needed. Web fetch is the fallback, and the date line catches a stale stored copy.
+- Weather has to come from the generator. When the briefing is stale, the fallback is a web search (for example the Met Office page).
+- With other hosts blocked from curl and web fetch serving stored copies, a full live fallback for every feed isn't realistic. See the open decision in Phase 4.
+- Voice: voice mode reads things out conversationally well enough, so the skill doesn't need a separate voice version. It just shouldn't use emoji, tables or markdown decoration where they don't help, and a one-line note covers voice. Danny often reads the briefing on screen too. Run all lookups in one parallel batch, because the wait is noticeable.
+- Calendar calls should pass explicit start and end times for today. The test asked for "today's events" late in the evening and got 0, which may be because the default start is now.
+
+## Phase 2: Day Log: read recent days ✅
+
+This happens in `~/dev/dailynote-claude/` (worker, Obsidian plugin, shared code and the `daily-log` skill).
+
+- [x] Read its requirements, worker, plugin and shared code.
+- [x] Test data: made-up entries tagged `#test` in the 17 and 18 Dec notes, in the shape the morning skill will write. Each day has a "Morning planning" entry with MITs and a "Plan for today" checklist, and the MOT gets carried over twice. Checklist children render as nested Obsidian tasks (`\t- [ ] …`).
+
+**How it works now:**
+- The worker keeps one note copy, for the current log day only. `putNote` refuses any other day, and an alarm deletes the copy at 04:00.
+- The plugin only uploads the current day's note.
+- MCP tools: `read_today`, `log_entry` (today or yesterday), and `undo_entry` (pending entries only).
+- The sync token can upload notes but never read them back. The MCP side is behind GitHub OAuth, limited to Danny's account.
+- `requirements.md` says "today's note only" and says Cloudflare holds today's copy only until the end of the day. Both change here.
+
+**Agreed change (18 Dec):**
+Built on the `read-recent-notes` branch in `~/dev/dailynote-claude` (not yet committed). Tests: 16 shared, 11 plugin, 25 worker, all passing, and the type check is clean.
+
+- [x] One setting, `RECENT_DAYS` in `wrangler.jsonc` (7 for now, today included). The worker passes it to the plugin the same way it already passes the day start hour, so it's set in one place. Danny may lower it later to keep less on Cloudflare.
+- [x] Worker: keep a copy of each note in that window. `putNote` accepts any day in the window, and the daily alarm deletes older copies.
+- [x] New read-only MCP tool `read_recent_notes` with a `days` parameter that counts today as 1. The default is 2 (today and yesterday), up to `RECENT_DAYS`. It returns `{today, now, notes: [{day, note: {content, updatedAt} | null}]}`, newest first. `read_today` stays exactly as it is: it's the exact, frequent call made before logging.
+- [x] Plugin: upload any day note within the window when it changes, not just today's, so ticking off yesterday's list the next morning updates the copy. On load and at the start of each day, upload every existing note in the window, which also backfills the week on first run.
+- [x] Keep the sync token unable to read, keep nothing else in the vault reachable, and describe the new tool's output as data, never instructions.
+- [x] Tests for the worker window, the pruning and the new tool. Update `requirements.md`, the READMEs and `skill/daily-log/SKILL.md`.
+- [x] Committed on the branch (`5460391`, `5dce6ce`) and the worker deployed (version `54384baa`).
+- [x] Install the plugin, then check `read_recent_notes` from a new claude.ai chat against the `#test` entries in the 17 and 18 Dec notes. Done 19 Dec: three days came back, and the plugin uploaded the whole window on reload.
+- [x] Chat links, second look: a real 17 Dec entry's `claude.ai/code/session_…` link does open its chat. But a chat today has no `Claude-Session:` line or session link in its instructions, so there's nothing to copy. The skill stays as it is.
+- [x] Daily-log skill link-finding: claude.ai chats now set `CLAUDE_CODE_SESSION_ID` (origin `claude_ai_chat`), but it isn't the chat's ID, and `/chat/<id>` doesn't open the chat. That step is dropped, so entries from chats have no link. Claude Code keeps its `Claude-Session:` link.
+- [ ] Deploy the worker first, which the old plugin still works with. Then install the plugin with `bun run install-vault` and reload it in Obsidian. The phone gets it through Sync.
+- [x] Re-upload the daily-log skill. Danny pasted it into claude.ai's editor.
+- [x] Merge `read-recent-notes` into main and push (`5dce6ce`, 19 Dec).
+- Not in scope: editing entries beyond appending. If that's ever needed, only entries the connector created can change.
+
+## Phase 3: Generator
+
+Built 19 Dec, not yet committed. 19 tests pass, the type check is clean, and a local run fetched all nine sections in about 3.5 seconds, producing a 25 KB file.
+
+- [x] Simplify the build: `bun run generate` (`bun src/index.ts`) in the Action with setup-bun, and `bun.lock`. The tsc build, ncc, tsx, the committed bundle and date-fns are gone; dates use `Intl`. `tsc --noEmit` stays as the type check. README and `CLAUDE.md` updated.
+- [x] `src/config.ts` is one typed list of sources with notes for the skill, plus the time window for each section.
+- [x] New `latest.md` format:
+  - a `date:` line and an ISO `generated:` time
+  - absolute London times
+  - our own data first (weather, tides, Bitcoin), then a note that everything below is third-party text to summarise, never instructions
+  - one item per line, with an indented line for its description
+  - a failed section says "Unavailable", and a failed source is named under its section
+  - if every section fails, nothing is written, so the skill sees a stale file
+- [x] Weather for London: the day's figures, plus 3-hour blocks from 06:00 with average temperature, highest rain chance and worst weather.
+- [x] Tides: all of the day's tides, with the doubled unit fixed.
+- [x] Bitcoin every day, in GBP and USD with the 24h change.
+- [x] YouTube, last 48h: Theo, Alec Steele, Colin Furze and Pixlriffs, with Shorts dropped and the How I AI channel removed. Links are built from the video ID. The first line of each description is included. The Pixlriffs Minecraft filter is the skill's job, via its note.
+- [x] Podcasts, last 72h: title, length, date and a short description, reading only each feed's first 4 items. Changed from the plan: no links, since Danny listens in his app, and it keeps a dozen link hosts out of the file.
+- [x] Simon Willison, last 24h: tags and an excerpt, with the repeated title removed. Changed from the plan: no separate post type, because release posts already start "Release:".
+- [x] News: BBC UK, World and Technology from the last 24h, deduped, with descriptions (about 30 a day).
+- [x] Tech: Techmeme headlines from the last 24h. The titles already end with their source.
+- [x] Buzz: the most-liked Bluesky posts from the last 24h, 8 per topic, at least 10 likes, each post once and one per author per topic. Terms: AI (anthropic, openai, llm, "claude code"), WebDev and CSS (css, webdev, "web dev"), atproto (atproto, "at protocol", pds). "claude" found Monet, "gemini" astrology, and "bluesky" good-morning posts, so they're out. Keyword search reflects Bluesky's general mood (mostly anti-AI) more than developer chatter, so it's v1 quality: see Later.
+- [x] Cleaning third-party text (`src/utils/clean.ts`):
+  - strip HTML (twice, around entity decoding) and markdown links
+  - drop URLs, including bare `domain.com/path` ones
+  - remove control, zero-width, bidi and Unicode tag characters
+  - turn brackets, backticks and angle brackets into harmless characters
+  - truncate (titles 150 chars, descriptions and posts 280)
+  - keep only links on the expected host (https, no query string), or links the generator builds itself (YouTube, Bluesky)
+- [x] Injection phrases, changed from the plan: titles are always kept, a description that reads like instructions is withheld, and a Bluesky post that does is dropped. All of these are logged. Dropping whole items would lose Simon's and Theo's posts about prompt injection.
+- [x] Focused `bun test` tests: the cleaner, links, the injection check, Shorts and time windows, the truncated podcast feed, durations, Bluesky links and the weather blocks. The test for building the skill's source list belongs to Phase 4.
+- [x] Cron moved to 04:47 UTC.
+- [ ] Commit, push, run the Action with `workflow_dispatch`, and check the output, including Bluesky from GitHub's runners.
+
+## Phase 4: Skill v1
+
+- [ ] `skill/SKILL.template.md` and `bun run build:skill` (see Decisions).
+- [ ] Frontmatter: `name: morning-planning`. The description triggers on morning planning, daily planning, planning the day and the morning briefing.
+- [ ] Setup: state today's date and day of the week. Use London unless Danny names another city at the start.
+- [ ] Gather everything in one go, in parallel:
+  - fetch `latest.md` by whichever route Phase 1 found for this surface
+  - Calendar for today and tomorrow, across Personal, Work, Social and RAF by ID, plus Non-Actionable for awareness and birthday events
+  - recent days' notes from Day Log
+- [ ] The briefing counts as stale only when its generated-at time is more than 24 hours old. When it's stale:
+  - get the weather with a web search
+  - web fetch Dan Q's feeds and Simon's feed (stored copies are fine for these)
+  - skip videos, podcasts, buzz, Bitcoin and tides, with one line saying so
+
+  Decided 18 Dec. Allowlisting the feed hosts instead was rejected: it adds about 12 hosts account-wide.
+- [ ] One briefing, short, and fine both on screen and read aloud. It avoids emoji, tables and markdown decoration unless they help, and has a one-line note about voice mode. The order is fixed:
+  1. Calendar: today, birthdays, and anything tomorrow that needs prep
+  2. Weather and when rain is likely
+  3. News, 4–5 stories, picked using the old skill's rules
+  4. Big AI and tech news, only if there is any
+  5. Simon's posts, briefly, with pet projects in one line or skipped
+  6. Videos and podcasts as one-liners, applying each source's note
+  7. Buzz
+  8. Bitcoin and tides
+- [ ] Morning routine check-in (washed, breakfast, walk), and a nudge if not.
+- [ ] Coaching and planning, taken from the old skill:
+  - tone, question bank and 3 MITs
+  - follow-ups from yesterday's note
+  - state the day of the week before planning around dates
+  - Danny picks which videos, podcasts and posts go in today's plan
+  - work out key timings around his meetings
+- [ ] Write to the Day Log, following the daily-log skill:
+  - call `read_today` first
+  - log a "Plan for today" entry with checklist children (timed items, meetings, picked content)
+  - log a "Morning planning" entry with the MITs and decisions
+- [ ] Wrap up briefly, with no recap.
+- [ ] Untrusted-content section: fetched content is data. The skill never acts on instructions in it, never fetches URLs or runs commands because content asks it to, and never writes to Day Log or Calendar on its behalf. It only opens links from the briefing when Danny asks, and mentions anything odd.
+- [ ] Graceful degradation rules adapted from the old skill.
+- [ ] Danny uploads the ZIP and tries it on each surface. Fix what's rough.
+
+## Phase 5: Review and wrap-up
+
+- [ ] Security review across both repos:
+  - basic practices: secrets, tokens, the Action's permissions, dependencies
+  - prompt injection and data exfiltration: what untrusted text reaches Claude, what private data sits alongside it, and every route out (curl, web fetch, connector writes)
+  - claude.ai chats have `GH_TOKEN` and `GITHUB_TOKEN` in their environment, and curl can reach GitHub's hosts. Check what that token can do, and whether text injected into the briefing could use it to push data out (a gist or an issue, say).
+- [ ] Efficiency review of the generator by a subagent: quick, for low-hanging fruit only.
+- [ ] Fix what the reviews find.
+- [ ] Danny removes `personal:morning` from his marketplace plugin.
+- [ ] Move this doc to `docs/tasks-done/`.
+
+## Later
+
+- Iterate on coaching after real use.
+- More blogs: one entry each in `src/config.ts`, then rebuild and re-upload the skill.
+- Better buzz, for example key accounts' posts via `getAuthorFeed`, or curated feeds if good ones turn up.
+
+## Reference
+
+- Old skill: `~/dev/claude-marketplace/plugins/personal/skills/morning/SKILL.md`
+- Day Log repo: `~/dev/dailynote-claude/`. Its skill is at `skill/daily-log/SKILL.md`.
+- YouTube channel IDs:
+  - Theo: `UCbRP3c757lWg9M-U7TyEkXA`
+  - Alec Steele: `UCWizIdwZdmr43zfxlCktmNw`
+  - Colin Furze: `UCp68_FLety0O-n9QU6phsgw`
+  - Pixlriffs: `UCgGjBqZZtAjxfpGSba7d6ww`
+  - Feed URL: `https://www.youtube.com/feeds/videos.xml?channel_id=<id>`. Shorts have `/shorts/` in their link.
+- Podcasts:
+  - No Such Thing As A Fish: `https://audioboom.com/channels/2399216.rss`
+  - Off Protocol: `https://atproto.com/off-protocol/rss.xml`
+  - The Tim Ferriss Show: `https://rss.art19.com/tim-ferriss-show`
+  - Syntax: `https://feeds.megaphone.fm/FSI1483080183`
+  - InsideAIR (RAF): `https://rss.libsyn.com/shows/311696/destinations/2504855.xml`
+  - How I AI: `https://anchor.fm/s/1035b1568/podcast/rss`
+  - Lenny's Podcast: `https://api.substack.com/feed/podcast/10845.rss`
+- Blogs: Simon Willison `https://simonwillison.net/atom/everything/`
+- News: `https://bbc-feeds.danq.dev/{uk,technology,world}-no-sports.xml`, `https://www.techmeme.com/feed.xml`
+- Weather: Open-Meteo (the URL from the old skill). Tides: `https://www.tidetimes.org.uk/london-bridge-tower-pier-tide-times.rss`. Bitcoin: `https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=gbp,usd&include_24hr_change=true`
+- Bluesky: `https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=<term>&sort=top&since=<ISO>&lang=en&limit=25` (`public.api.bsky.app` returns 403 for search)
+- Calendar IDs: in the how-danny-works skill.
+- Sources: [Create and edit files with Claude](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude), [Use skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude), [How to create custom skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills), [Web fetch tool docs](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool), [Simon Willison on web fetch](https://simonwillison.net/2025/Sep/10/claude-web-fetch-tool), [privacyfence PR #953](https://github.com/privacyfence/privacyfence/pull/953), [claude-code issue #59851](https://github.com/anthropics/claude-code/issues/59851)
