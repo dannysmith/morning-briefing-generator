@@ -7,16 +7,19 @@
 /** A source as the skill sees it: a name, and optionally how to treat its items. */
 export type Source = { name: string; note?: string };
 export type YouTubeChannel = Source & { channelId: string };
-export type Podcast = Source & { feed: string };
+/** `appleId` is the number at the end of the show's Apple Podcasts URL. */
+export type Podcast = Source & { appleId: number };
 /** `host` is the only host the blog's item links may point to. */
 export type Blog = Source & { feed: string; host: string };
+/** Where a Bluesky topic's posts come from: a custom feed or a list (by AT URI), or a search term. */
+export type BlueskySource = { feed: string } | { list: string } | { search: string };
 
 export const config = {
   location: { name: "London", latitude: 51.5072, longitude: -0.1276, timeZone: "Europe/London" },
   tides: { place: "London Bridge", feed: "https://www.tidetimes.org.uk/london-bridge-tower-pier-tide-times.rss" },
 
   /** How many hours back an item still counts as new, per section. */
-  windowHours: { youtube: 48, podcasts: 72, blogs: 24, news: 24, tech: 24, bluesky: 24 },
+  windowHours: { youtube: 48, podcasts: 72, blogs: 24, news: 24, papers: 24, bluesky: 24 },
 
   youtube: [
     {
@@ -33,14 +36,18 @@ export const config = {
     },
   ] satisfies YouTubeChannel[],
 
+  /**
+   * Read through Apple's podcast lookup rather than each show's own feed: one host, a few KB
+   * per show, and it works from GitHub's runners, which Substack blocks.
+   */
   podcasts: [
-    { name: "No Such Thing As A Fish", feed: "https://audioboom.com/channels/2399216.rss" },
-    { name: "Off Protocol", feed: "https://atproto.com/off-protocol/rss.xml" },
-    { name: "The Tim Ferriss Show", feed: "https://rss.art19.com/tim-ferriss-show" },
-    { name: "Syntax", feed: "https://feeds.megaphone.fm/FSI1483080183" },
-    { name: "InsideAIR (RAF)", feed: "https://rss.libsyn.com/shows/311696/destinations/2504855.xml" },
-    { name: "How I AI", feed: "https://anchor.fm/s/1035b1568/podcast/rss" },
-    { name: "Lenny's Podcast", feed: "https://api.substack.com/feed/podcast/10845.rss" },
+    { name: "No Such Thing As A Fish", appleId: 840986946 },
+    { name: "Off Protocol", appleId: 6810931896 },
+    { name: "The Tim Ferriss Show", appleId: 863897795 },
+    { name: "Syntax", appleId: 1253186678 },
+    { name: "InsideAIR (RAF)", appleId: 1546397262 },
+    { name: "How I AI", appleId: 1809663079 },
+    { name: "Lenny's Podcast", appleId: 1627920305 },
   ] satisfies Podcast[],
 
   blogs: [
@@ -54,26 +61,38 @@ export const config = {
     },
   ] satisfies Blog[],
 
-  /** Dan Q's copies of the BBC feeds, with sport taken out. */
-  bbcFeeds: {
-    UK: "https://bbc-feeds.danq.dev/uk-no-sports.xml",
-    World: "https://bbc-feeds.danq.dev/world-no-sports.xml",
-    Technology: "https://bbc-feeds.danq.dev/technology-no-sports.xml",
+  bbc: {
+    /** The BBC's top stories, in front-page order: the ranking for the news section. */
+    frontPage: "https://feeds.bbci.co.uk/news/rss.xml",
+    /** Dan Q's copies of the section feeds, with sport taken out, for headlines not on the front page. */
+    sections: {
+      UK: "https://bbc-feeds.danq.dev/uk-no-sports.xml",
+      World: "https://bbc-feeds.danq.dev/world-no-sports.xml",
+      Technology: "https://bbc-feeds.danq.dev/technology-no-sports.xml",
+    },
+    /** "The Papers": a daily review of the national newspapers' front pages, out by about 06:30. */
+    papers: "https://feeds.bbci.co.uk/news/topics/cpml2v678pxt/rss.xml",
   },
-  techmemeFeed: "https://www.techmeme.com/feed.xml",
+
+  /** Techmeme's homepage lists its top stories in rank order. Its RSS feed has no ranking. */
+  techmeme: { homepage: "https://www.techmeme.com/", stories: 10 },
 
   bluesky: {
     /**
-     * Search terms per topic. Search doesn't support OR, so each term is its own query; quotes
-     * search for a phrase. Avoid terms that mean something else too: "claude" finds Monet and
-     * "bluesky" finds people saying good morning.
+     * Where each topic's posts come from. A feed or list that Danny curates works best. For
+     * search, each term is its own query (search doesn't support OR), quotes search for a
+     * phrase, and terms with other meanings are noise: "claude" finds Monet.
      */
     topics: {
-      AI: ["anthropic", "openai", "llm", '"claude code"'],
-      "WebDev and CSS": ["css", "webdev", '"web dev"'],
-      "atproto and Bluesky": ["atproto", '"at protocol"', "pds"],
-    } as Record<string, string[]>,
+      // Danny's own "AI" list on Bluesky: add people to it in the app.
+      AI: [{ list: "at://did:plc:aes3lokiqtv63fk62nwnjeuf/app.bsky.graph.list/3lth5xes65u2y" }],
+      "WebDev and CSS": [{ search: "css" }, { search: "webdev" }, { search: '"web dev"' }],
+      // mackuba.eu's atproto feed.
+      "atproto and Bluesky": [{ feed: "at://did:plc:oio4hkxaop4ao4wz2pp3f4cr/app.bsky.feed.generator/atproto" }],
+    } as Record<string, BlueskySource[]>,
     postsPerTopic: 8,
-    minLikes: 10,
+    minLikes: 5,
+    /** At most this many pages of 50 posts from each feed or list, newest first. */
+    maxPages: 12,
   },
 };

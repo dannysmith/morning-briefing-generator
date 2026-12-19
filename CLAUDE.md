@@ -6,7 +6,8 @@ Generates `dailybriefs/latest.md`, the data file Danny's morning planning skill 
 
 - Run `bun test` and `bun run check` before committing.
 - `bun run generate` writes into `dailybriefs/` under the current directory, and the GitHub Action commits those files. To try it locally without touching them, run it from a scratch directory: `cd <scratch dir> && bun <repo>/src/index.ts`.
-- In the agent sandbox, a run needs these hosts: api.open-meteo.com, www.tidetimes.org.uk, api.coingecko.com, www.youtube.com, audioboom.com, atproto.com, rss.art19.com, feeds.megaphone.fm, rss.libsyn.com, anchor.fm, api.substack.com, simonwillison.net, bbc-feeds.danq.dev, www.techmeme.com and api.bsky.app.
+- In the agent sandbox, a run needs these hosts: api.open-meteo.com, www.tidetimes.org.uk, api.coingecko.com, www.youtube.com, itunes.apple.com, simonwillison.net, feeds.bbci.co.uk, bbc-feeds.danq.dev, www.bbc.co.uk, www.techmeme.com, api.bsky.app and public.api.bsky.app.
+- In the sandbox, Python's urllib cuts off large Bluesky responses (a page of 50 posts is about 440 KB). Bun's fetch and curl are fine.
 
 ## Tasks
 

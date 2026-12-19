@@ -1,4 +1,4 @@
-import { config } from "../config.ts";
+import { config, type BlueskySource } from "../config.ts";
 import { cleanText, looksLikeInjection } from "../utils/clean.ts";
 import { fetchJson } from "../utils/fetch.ts";
 import { gather, type Gathered } from "../utils/feed.ts";
@@ -6,25 +6,30 @@ import { gather, type Gathered } from "../utils/feed.ts";
 export type BuzzPost = { handle: string; likes: number; text: string; link: string };
 export type BuzzTopic = { topic: string; posts: BuzzPost[] };
 
-type SearchPostsResponse = {
-  posts: { uri: string; author: { handle: string }; record: { text?: string }; likeCount?: number }[];
+/** A post as the AppView returns it, with only the fields we use. */
+export type PostView = {
+  uri: string;
+  author: { handle: string };
+  record: { text?: string; reply?: unknown };
+  likeCount?: number;
+  indexedAt: string;
 };
+
+type FeedResponse = { feed: { post: PostView; reason?: unknown }[]; cursor?: string };
 
 /**
  * The most-liked recent Bluesky posts for each configured topic: what people are talking about.
- * Uses the public AppView's search, which works without signing in. A post that turns up under
- * two topics is listed under the first.
+ * Everything comes from Bluesky's public AppView, which works without signing in. Only
+ * top-level posts count. Each post appears once overall, and each author once per topic.
  */
 export async function fetchBuzz(now: Date): Promise<Gathered<BuzzTopic>> {
-  const since = new Date(now.getTime() - config.windowHours.bluesky * 3_600_000).toISOString();
-  const topics = Object.entries(config.bluesky.topics).map(([name, terms]) => ({ name, terms }));
-  const gathered = await gather(topics, async ({ name, terms }) => {
-    const results = await Promise.all(terms.map((term) => searchPosts(term, since)));
-    return [{ topic: name, posts: results.flat().sort((a, b) => b.likes - a.likes) }];
+  const since = new Date(now.getTime() - config.windowHours.bluesky * 3_600_000);
+  const topics = Object.entries(config.bluesky.topics).map(([name, sources]) => ({ name, sources }));
+  const gathered = await gather(topics, async ({ name, sources }) => {
+    const views = (await Promise.all(sources.map((source) => sourcePosts(source, since)))).flat();
+    return [{ topic: name, posts: buzzPosts(views, since).sort((a, b) => b.likes - a.likes) }];
   });
 
-  // Several terms can find the same post, and one author's thread can fill a topic, so keep each
-  // post once overall and one post per author in each topic.
   const seen = new Set<string>();
   for (const topic of gathered.items) {
     const authors = new Set<string>();
@@ -41,16 +46,40 @@ export async function fetchBuzz(now: Date): Promise<Gathered<BuzzTopic>> {
   return gathered;
 }
 
-async function searchPosts(term: string, since: string): Promise<BuzzPost[]> {
-  const params = new URLSearchParams({ q: term, sort: "top", since, lang: "en", limit: "25" });
-  const { posts } = await fetchJson<SearchPostsResponse>(`https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?${params}`);
-  return posts.flatMap((post) => {
-    const likes = post.likeCount ?? 0;
-    const text = cleanText(post.record.text, 280);
-    const author = postAuthor(post.uri, post.author.handle);
-    if (likes < config.bluesky.minLikes || !text || !author) return [];
+/** Posts from one source: a search, or a feed or list read page by page, newest first. */
+async function sourcePosts(source: BlueskySource, since: Date): Promise<PostView[]> {
+  if ("search" in source) {
+    const params = new URLSearchParams({ q: source.search, sort: "top", since: since.toISOString(), lang: "en", limit: "25" });
+    // Search is refused on public.api.bsky.app but allowed on api.bsky.app.
+    return (await fetchJson<{ posts: PostView[] }>(`https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?${params}`)).posts;
+  }
+
+  const [method, key, uri] =
+    "feed" in source ? ["getFeed", "feed", source.feed] : ["getListFeed", "list", source.list];
+  const posts: PostView[] = [];
+  let cursor: string | undefined;
+  for (let page = 0; page < config.bluesky.maxPages; page++) {
+    const params = new URLSearchParams({ [key]: uri, limit: "50", ...(cursor ? { cursor } : {}) });
+    const response = await fetchJson<FeedResponse>(`https://public.api.bsky.app/xrpc/app.bsky.feed.${method}?${params}`);
+    // Items with a `reason` are reposts.
+    const batch = response.feed.filter((item) => !item.reason).map((item) => item.post);
+    posts.push(...batch);
+    cursor = response.cursor;
+    if (!cursor || batch.some((post) => new Date(post.indexedAt) < since)) break;
+  }
+  return posts;
+}
+
+/** The recent top-level posts with enough likes, cleaned, with links built from their AT URIs. */
+export function buzzPosts(views: PostView[], since: Date): BuzzPost[] {
+  return views.flatMap((view) => {
+    const likes = view.likeCount ?? 0;
+    const text = cleanText(view.record.text, 280);
+    const author = postAuthor(view.uri, view.author.handle);
+    if (view.record.reply || new Date(view.indexedAt) < since || likes < config.bluesky.minLikes) return [];
+    if (!text || !author) return [];
     if (looksLikeInjection(text)) {
-      console.warn(`Dropped a Bluesky post about "${term}" that reads like instructions`);
+      console.warn(`Dropped a Bluesky post by ${author.profile} that reads like instructions`);
       return [];
     }
     return [{ handle: author.profile, likes, text, link: `https://bsky.app/profile/${author.profile}/post/${author.rkey}` }];

@@ -127,7 +127,21 @@ Built 19 Dec, not yet committed. 19 tests pass, the type check is clean, and a l
 - [x] Injection phrases, changed from the plan: titles are always kept, a description that reads like instructions is withheld, and a Bluesky post that does is dropped. All of these are logged. Dropping whole items would lose Simon's and Theo's posts about prompt injection.
 - [x] Focused `bun test` tests: the cleaner, links, the injection check, Shorts and time windows, the truncated podcast feed, durations, Bluesky links and the weather blocks. The test for building the skill's source list belongs to Phase 4.
 - [x] Cron moved to 04:47 UTC.
-- [ ] Commit, push, run the Action with `workflow_dispatch`, and check the output, including Bluesky from GitHub's runners.
+- [x] Commit (`63243d3`), push, run the Action with `workflow_dispatch`, and check the output. The run took 10 seconds and every section worked, including Bluesky from GitHub's runners, except Lenny's Podcast: `api.substack.com` returns 403 to GitHub's runners but not locally.
+- [x] Fix Lenny's Podcast by moving every podcast to Apple's lookup API (`itunes.apple.com/lookup?id=…&entity=podcastEpisode`). It's one host, a few KB per show, and the same data as the feeds. That also removed the partial-download code.
+- [x] Move to `actions/checkout@v5`: v4 warns that it runs on the deprecated Node 20.
+- [x] News ranking. There's no BBC "most read" feed (404), but the main top-stories feed (`feeds.bbci.co.uk/news/rss.xml`) is in front-page order. The section now lists the front page in that order with descriptions, then other UK, World and Technology headlines, newest first, as titles only.
+- [x] Techmeme ranking. The RSS feed has no ranking, so the generator reads the homepage's Top News section instead: the top 10 in Techmeme's order, each with its credit and the number of other outlets covering it ("More:"). Links are Techmeme permalinks.
+- [x] The papers. The BBC publishes "The Papers", a daily review of the national front pages, on its own topic feed (`feeds.bbci.co.uk/news/topics/cpml2v678pxt/rss.xml`). It's first published around 01:00 and updated by about 06:30, so the 04:47 run catches it. The generator takes the latest one from the last 24h and pulls the article's paragraphs (up to 3,000 chars) into its own section at the top of the news. The Bluesky account tomorrowspapersuk reposts the same review, which makes it a backup if the BBC feed ever lags.
+- [x] Better Bluesky buzz. Each topic now takes any mix of feeds, lists and search terms. AI reads Danny's own AI list, WebDev and CSS uses search (css, webdev, "web dev"), and atproto reads mackuba.eu's atproto feed. Only top-level posts count, with at least 5 likes. Feeds and lists are read 50 posts a page, up to 12 pages. Research, 19 Dec:
+  - Danny is `danny.is` (`did:plc:aes3lokiqtv63fk62nwnjeuf`). He follows 835 accounts and owns two curated lists: "AI" (4 people) and "MilTwitter" (27).
+  - Lists he's an item on, found with Constellation backlinks: "Software Talkers" (158, by brittanyellich.com) and "AtmosphereConf 2027" (320 attendees). The rest are a 22k-person general list, moderation lists and deleted lists.
+  - `app.bsky.feed.getListFeed` works without signing in. Top-level posts from the last 24h, ranked by likes: his AI list was all signal (natolambert, emollick, simonwillison). Software Talkers had the right people (pfrazee, danabra, cassidoo, ngerakines) but mostly jokes at the top. AtmosphereConf was dominated by one person's family posts.
+  - A page of 50 posts is about 440 KB. A day of a 150-person list is about 9 pages, and a 320-person list hits 20.
+  - Python's urllib cut off big responses in the sandbox; curl and fetch are fine.
+  - Options: (A) a list per topic that Danny curates in the Bluesky app, read with `getListFeed`: no sign-in, and adding someone needs no code change. (B) His following timeline, with an app password as an Actions secret, split into topics by keyword. (C) Keep keyword search, limited to people he follows. A chosen, with custom feeds allowed too.
+  - Danny's feeds, tested without signing in. spacecowboy17's For You needs a login: it returns one placeholder post. nerdy.dev's CSS feed is mostly spam, and the real posts get 1 or 2 likes, so search beats it. brittanyellich's Software Talk has the right people, but personal posts top it. mackuba.eu's atproto feed is all signal.
+  - Saved and pinned feeds live in private preferences. Danny has liked only one feed: brittanyellich's "Local-First & DWebCamp".
 
 ## Phase 4: Skill v1
 
@@ -184,7 +198,7 @@ Built 19 Dec, not yet committed. 19 tests pass, the type check is clean, and a l
 
 - Iterate on coaching after real use.
 - More blogs: one entry each in `src/config.ts`, then rebuild and re-upload the skill.
-- Better buzz, for example key accounts' posts via `getAuthorFeed`, or curated feeds if good ones turn up.
+- Better buzz. Find good WebDev/CSS feeds, or make Danny's own WebDev list. Grow his AI list. Maybe make his own atproto list too.
 
 ## Reference
 

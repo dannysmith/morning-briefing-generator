@@ -34,6 +34,8 @@ export function cleanText(text: string | undefined, maxLength: number): string {
     .replace(/\]/g, ")")
     .replace(/[`<>]/g, "")
     .replace(/\s+/g, " ")
+    // Removing tags can leave a space before punctuation: "the Daily Mail , calls it".
+    .replace(/ ([,.;:!?)])/g, "$1")
     .trim();
   return truncate(plain, maxLength);
 }

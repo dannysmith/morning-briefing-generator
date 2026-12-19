@@ -18,6 +18,12 @@ describe("cleanText", () => {
     expect(cleanText("a\u200Bb\u202Ec\u{E0041}d [x] `y` <z>\nnext", 100)).toBe("a b c d (x) y next");
   });
 
+  test("closes up the space removing a tag leaves before punctuation", () => {
+    expect(cleanText('The <a href="x">Daily Mail</a>, calls it <a href="y">"waffle"</a>.', 100)).toBe(
+      'The Daily Mail, calls it "waffle".',
+    );
+  });
+
   test("cuts at a word boundary", () => {
     expect(cleanText("one two three four", 12)).toBe("one two…");
     expect(cleanText("short", 12)).toBe("short");

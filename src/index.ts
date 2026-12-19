@@ -8,7 +8,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { fetchBitcoin } from "./fetchers/bitcoin.ts";
 import { fetchPosts } from "./fetchers/blogs.ts";
 import { fetchBuzz } from "./fetchers/bluesky.ts";
-import { fetchBbc, fetchTechmeme } from "./fetchers/news.ts";
+import { fetchBbc, fetchPapers, fetchTechmeme } from "./fetchers/news.ts";
 import { fetchEpisodes } from "./fetchers/podcasts.ts";
 import { fetchTides } from "./fetchers/tides.ts";
 import { fetchWeather } from "./fetchers/weather.ts";
@@ -17,18 +17,19 @@ import { formatBriefing, type Briefing } from "./format.ts";
 import { londonDate } from "./utils/time.ts";
 
 const now = new Date();
-const [weather, tides, bitcoin, videos, episodes, posts, bbc, techmeme, buzz] = await Promise.allSettled([
+const [weather, tides, bitcoin, papers, bbc, techmeme, posts, videos, episodes, buzz] = await Promise.allSettled([
   fetchWeather(),
   fetchTides(),
   fetchBitcoin(),
+  fetchPapers(now),
+  fetchBbc(now),
+  fetchTechmeme(),
+  fetchPosts(now),
   fetchVideos(now),
   fetchEpisodes(now),
-  fetchPosts(now),
-  fetchBbc(now),
-  fetchTechmeme(now),
   fetchBuzz(now),
 ]);
-const briefing: Briefing = { generated: now, weather, tides, bitcoin, videos, episodes, posts, bbc, techmeme, buzz };
+const briefing: Briefing = { generated: now, weather, tides, bitcoin, papers, bbc, techmeme, posts, videos, episodes, buzz };
 
 const sections = Object.entries(briefing).filter(([name]) => name !== "generated") as [string, PromiseSettledResult<unknown>][];
 for (const [name, result] of sections) {
