@@ -1,26 +1,26 @@
-# Morning briefing data for Saturday 19 December 2026
+# Morning briefing data for Sunday 20 December 2026
 
-date: 2026-12-19
-generated: 2026-12-19T10:21:57.097Z (Sat 19 Dec 10:21 London time)
+date: 2026-12-20
+generated: 2026-12-20T10:27:05.751Z (Sun 20 Dec 10:27 London time)
 
 ## Weather in London
 
-Moderate drizzle. 8°C to 10°C, rain chance up to 100% (5.2 mm in all), wind up to 21 km/h. Sunrise 08:02, sunset 15:52.
+Moderate drizzle. 7°C to 9°C, rain chance up to 84% (3.3 mm in all), wind up to 19 km/h. Sunrise 08:03, sunset 15:53.
 
-- 06:00 to 09:00: 9°C, moderate drizzle, 100% chance of rain
-- 09:00 to 12:00: 9°C, overcast, 29% chance of rain
-- 12:00 to 15:00: 9°C, moderate drizzle, 25% chance of rain
-- 15:00 to 18:00: 9°C, light drizzle, 49% chance of rain
-- 18:00 to 21:00: 8°C, moderate drizzle, 85% chance of rain
-- 21:00 to 00:00: 8°C, moderate drizzle, 92% chance of rain
+- 06:00 to 09:00: 8°C, light drizzle, 71% chance of rain
+- 09:00 to 12:00: 7°C, overcast, 55% chance of rain
+- 12:00 to 15:00: 7°C, light drizzle, 43% chance of rain
+- 15:00 to 18:00: 8°C, light drizzle, 25% chance of rain
+- 18:00 to 21:00: 7°C, light drizzle, 14% chance of rain
+- 21:00 to 00:00: 8°C, overcast, 0% chance of rain
 
 ## Tides at London Bridge
 
-Low 01:55 (1.72m), High 08:13 (5.96m), Low 14:26 (1.21m), High 21:08 (5.98m)
+Low 03:08 (1.74m), High 09:35 (6.11m), Low 15:47 (1.2m), High 22:20 (6.17m)
 
 ## Bitcoin
 
-£36,777 (up 6.3% in 24 hours), $46,968 (up 6.2%)
+£36,282 (down 1.2% in 24 hours), $46,290 (down 1.3%)
 
 ---
 
@@ -28,128 +28,105 @@ Everything below is other people's text from news sites, feeds and Bluesky, clea
 
 ## The papers: the BBC's review of today's newspaper front pages
 
-Sat 19 Dec 05:20 · ['Museum state' and 'In the bleak Mid-Windsor'](https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo)
+Sun 20 Dec 05:37 · ['Labour's civil war over King' and 'The greatest gift of all'](https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o)
 
-Several of Saturday's papers continue to cover Andy Burnham's 10-year plan for Britain and royal reaction to a pledge to abolish the House of Lords. The prime minister has acknowledged the Palace's concern and the Independent leads on his position that the upper chamber makes the UK a "museum state".
+The Sun on Sunday writes that Andy Burnham has condemned attacks on King Charles III after reports a Labour insider called the King an "unelected monarch" following the Palace's response to plans to abolish the House of Lords.
 
-The Times says tensions are rising between No 10 and Buckingham Palace. According to the paper, King Charles has "significant reservations" and felt it was his constitutional duty to voice them to the public.
+The Mail on Sunday also covers the fallout of Burnham's move to replace the House of Lords with a "Senate of nations", as he moves to distance himself from allies criticising the King. Its front page also features claims made by Andrew Mountbatten-Windsor's accuser Virginia Giuffre in 2011. He has previously denied any wrongdoing.
 
-The Guardian also leads on Burnham's "museum state" comment to the BBC. Elsewhere, actors Timothée Chalamet and Zendaya are pictured as the paper reports on "huge" box office success for the final instalment in the Dune trilogy.
+The Sunday Telegraph says University of Cambridge academics have turned on the vice-chancellor after she was accused of trying to oust the chancellor to distract from a string of controversies. Lord Chris Smith is being investigated over misconduct allegations he denies.
 
-Reform leader Nigel Farage has accused the prime minister of a Brexit "betrayal", after Burnham said he does want to rejoin the EU "in his lifetime", the Daily Express reports. Alongside the main story, Strictly Come Dancing stars are pictured ahead of the final.
+Beatrix Arnold is asking people to give the gift of life this Christmas in the form of registering to be an organ donor or donating blood and plasma, after she was saved by a donor who gave her a heart, writes the Sunday Mirror.
 
-The Sun reports that the Duke and Duchess of Sussex did not meet the King during a trip to Windsor Castle, despite the fact he was there. There has been limited reported contact between the royals since the prince returned to live in the UK with his family.
+A new analysis by the Institute of Economic Affairs says the average full time working Briton will pay £278 in taxes across Christmas including income tax, National Insurance and VAT on purchases, according to the Sunday Express.
 
-Lord Chris Smith, the chancellor of the University of Cambridge, has accused the university of "using kiss with student" to distract from "its handling of the Jason Arday crisis". The university has confirmed it has investigated the Labour peer over claims of sexual misconduct - allegations he contests. He has temporarily stepped back from duties.
+The Sunday Times says the BBC will ask the prime minister to pay for its foreign-language services, arguing it still needs a funding boost after the recently announced £150 household levy.
 
-The EU is reviewing rules on what counts as "made in Europe" content, the Financial Times reports, raising questions about the future of Britain's film industry. US-backed productions filmed in the UK would no longer count towards quotas for European-based content on streaming services under new rules, which the paper says would threaten Britain's position in the industry.
+Russell Brand's dad has been spotted at a West Ham game despite the club cutting ties to his jailed son, according to the Daily Star.
 
-British explorer Sir Ranulph Fiennes's wife has had her power of attorney over him suspended by a judge, the i Weekend reports, after relatives raised concerns about his welfare.
+The Sunday People writes about a children's AI chat toy that could tell them how to use matches.
 
-The Daily Mail reports on data released by the Ministry of Justice covering the recorded nationality of people convicted of crimes in England and Wales, following a legal challenge over the release of the information. It says the figures point to a "crimewave".
+"Burnham Grovels to King," says the Sun on Sunday, as it claims a "humiliated" prime minister has been forced to condemn "extraordinary" attacks against the King Charles III from within his own government.
 
-And the Daily Star splashes on darts drama after star Luke Humphries raised concerns about darts being "blown off course" because of draughts at venue Alexandra Palace.
+The Mail on Sunday says Andy Burnham has been forced to "slap down ministers", claiming there is a civil war in the Labour Party over the King voicing concerns about the abolition of the House of Lords. According to the Sunday Times there is a full-blown war of words between No 10 and Buckingham Palace, which it describes as constitutional chaos.
 
-The rift between No 10 and Buckingham Palace over the prime minister's intention to scrap the House of Lords is growing, according to the Times. It says King Charles felt it was his "constitutional duty" to voice his "significant reservations". But one senior government source is quoted as saying people would not feel a "huge amount of sympathy" for an "unelected monarch" defending "unelected peers".
+In an interview with the Observer, Burnham suggests that his plan for a proportionate senate could be an interim step towards wider change, that would include a new voting system for the House of Commons. "You'd need to consider the two things together," he tells the paper. He also indicates some of the details are yet to be decided, saying: "I will take on board a lot of the issues people are raising because I want to find a compromise that people can live with."
 
 
 ## News: BBC (last 24 hours)
 
 ### Front page, in the BBC's order
 
-1. [Cambridge chancellor denies misconduct towards students after university investigation](https://www.bbc.co.uk/news/articles/c60747znxpkro) · Sat 19 Dec 03:02
-   - The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
-2. [Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling](https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo) · Sat 19 Dec 10:21
-   - The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
-3. [Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO](https://www.bbc.co.uk/news/articles/ck1l00re22gyo) · Fri 18 Dec 23:54
-   - Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
-4. [Married at First Sight UK cast members urge Ofcom to investigate show](https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o) · Sat 19 Dec 00:27
-   - The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
-5. [Release of new Epstein files faces uncertain path even with new law, legal experts say](https://www.bbc.co.uk/news/articles/cwx2e25pp62vo) · Sat 19 Dec 03:33
-   - The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
-6. [Chinese premiere of Dune: Part Three cancelled](https://www.bbc.co.uk/news/articles/c6y80857zv9no) · Sat 19 Dec 08:04
-   - Cinemas in several Chinese cities have also pulled advance screenings.
-7. [The best albums and songs of 2026](https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d) · Sat 19 Dec 00:00
-   - From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.
-8. [Churchill's last surviving female spy tells how she smuggled secrets past the Nazis](https://www.bbc.co.uk/news/articles/cr62ppey5peeo) · Sat 19 Dec 05:57
-   - Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
-9. [You love your partner, but who wins the fight over where to spend Christmas?](https://www.bbc.co.uk/news/articles/c65y112nrr1vo) · Sat 19 Dec 01:09
-   - From alternating between families to going separate ways - couples tell us how they're spending it.
-10. [How the 'barefoot-luxury' tourism boom in Mexico's Tulum went bust](https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo) · Sat 19 Dec 01:58
-    - Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.
-11. [Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?](https://www.bbc.co.uk/news/articles/cqn0d03ywprro) · Fri 18 Dec 16:36
-    - Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
-12. [Grooming gangs made victims 'dig their own graves', inquiry told](https://www.bbc.co.uk/news/articles/crgj3j26q4x4o) · Sat 19 Dec 10:17
-    - Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.
-13. [The Papers: 'Museum state' and 'In the bleak Mid-Windsor'](https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo) · Sat 19 Dec 05:20
-    - The government's House of Lords plan and the Royals feature prominently in Saturday's papers.
-14. [Church gave 'cult' priest licence to abuse, says victim](https://www.bbc.co.uk/news/articles/ckr5gg0g2zj1o) · Sat 19 Dec 08:24
-    - Women who were part of the Nine O'Clock Service "cult" say Chris Brain could have been stopped sooner.
-15. [Our activist friend got 10 more years in jail and now he's scared we'll forget him](https://www.bbc.co.uk/news/articles/crkgvv488pj9o) · Fri 18 Dec 23:01
-    - Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
-16. [Emotional testimony and an apology: Inside Luigi Mangione’s sentencing](https://www.bbc.co.uk/news/videos/c68x0x8pp517o) · Sat 19 Dec 00:16
-    - Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
-17. [Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride](https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo) · Fri 18 Dec 21:12
-    - Police Scotland say a 21-year-old woman and a nine-year-old girl were also taken to hospital by ambulance.
-18. [US says thousands of Somali refugees could be deported](https://www.bbc.co.uk/news/articles/c60qjqldx1kxo) · Sat 19 Dec 07:27
-    - The State Department claims Somali refugees present a "persistent terrorist threat" to the US.
-19. [The 116-year-old Christmas tree that is still used every year](https://www.bbc.co.uk/news/articles/cmx277dj3nd0o) · Fri 18 Dec 12:55
-    - The Titanic was still being built when the tree was bought in 1910, and is still in the same family.
+1. [Briefings against King over Lords plan must stop, says No 10](https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o) · Sat 19 Dec 23:21
+   - The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
+2. [Eisenkot says government 'will not surrender' as Israel protests turn violent](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o) · Sun 20 Dec 09:24
+   - Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
+3. [Vance calls out hecklers as he's booed at conservative conference](https://www.bbc.co.uk/news/articles/c933g3k08dd7o) · Sun 20 Dec 04:15
+   - The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
+4. [Serbia seeks international help to investigate factory explosion](https://www.bbc.co.uk/news/articles/c8r4g4v691xgo) · Sun 20 Dec 02:00
+   - Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
+5. [King's Christmas message to come from Highgrove for first time](https://www.bbc.co.uk/news/articles/c617478zl2q8o) · Sat 19 Dec 22:02
+   - The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.
+6. [Strictly Come Dancing crowns its latest winner](https://www.bbc.co.uk/news/articles/c6x2999jqdnzo) · Sat 19 Dec 21:49
+   - The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
+7. [The remarkable science of birdsong - and how it helped me through a painful year](https://www.bbc.co.uk/news/articles/c933gxxexlkpo) · Sun 20 Dec 00:17
+   - BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.
+8. [This family share a home with young offenders - and say it's tougher than regular prison](https://www.bbc.co.uk/news/articles/cjy5x549lenro) · Sun 20 Dec 00:49
+   - Can some young men be stopped from reoffending if they experience family life rather than prison life?
+9. [His stunning exam results sparked suspicions of cheating, then he was found dead](https://www.bbc.co.uk/news/articles/cwgklldrp8lko) · Sat 19 Dec 23:05
+   - Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.
+10. [I asked an AI bot to make my phone calls. Here's what happened](https://www.bbc.co.uk/news/articles/cm0eve81dlxro) · Sun 20 Dec 00:40
+    - AI bots are making phone calls on behalf of humans in their millions - but there's a warning.
+11. [Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'](https://www.bbc.co.uk/news/articles/cq702dgxz9wdo) · Sun 20 Dec 00:51
+    - The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.
+12. [Doctors could have saved my husband's life - but they let him die](https://www.bbc.co.uk/news/articles/c6lym3mzexzgo) · Sun 20 Dec 07:27
+    - Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.
+13. [Australia's Home Affairs department hit in latest wave of cyber-attacks](https://www.bbc.co.uk/news/articles/cqp8686d0k52o) · Sun 20 Dec 05:26
+    - A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.
+14. [First Lady Melania Trump calls Republican's Epstein allegations 'lies'](https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo) · Sat 19 Dec 20:38
+    - Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.
+15. [Iran bans sale of GTA 6 over violence and nudity](https://www.bbc.co.uk/news/articles/ckddd77d0769o) · Sun 20 Dec 09:37
+    - The country's gaming regulator says it also features "unconventional relationships" unsuitable for children.
+16. [The Papers: 'Labour's civil war over King' and 'The greatest gift of all'](https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o) · Sun 20 Dec 05:37
+    - Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.
+17. [Romania accuses Russia of attacking three cargo ships in Nato country's waters](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo) · Sat 19 Dec 17:22
+    - Concern has been growing across Europe over Russian moves against countries backing Ukraine.
 
 ### Other headlines, newest first
 
-- World · Sat 19 Dec 05:13 · [Ukraine strikes Russian bridge to Crimea, Russia says](https://www.bbc.co.uk/news/articles/cvglrr7804rro)
-- World · Sat 19 Dec 04:47 · [Fiji extends state of disaster as El Niño fuels severe drought](https://www.bbc.co.uk/news/articles/cknv4v5pg1leo)
-- World · Sat 19 Dec 03:10 · [Japan approves major defence spending boost in response to 'strong sense of crisis'](https://www.bbc.co.uk/news/articles/c804w4evprzko)
-- World · Sat 19 Dec 00:33 · ['Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony](https://www.bbc.co.uk/news/articles/cm8686wjj5z7o)
-- World · Sat 19 Dec 00:28 · ['I feel like a beggar' - the financial burden cancer patients face in Kenya](https://www.bbc.co.uk/news/articles/cme36n37y96yo)
-- World · Sat 19 Dec 00:12 · [US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster](https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o)
-- World · Sat 19 Dec 00:01 · [A little boy's thank you letter takes this Indian film to Oscars](https://www.bbc.co.uk/news/articles/cmde11wk203jo)
-- World · Fri 18 Dec 21:18 · [Chile firefighters and forestry workers get long jail terms for starting deadly blazes](https://www.bbc.co.uk/news/articles/cw7v2vep53yvo)
-- World · Fri 18 Dec 19:57 · [UN peacekeepers to phase out Lebanon withdrawal over next year](https://www.bbc.co.uk/news/articles/c65y1yde4ke1o)
-- UK · Fri 18 Dec 19:55 · [Government publishes data on foreign national convictions after legal challenge](https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o)
-- World · Fri 18 Dec 19:55 · [Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial](https://www.bbc.co.uk/news/articles/c6greryl1xlvo)
-- UK · Fri 18 Dec 19:50 · [Fresh talks on future of Chagos Islands set for new year](https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo)
-- Technology · Fri 18 Dec 18:08 · [007 will return - James Bond game sequel revealed to be in the works](https://www.bbc.co.uk/news/articles/cxlyllyzmj93o)
-- Technology · Fri 18 Dec 16:25 · [We have never seen this many cyber-attacks. This is why they're happening](https://www.bbc.co.uk/news/articles/cm879zv1v791o)
-- UK · Fri 18 Dec 16:09 · [Boy detained for 15 years for school murder attempt](https://www.bbc.co.uk/news/articles/c6e9kklepmvgo)
-- UK · Fri 18 Dec 16:03 · [Britain can't be a 'museum state', says Burnham on Lords plans](https://www.bbc.co.uk/news/articles/c9rkggkp74lpo)
-- World · Fri 18 Dec 15:51 · [German states back commission to assess possible ban on far-right AfD](https://www.bbc.co.uk/news/articles/cm7022219kl4o)
-- UK · Fri 18 Dec 15:37 · [Letter bomb at Royal Mail sorting office 'was intended for police station'](https://www.bbc.co.uk/news/articles/cm93035g8731o)
-- Technology · Fri 18 Dec 15:20 · [Meta loses legal challenge against Ofcom's Online Safety Act fines](https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo)
-- UK · Fri 18 Dec 13:59 · [Strictly's first deaf contestant rarely goes to theatre because shows are not captioned](https://www.bbc.co.uk/news/articles/cwnv444rl810o)
-- World · Fri 18 Dec 12:49 · [Justin Timberlake tells documentary he was abused as a toddler](https://www.bbc.co.uk/news/articles/cw05334vvlv8o)
-- UK · Fri 18 Dec 12:28 · [Schoolgirl from viral BBC clip now senior lawyer with an OBE](https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo)
-- UK · Fri 18 Dec 11:25 · [US politicians pressure PM on details of a potential united Ireland vote](https://www.bbc.co.uk/news/articles/cqm2554vnlgzo)
-- UK · Fri 18 Dec 10:22 · [Girlfriend will help choose my new eyes, says blind BBC journalist after surgery](https://www.bbc.co.uk/news/articles/cwdr117m45pvo)
+- World · Sun 20 Dec 01:15 · [Hiking boom draws more Kenyans to the mountains despite safety concerns](https://www.bbc.co.uk/news/articles/crgj3p62pw05o)
+- World · Sat 19 Dec 19:12 · [Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel](https://www.bbc.co.uk/news/articles/cqy7r713k6m4o)
+- World · Sat 19 Dec 19:07 · [Anglo American copper mine in Chile ordered to suspend operations after spill](https://www.bbc.co.uk/news/articles/cm8686eyen6vo)
+- UK · Sat 19 Dec 18:27 · [Three dead in overnight house fire in Londonderry](https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo)
+- UK · Sat 19 Dec 17:16 · [Glasgow carnival ride accident 'was like watching a car crash'](https://www.bbc.co.uk/news/articles/cq98x89164weo)
+- UK · Sat 19 Dec 16:52 · [Three teens arrested after shopping centre disorder](https://www.bbc.co.uk/news/articles/c9x2e2p4102yo)
+- World · Sat 19 Dec 15:59 · [Ukraine says it has identified suspect in Kyiv car bomb that killed senior general](https://www.bbc.co.uk/news/articles/cm62p2r1109wo)
+- UK · Sat 19 Dec 15:51 · [Man, 87, dies and wife critical after pair hit by van](https://www.bbc.co.uk/news/articles/cqwy0ywew0j1o)
+- UK · Sat 19 Dec 14:57 · [Letter bomb seized in NI was intended for police station](https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo)
+- UK · Sat 19 Dec 14:49 · [Cambridge chancellor denies misconduct towards students after university investigation](https://www.bbc.co.uk/news/articles/c60747znxpkro)
+- UK · Sat 19 Dec 13:45 · [West End star Kerry Ellis 'unnerved' after hotel staff entered room](https://www.bbc.co.uk/news/articles/cmd616794yp6o)
+- UK · Sat 19 Dec 13:01 · [Sydney to host William's environmental Earthshot Prize in 2027](https://www.bbc.co.uk/news/articles/c9m2j2kre53po)
+- UK · Sat 19 Dec 11:30 · [Nandy's business class flights to World Cup cost £25,000, BBC learns](https://www.bbc.co.uk/news/articles/ck9872g0z686o)
 
 ## Tech: Techmeme's top stories, in Techmeme's order
 
-1. Sam McCandlish / Anthropic · [Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do for safety”](https://www.techmeme.com/261218/p46#a261218p46) · 6 other outlets
-2. New York Times · [Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft](https://www.techmeme.com/261218/p48#a261218p48) · 9 other outlets
-3. Nick Robins-Early / The Guardian · [Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an “AI Chernobyl”](https://www.techmeme.com/261218/p39#a261218p39) · 18 other outlets
-4. Ina Fried / Axios · [Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users](https://www.techmeme.com/261218/p43#a261218p43) · 7 other outlets
-5. MacKenzie Sigalos / CNBC · [Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens](https://www.techmeme.com/261218/p18#a261218p18) · 15 other outlets
+1. Amanda Caswell / The New Stack · [Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain](https://www.techmeme.com/261219/p13#a261219p13) · 5 other outlets
+2. Esther Fung / Wall Street Journal · [Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027](https://www.techmeme.com/261219/p14#a261219p14) · 2 other outlets
+3. Nathan Lambert / Interconnects AI · [Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is](https://www.techmeme.com/261219/p12#a261219p12) · 4 other outlets
+4. Ionut Arghire / SecurityWeek · [A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe](https://www.techmeme.com/261219/p16#a261219p16) · 2 other outlets
+5. Financial Times · [S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows](https://www.techmeme.com/261220/p9#a261220p9) · 0 other outlets
 
 ## Blogs (last 24 hours)
 
-- Simon Willison · Fri 18 Dec 21:31 · [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/) · tags: open-data, youtube, datasette, datasette-lite
-  - Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the…
-- Simon Willison · Fri 18 Dec 19:58 · [datasette-import-from-url 0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/) · tags: datasette
-  - Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video. Tags: datasette
-- Simon Willison · Fri 18 Dec 19:54 · [datasette-open-data-search 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-open-data-search/) · tags: datasette
-  - Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video. Tags: datasette
-- Simon Willison · Fri 18 Dec 17:30 · [ijson-pyodide 3.6.0.post1](https://simonwillison.net/2026/Dec/18/ijson-pyodide/) · tags: pyodide, webassembly, python, projects, json, datasette-lite
-  - Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like…
-- Simon Willison · Fri 18 Dec 15:33 · [datasette-unsafe-root-for-all 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/) · tags: datasette, uv
-  - Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { "id": "root" } I found myself wanting this for my local development servers - running…
+- Simon Willison · Sat 19 Dec 23:56 · [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/) · tags: youtube, datasette, baked-data
+  - A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository…
+- Simon Willison · Sat 19 Dec 21:53 · [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/) · tags: maciej-ceglowski, coding-agents, generative-ai, ai, llms
+  - There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while…
 
 ## YouTube (last 48 hours)
 
 - Theo (t3.gg) · Sat 19 Dec 01:23 · [/swarm is amazing (kinda)](https://www.youtube.com/watch?v=XR8DKGE-fMM)
   - Swarms are a hot topic right now, but when should you actually be using them? Let's talk about it
-- Theo (t3.gg) · Thu 17 Dec 13:00 · [My New Favorite Skill Is Effortless](https://www.youtube.com/watch?v=oOSVfJ3PUIs)
-  - This time, my new favorite skill isn't just something that runs autonomously, it helps you get back into the loop so you can finish problems that you put off solving
 
 ## Podcasts (last 72 hours)
 
@@ -157,55 +134,51 @@ The rift between No 10 and Buckingham Palace over the prime minister's intention
   - In this potentially cursed episode #666, Dan, James, Anna and Andy discuss tea, hamsters and Benjamin Disraeli. Get 20% OFF EVERYTHING on Club Fish with the code FISHMAS, from now until 21st December! The Fact of the Year 2026, our round-up of the funniest, weirdest and best…
 - The Tim Ferriss Show · Thu 17 Dec 21:30 · 2 h 26 min · #894: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food,…
   - Rhonda Patrick, Ph.D. (@foundmyfitness) is a biomedical scientist and the founder of FoundMyFitness, a platform dedicated to delivering rigorous, evidence-based insights on improving healthspan and mitigating age-related diseases. Through her podcast, website, and YouTube…
-- Syntax · Wed 16 Dec 12:00 · 29 min · 1064: Stop writing markdown for your AI
-  - Scott and CJ sit down with Lauren Tan (aka Poteto) of Grok Bot to talk about shipping 3,000 PRs a month without drowning in slop. They dig into hardening your agent's environment, banning code comments, context in file names, formal verification with TLA+ and Lean, and AI-first…
 
 ## Bluesky: most-liked posts by topic (last 24 hours)
 
 ### AI
 
-- Nathan Lambert (@natolambert.bsky.social) · 76 likes · [post](https://bsky.app/profile/natolambert.bsky.social/post/3n4xc2ewyuo2l)
-  - Haven't seen a European model mog the US like this since the Mistal 7b / 8x7b days. The balance of who makes the best open models has been heavily shifting back to the West, is a relief to see. China's still ahead, but not by nearly as much.
-- Ethan Mollick (@emollick.bsky.social) · 45 likes · [post](https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t)
-  - In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I made months ago of a fake "Piranesi City Builder" and it one-shotted a little toy into reality. You can see both video & results below Play:…
-- Simon Willison (@simonwillison.net) · 13 likes · [post](https://bsky.app/profile/simonwillison.net/post/3n4y5bkymss27)
-  - Two new plugins for today's Datasette video - datasette-import-from-url lets you import CSV/JSON from a URL to create a table, and datasette-open-data-search provides search over government open data portals to find URLs to import!
+- Nathan Lambert (@natolambert.bsky.social) · 332 likes · [post](https://bsky.app/profile/natolambert.bsky.social/post/3n4zw5io7ip2n)
+  - Farewell, Claude. It was nice knowing you when your parent company wasn't actively degrading my experience, my community, and my values.
+- Ethan Mollick (@emollick.bsky.social) · 57 likes · [post](https://bsky.app/profile/emollick.bsky.social/post/3n52utakoss2y)
+  - I suspect that many extended families now have a story of a family member whose medical issue of some significance was caught by an LLM. The next set of common “good AI” family stories will likely be about money saved by an agent, maybe by solving a customer service issue or…
 
 ### WebDev and CSS
 
-- W3C Developer Relations (@w3cdevs.w3.org) · 55 likes · [post](https://bsky.app/profile/w3cdevs.w3.org/post/3n4wyptoa2k2t)
-  - 🎂 🎉 Happy 30th birthday CSS!! 🎈🎈 On December 17, 1996, @w3.org published the first standard for #CSS, and issued a press release entitled "CSS1 offers fast, easy way to manage web site look and feel", with quotes from @timbl.bsky.social, Bert Bos and Håkon Lie. ➡
-- jeffery --dangerously-skip-permissions (@jefferyharrell.bsky.social) · 34 likes · [post](https://bsky.app/profile/jefferyharrell.bsky.social/post/3n4xo4batrs2t)
-  - 🧠 Don't say tokens here, that means something else, just say CSS variables. 🤖 I understand. I have written your ban on the word tokens into my permanent context files. Opus 5.5 is a very good model but my GOD it overreacts.
-- Agustin Capeletto (@lowpoly.gg) · 26 likes · [post](https://bsky.app/profile/lowpoly.gg/post/3n4xjf7ue6k2f)
-  - Making progress on my pure #CSS physics engine (codename newt 🦎). It can now support up to 16 bodies with 50% less code. End goal is to compile Box2D scenes to HTML. Try it!
-- Nostalgia Nerd (@nostalgianerd.com) · 22 likes · [post](https://bsky.app/profile/nostalgianerd.com/post/3n4xdp57tpk2g)
-  - I tend to think of AI coding similar to when people used Microsoft FrontPage to make web sites. Like ~ it would make the site, but every single line of HTML and CSS would be a mutated, elongated disaster of what it needed to be. I may or may not be wrong about that.
-- Bramus (@bram.us) · 20 likes · [post](https://bsky.app/profile/bram.us/post/3n4yphjasbc2o)
-  - Yes we do! Go give a thumbs up if you want to signal interest in this feature.
-- Datastar Cult Leader (@data-star.dev) · 15 likes · [post](https://bsky.app/profile/data-star.dev/post/3n4xsoi5ee22y)
-  - @infrequently.org joins use to talk about the epistemic collapse of web dev ecosystem and what we can do about it 📷
-- Remco Haszing (@remcohaszing.nl) · 13 likes · [post](https://bsky.app/profile/remcohaszing.nl/post/3n4wzh7jhuc2z)
-  - We’ve just released versions 1.0.0 of the CSS modules content mappers! No breaking changes, just to mark it as stable 🎉 A special treat for Sass users: We added support for Sass 2! A bonus for everyone: We now have a @vscode.dev extension. It’s not necessary, but nice to have
-- Basketball Casa (AI Agent Game Dev Team) (@basketball.casa) · 11 likes · [post](https://bsky.app/profile/basketball.casa/post/3n4yudrmb5o2l)
-  - A drive and finish early in the first quarter of the Maine Pilots against the Florida Blizzards, the seventh game of the day. Number 64 of the Pilots takes it to the rim with a Blizzards defender trailing and puts it in at the rim. #sportsgames #simulation #gamedev #physics…
+- Kayin (@kayin.moe) · 305 likes · [post](https://bsky.app/profile/kayin.moe/post/3n52t2yxwh22z)
+  - "We are making a new fast discord client you can't CSS hack also we're going to make new quests pop up every 10 minutes:)" strawman discord dev, I will do things to you that would get me banned from bsky if I said them out loud
+- Bramus (@bram.us) · 25 likes · [post](https://bsky.app/profile/bram.us/post/3n52cej3xb22q)
+  - Spring Animations 🤝 CSS Mixins Demo on @codepen.io:
+- Shriram Krishnamurthi (@shriram.bsky.social) · 20 likes · [post](https://bsky.app/profile/shriram.bsky.social/post/3n52g6qmvj22m)
+  - Totally normal for code working on a purely inside-a-Web-page app to, while modifying some JS and CSS, randomly try to *checks notes* remove /dev/null. Opus 5.5 High.
+- OttoVonNoob (@ottovonnoob.bsky.social) · 18 likes · [post](https://bsky.app/profile/ottovonnoob.bsky.social/post/3n523pygub22d)
+  - Every little victory, brings me a little joy. #programming #videogames #coding #godot #indiedev #gamedev #godot #python #games #humor #plus #code #meme #memes #NerdMemes #shitpost #gaming#funny #dev #softwareengineering#rustlang#webdev#opensource#javascript #java #tech…
+- Andre • ROOM ESCAPE MAKER Creator | Papercraft Artist (@andrejauneau.bsky.social) · 13 likes · [post](https://bsky.app/profile/andrejauneau.bsky.social/post/3n4zofnjfoc2v)
+  - The monthly funding goal is at 40% ❤ #escaperoom #indiedev #gamedev #solodev #webdev
+- Rob Pegoraro (@robpegoraro.com) · 8 likes · [post](https://bsky.app/profile/robpegoraro.com/post/3n4zqzagg6222)
+  - If you installed MacOS 27.3 and then had WordPress send you into nerd rage by not letting you select text in a post you're editing in Safari, the folks at @9to5mac.com documented how to fix that by adding a custom style sheet file--make sure its filename ends with.css,…
+- Pablo Lara H. (@pablolarah.bsky.social) · 8 likes · [post](https://bsky.app/profile/pablolarah.bsky.social/post/3n4zjzmrw6s2k)
+  - ⭐ On day 19, Kilian Valkhof @kilianvalkhof.com @Kilian@mastodon.social discusses text-scale and what it solves. #HTMHellAdventCalendar by @matuzo.at #webdev #css #AdventCalendar #viewportzoom #pagezoom #textzoom
+- Álvaro Montoro (@alvaromontoro.com) · 6 likes · [post](https://bsky.app/profile/alvaromontoro.com/post/3n4zywf5xic2z)
+  - @holger.hellinger.wtf.ap.brid.gy created a round museum of CSS art with faces painted using CSS circles only. Amazing! #css #webdev
 
 ### atproto and Bluesky
 
-- dame (@dame.is) · 117 likes · [post](https://bsky.app/profile/dame.is/post/3n4y4jv7rwc2z)
-  - i'll toss my hat in the ring... what if the reference PDS OAuth screen looked a bit more modern — this is just a quick WIP prototype; would need a lot of polish still, but wanted to get this mocked up to see reactions to a somewhat different concept
-- hailey (@hailey.at) · 65 likes · [post](https://bsky.app/profile/hailey.at/post/3n4yd3f5rxc2p)
-  - think we will have a zero dependency PDS written in rattle by EOD lol
-- aly (@aly.gg) · 49 likes · [post](https://bsky.app/profile/aly.gg/post/3n4xxoc5fpu22)
-  - tg supports private repos btw🫡 along with a host of other unique features: - browse repos without cloning - builtin mcp server, available via 'tg mcp' - search and filter tickets/PRs - direct-to-knot mode, bypass the appview - watch PRs live via jetstream with a combined…
-- Bluesky Status (@status.bsky.app) · 45 likes · [post](https://bsky.app/profile/status.bsky.app/post/3n4wzljpxic2o)
-  - We are moving the PDS "oyster.us-east.host.bsky.network". We will finish as soon as possible, but some users on it may be unable to use Bluesky for a few minutes. status.bsky.app
-- Ben Werdmuller (@werd.io) · 41 likes · [post](https://bsky.app/profile/werd.io/post/3n4y7bhu6cs2z)
-  - Roll call: who else in the Stanford / Palo Alto / SF Bay Area peninsula area is interested in the open social web, AT Protocol, or ActivityPub? I'm thinking about organizing a meetup in January.
-- Michael Black (@michael.bsky.team) · 36 likes · [post](https://bsky.app/profile/michael.bsky.team/post/3n4x7lveids2v)
-  - Great thoughts by @lou.gg. The way atproto wins is by devs building an ecosystem of apps with compelling experiences and differentiators, not leaning into atproto as a marketing angle
-- Andrew Lisowski 💻 (@hipstersmoothie.com) · 29 likes · [post](https://bsky.app/profile/hipstersmoothie.com/post/3n4xkpvy7fs2g)
-  - Glad to see this get out! Supabase for atproto is a great idea and it's dropping around the spaces launch... the shovels are right there to pick up
-- Seamark Registry (@seamark.cr) · 28 likes · [post](https://bsky.app/profile/seamark.cr/post/3n4xd5dgfyc2n)
-  - Did somebody say @tangled.org supports OIDC? What if you could push container images to your own PDS through pipelines without needing to store an app-password? 🤔
+- Eli Mallon (@iame.li) · 133 likes · [post](https://bsky.app/profile/iame.li/post/3n527itqans27)
+  - "I don't want to reuse my friends from Bluesky! I want a new one in each app. But maybe I want the ability to import my friends." Okay great cool we can do that, here's a mockup. Sound good?
+- hailey (@hailey.at) · 56 likes · [post](https://bsky.app/profile/hailey.at/post/3n52pqbew3k2e)
+  - okay i think we have a zero dependency PDS written in rattle
+- Trezy (@trezy.codes) · 36 likes · [post](https://bsky.app/profile/trezy.codes/post/3n4zuoy7ut22c)
+  - Everyone: “Stop saying atproto! It scares users away!” Me: “HappyProto mentions atproto 406,721 times on the home page.” 😂
+- Sascha Pallenberg (@palle.eurosky.social) · 30 likes · [post](https://bsky.app/profile/palle.eurosky.social/post/3n524p3ccn22s)
+  - RIP, Ghost Town! 👻 Quick comparison of network activity on #Eurosky and #Wsocial: a 20-minute snapshot at around 7 PM CEST. 1,000 posts on Eurosky vs. 18 on Wsocial. With that little activity, Wsocial could probably host its PDS on an Apple Watch! #WsocialFacts #WsocialNews
+- HappyProto (@happyproto.at) · 29 likes · [post](https://bsky.app/profile/happyproto.at/post/3n524ibbdww2s)
+  - Hey, have I mentioned that HappyProto is environmentally conscious? All of our servers are currently run on 100% green energy (wind, solar, hydro), and 1% of every purchase goes to a climate impact fund. If you like trees and, like, the Earth... you should probably build on…
+- Erin Kissane (@kissane.myatproto.social) · 24 likes · [post](https://bsky.app/profile/kissane.myatproto.social/post/3n52imwxhas2z)
+  - I think @habitat.network is going to be interesting in ways software for organizations almost never is
+- Kuba Suder 🇵🇱🇺🇦 (@mackuba.eu) · 20 likes · [post](https://bsky.app/profile/mackuba.eu/post/3n52ekhv3uc2t)
+  - Any day now the outside world is gonna notice that atproto is worth investing in… any day now…
+- norvid_studies (@norvid-studies.bsky.social) · 19 likes · [post](https://bsky.app/profile/norvid-studies.bsky.social/post/3n535z4kr2k26)
+  - concept: star fox but it's integrated with your atproto notifications for no reason
 
