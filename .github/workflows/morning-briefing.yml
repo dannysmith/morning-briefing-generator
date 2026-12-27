@@ -2,8 +2,8 @@ name: Morning Briefing
 
 on:
   schedule:
-    # 04:47 UTC: after Danny's late nights and before he plans, in both GMT and BST. The odd
-    # minute avoids the queue of jobs scheduled on the hour.
+    # Only a backup, because GitHub starts it hours late. The Cloudflare Worker in `worker/`
+    # starts the workflow on time, through workflow_dispatch.
     - cron: '47 4 * * *'
   workflow_dispatch:
 
@@ -16,10 +16,22 @@ jobs:
     steps:
       # Pinned to commits, because this job can write to main and tags can be moved.
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - name: Skip the backup run if today's briefing exists
+        id: existing
+        if: github.event_name == 'schedule'
+        run: |
+          if [ -f "dailybriefs/$(TZ=Europe/London date +%Y-%m-%d).md" ]; then
+            echo "Today's briefing already exists"
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        if: steps.existing.outputs.found != 'true'
       - run: bun install --frozen-lockfile --production
+        if: steps.existing.outputs.found != 'true'
       - run: bun run generate
+        if: steps.existing.outputs.found != 'true'
       - name: Commit and push the briefing
+        if: steps.existing.outputs.found != 'true'
         run: |
           git config user.email "action@github.com"
           git config user.name "Morning Briefing Bot"

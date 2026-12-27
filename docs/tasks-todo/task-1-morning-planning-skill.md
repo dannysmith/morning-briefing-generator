@@ -31,7 +31,7 @@ Both reviews were done on 19 Dec by fresh subagents, and their main claims were 
 
 ## How it works
 
-1. **The Action** runs `bun run generate` at 04:47 UTC and commits `dailybriefs/latest.md`, plus a dated copy. It's early enough to be ready before Danny plans, and the odd minute avoids the queue of jobs scheduled on the hour.
+1. **The Action** runs `bun run generate` at 04:47 UTC and commits `dailybriefs/latest.md`, plus a dated copy. It's early enough to be ready before Danny plans. GitHub's own schedule runs hours late, so a Cloudflare Worker (`worker/`) starts it, and GitHub's schedule is the backup.
 2. **The skill** (`skill/SKILL.template.md`) curls that file, reads today's and tomorrow's calendar events and the last three daily notes, gives one briefing, then coaches a plan and writes it to the daily note.
 3. **The Day Log connector** (`~/dev/dailynote-claude`) reads and writes the daily note. `read_recent_notes` returns up to a week of notes, read-only. The window is `RECENT_DAYS` in the worker's `wrangler.jsonc`.
 

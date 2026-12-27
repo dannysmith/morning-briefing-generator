@@ -1,0 +1,13 @@
+{
+  "name": "morning-briefing-trigger",
+  "main": "index.ts",
+  "compatibility_date": "2026-12-01",
+  // It only runs on its schedule, so it has no public URL.
+  "workers_dev": false,
+  "preview_urls": false,
+  // 04:47 UTC: after Danny's late nights and before he plans, in both GMT and BST.
+  "triggers": { "crons": ["47 4 * * *"] },
+  "observability": { "enabled": true },
+  // Deploying fails until this secret is set.
+  "secrets": { "required": ["GITHUB_TOKEN"] },
+}
