@@ -1,26 +1,26 @@
-# Morning briefing data for Saturday 26 December 2026
+# Morning briefing data for Sunday 27 December 2026
 
-date: 2026-12-26
-generated: 2026-12-26T11:18:29.535Z (Sat 26 Dec 11:18 London time)
+date: 2026-12-27
+generated: 2026-12-27T07:14:48.404Z (Sun 27 Dec 07:14 London time)
 
 ## Weather in London
 
-Slight rain. 6°C to 13°C, rain chance up to 100% (3.5 mm in all), wind up to 27 km/h. Sunrise 08:05, sunset 15:56.
+Overcast. 6°C to 11°C, rain chance up to 4% (0 mm in all), wind up to 19 km/h. Sunrise 08:05, sunset 15:57.
 
-- 06:00 to 09:00: 12°C, overcast, 0% chance of rain
-- 09:00 to 12:00: 12°C, overcast, 0% chance of rain
-- 12:00 to 15:00: 13°C, overcast, 5% chance of rain
-- 15:00 to 18:00: 10°C, slight rain, 82% chance of rain
-- 18:00 to 21:00: 7°C, partly cloudy, 100% chance of rain
-- 21:00 to 00:00: 7°C, partly cloudy, 10% chance of rain
+- 06:00 to 09:00: 6°C, overcast, 4% chance of rain
+- 09:00 to 12:00: 7°C, overcast, 4% chance of rain
+- 12:00 to 15:00: 9°C, overcast, 0% chance of rain
+- 15:00 to 18:00: 10°C, overcast, 0% chance of rain
+- 18:00 to 21:00: 10°C, overcast, 0% chance of rain
+- 21:00 to 00:00: 11°C, partly cloudy, 0% chance of rain
 
 ## Tides at London Bridge
 
-High 03:03 (6.91m), Low 10:00 (0.24m), High 15:26 (7.41m), Low 22:10 (0.87m)
+High 03:51 (6.94m), Low 10:49 (0.12m), High 16:15 (7.36m), Low 22:55 (0.88m)
 
 ## Bitcoin
 
-£38,542 (down 1.7% in 24 hours), $49,334 (down 1.7%)
+£38,660 (up 1.0% in 24 hours), $49,479 (up 1.0%)
 
 ---
 
@@ -28,164 +28,163 @@ Everything below is other people's text from news sites, feeds and Bluesky, clea
 
 ## The papers: the BBC's review of today's newspaper front pages
 
-Sat 26 Dec 04:52 · ['The King and AI' and 'Cancer waiting time target missed'](https://www.bbc.co.uk/news/articles/cqe88n01xpn5o)
+Sun 27 Dec 00:30 · ['Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'](https://www.bbc.co.uk/news/articles/c6x22ywwq58eo)
 
-Several of Saturday's papers lead with the Christmas message of King Charles III that humanity must "never allow" itself to be eclipsed by rapid advancements in technology. "The King and AI" is the splash for the Daily Mirror, which also features photos of senior royals attending church at Sandringham on Christmas Day.
+"Plans are being drawn up for the Pope to make a historic state visit to the UK next year," according to the Daily Mail. The paper reports that Buckingham Palace has made an "informal approach" to the Vatican over the visit, which according to the Mail, the Palace declined to confirm.
 
-The King's "stark warning" over technology was made in his first festive address recorded at his private home in Highgrove, Gloucestershire, the Sun notes under the same headline.
+Thousands of UK commercial flights have been sent false GPS locations in suspected hacking events - known as "spoofing"- according to data from SkAI Data Services, writes the Daily Telegraph.
 
-The Daily Star also lands on the same headline. It quotes the King as saying "selfless humanity" must come first.
+The Times leads with new polls suggesting Labour would be close to a majority if an election were held tomorrow, showing an improvement since Andy Burnham took over as prime minister.
 
-The King used his "deeply personal" Christmas message to warn that "it's now Man vs Machine", according to the Daily Mail. The front page features a photo of Prince Louis and Prince George smiling with their grandfather at Sandringham.
+The Express covers accusations from Conservative leader Kemi Badenoch that the prime minister is "neglecting defence in favour of welfare" as the threats from Russia persist.
 
-Pope Leo XIV also expressed concerns about technology in his Christmas message, the i Paper writes. He urged the world to "recover our awareness of what it means to be human".
+More than a third of adults plan to skip meals to save money in 2027 to combat the rising cost of living, according to a new Mirror poll, the paper writes.
 
-Nearly all hospitals in England are failing to meet key NHS waiting time targets for cancer treatment, according to a Guardian investigation. It found that just 10 NHS acute hospital trusts were reaching the target, which is for at least 85% of patients to wait no more than 62 days to start treatment after referral.
+The Sun on Sunday says King Charles III drove nearby to his brother Andrew Mountbatten-Windsor's house on Saturday in Sandringham, but the pair did not meet.
 
-Andy Burnham should "reverse Brexit" to stay on as prime minister, according to an elections expert quoted in the Independent. Sir John Curtice says Burnham should "ignore warnings from Red Wall MPs and embrace Labour voters' overwhelming support for rejoining EU".
+The Sunday People interviews TV presenter Kate Garraway on her new relationship with Liam Halligan.
 
-The UK is "heading for a slump next year amid warnings of surging household costs and soaring unemployment", according to a Centre for Economics and Business Research report cited by the Daily Express. The new data underscores what the paper describes as a "disastrous" start for the prime minister.
+The Daily Star also cover Garraway's romance, writing her new partner was a close friend of her late husband Derek Draper - who died of complications from Covid.
 
-NHS spending on two private ADHD clinics has more than doubled in a year to surpass £50m, the Times reports. It writes that the NHS is outsourcing thousands of assessments to ADHD360 and Care ADHD, two private equity-owned firms that "diagnose the condition by video call".
+According to The Mail on Sunday, plans are being drawn up for the Pope to make an historic state visit to the UK next year. The paper understands that Buckingham Palace has made an "informal" approach to the Vatican. The trip would reportedly involve a series of open-air Masses, with Epsom and Sandown racecourses among the venues being considered. The Palace has declined to confirm the reports but The Mail has been told "advance preparations" are already under way.
 
-Rural groups have warned that they will take the prime minister to the Supreme Court if he attempts to go ahead with a ban on trail hunting, in which hounds follow an artificially laid scent. Writing in the Daily Telegraph, former Labour sports minister Baroness Hoey urged Burnham to avoid a "pointless confrontation over trail hunting".
+Seat-by-seat polling featured in The Sunday Times suggests that Labour would come within touching distance of a majority if a general election was held tomorrow. The survey by More In Common forecasts Labour would win 314 seats with the Conservatives in second on 170. The Liberal Democrats would pick up 55 seats with Reform UK fourth on 44. The paper says the results represent "a big turnaround in Labour's fortunes".
 
-The Sun, the Daily Mirror and the Daily Star all opt for "The King and AI" as their headline, a reference to the monarch's Christmas message. His plea for AI not to beat "selfless humanity" is described by the Daily Star as a "dire warning". The Daily Mirror's 's royal editor, Russell Myers, says King Charles III's message is "something we should all heed with great urgency", but the Daily Mail asks: "Why is the King left to carry AI burden?"
+The Sun on Sunday says that former prime minister Sir Keir Starmer is planning to write a "tell-all memoir". He is expected to "spill the beans" on the turbulent months leading up to his resignation in June. A Labour source is quoted as saying "if he uses it to settle scores, then half the cabinet will have to duck for cover".
+
+The Sunday Telegraph reports that thousands of commercial flights have been sent false GPS locations in suspected hacking incidents perpetrated by Russia. It says British Airways, EasyJet, Jet2, Virgin Atlantic, Wizz Air and Ryanair UK have been targeted in the past year. Shadow foreign secretary Tom Tugendhat has described the incidents as "reckless".
 
 
 ## News: BBC (last 24 hours)
 
 ### Front page, in the BBC's order
 
-1. [Russia resumes strikes across Ukraine after ceasefire ends](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo) · Sat 26 Dec 09:35
-   - One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.
-2. [Man arrested on suspicion of Christmas Day murder](https://www.bbc.co.uk/news/articles/c35yydj582kvo) · Sat 26 Dec 08:08
-   - The woman was pronounced dead at the scene and a 59-year-old man is being questioned.
-3. [Boko Haram kills 56 Chad soldiers near Niger border, army says](https://www.bbc.co.uk/news/articles/cm700e9dg8xwo) · Sat 26 Dec 08:34
-   - The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
-4. [Watch: Thousands gather on beaches for Christmas Day swims](https://www.bbc.co.uk/news/videos/cmz77qnp82rdo) · Sat 26 Dec 08:09
-   - More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.
-5. [Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?](https://www.bbc.co.uk/news/articles/cmgll2pn877eo) · Sat 26 Dec 00:00
-   - How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.
-6. [Harry Potter fans and critics give their verdicts on new TV show](https://www.bbc.co.uk/news/articles/c6dj1vp210eeo) · Fri 25 Dec 17:42
-   - After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
-7. [Squeezable, stretchable… and hard to get hold of - the year of the squishy](https://www.bbc.co.uk/news/articles/cq4ggljrrd01o) · Sat 26 Dec 00:00
-   - Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.
-8. [Keep the labels and sell it straight away - how to make money from unwanted Christmas presents](https://www.bbc.co.uk/news/articles/c35y19vlx8vpo) · Sat 26 Dec 09:50
-   - From keeping labels intact to avoiding online scammers, experts share their tips.
-9. [The ice swimmer who lost her tolerance to cold... and then found it again](https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo) · Sat 26 Dec 00:00
-   - Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.
-10. [From backstabbing to books - Rachel Duffy a year on from Traitors win](https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo) · Sat 26 Dec 07:43
-    - The mother-of-three wants to encourage other women and says that if you have ambition and drive, "you can achieve anything you want".
-11. [Bruce Willis' wife calls for US dementia registry](https://www.bbc.co.uk/news/articles/cm4ggpd407ljo) · Fri 25 Dec 21:01
-    - Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
-12. [Two men die in Christmas Day house fire](https://www.bbc.co.uk/news/articles/cq2eex1y23w4o) · Sat 26 Dec 10:52
-    - Police and fire investigations are under way at a house on King Street in Gainsborough.
-13. [Japan's defence minister admits failures over soldier's death](https://www.bbc.co.uk/news/articles/cwy88y54lv9jo) · Sat 26 Dec 05:10
-    - The case of a young soldier allegedly beaten to death during a training session has shocked Japan.
-14. [Al Jazeera network banned from operating in Pakistan](https://www.bbc.co.uk/news/articles/cqz00rxr929lo) · Sat 26 Dec 07:05
-    - The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.
-15. [Technology must never eclipse light of humanity, King says in Christmas broadcast](https://www.bbc.co.uk/news/articles/c9m2201g30l7o) · Fri 25 Dec 15:33
-    - This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
-16. [Rescuers search for survivors after deadly Ecuador landslides](https://www.bbc.co.uk/news/videos/cklyyvr00yvpo) · Sat 26 Dec 03:50
-    - At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
-17. [UK player wins EuroMillions £44.8m Christmas Day jackpot](https://www.bbc.co.uk/news/articles/cqvggmdy33ryo) · Sat 26 Dec 00:07
-    - The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.
+1. [England faces more water restrictions this summer unless heavy rain falls](https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo) · Sun 27 Dec 05:08
+   - Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
+2. [Hezbollah's top military commander killed in Israeli air strike](https://www.bbc.co.uk/news/articles/cw5yy4l24873o) · Sun 27 Dec 06:48
+   - It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+3. [Scores injured as Pro-Netanyahu protesters clash with Israeli police](https://www.bbc.co.uk/news/articles/c50mmvep8xwzo) · Sun 27 Dec 00:40
+   - Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
+4. [US ambassador says Cuba's regime is 'shaky' as military activity draws attention](https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo) · Sun 27 Dec 02:07
+   - UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
+5. [People killed in crush at Cameroon stadium before Tiakola concert](https://www.bbc.co.uk/news/articles/cv5yye85lrrro) · Sun 27 Dec 05:20
+   - A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.
+6. [Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels](https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o) · Sat 26 Dec 16:34
+   - The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
+7. [Rare 'wave clouds' captured along Antrim coast on Christmas Day](https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o) · Sat 26 Dec 13:18
+   - The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
+8. [Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?](https://www.bbc.co.uk/news/articles/cmd773pyq2pyo) · Sat 26 Dec 23:51
+   - How much attention did you pay to what happened in the world over the past seven days?
+9. [Korean food is having a global moment - but is struggling at home](https://www.bbc.co.uk/news/articles/ck987736p3v4o) · Sat 26 Dec 23:05
+   - The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
+10. [Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes](https://www.bbc.co.uk/news/articles/c98rrdk7p86yo) · Sun 27 Dec 00:03
+    - How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?
+11. [Watch: Landslide captured on CCTV in Indonesia](https://www.bbc.co.uk/news/videos/c32lldq57wppo) · Sat 26 Dec 20:33
+    - The landslide in the Mandeh area caused power outages and damage to roads and vehicles.
+12. [Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo) · Sat 26 Dec 13:05
+    - His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
+13. [Police investigating double murderer Simon Levy over new sexual assault reports](https://www.bbc.co.uk/news/articles/cj4ggx43ek5po) · Sat 26 Dec 13:35
+    - Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
+14. [Fire crews called after Royal Navy warship HMS Glasgow takes on water](https://www.bbc.co.uk/news/articles/cm79914yllelo) · Sat 26 Dec 16:57
+    - The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.
+15. [Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC](https://www.bbc.co.uk/news/articles/crz99gl7dpdzo) · Sat 26 Dec 19:03
+    - The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
+16. [The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'](https://www.bbc.co.uk/news/articles/c6x22ywwq58eo) · Sun 27 Dec 07:13
+    - A first look at what is dominating Sunday's front page headlines.
+17. [Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return](https://www.bbc.co.uk/news/articles/cqrkk011ggjno) · Sat 26 Dec 16:14
+    - Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
 
 ### Other headlines, newest first
 
-- World · Sat 26 Dec 05:23 · [At least 14 elderly killed in retirement home fire in southern Brazil](https://www.bbc.co.uk/news/articles/cmy5530nvexxo)
-- UK · Sat 26 Dec 04:52 · [The Papers: 'The King and AI' and 'Cancer waiting time target missed'](https://www.bbc.co.uk/news/articles/cqe88n01xpn5o)
-- World · Sat 26 Dec 02:46 · [Cockroaches, memes and cricket: What got India talking in 2026](https://www.bbc.co.uk/news/articles/c6x22n1gle1do)
-- Technology · Sat 26 Dec 00:15 · [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.co.uk/news/articles/c3rrr5gdreveo)
-- World · Fri 25 Dec 21:15 · [US storms leave thousands without power and travel disrupted on Christmas Day](https://www.bbc.co.uk/news/articles/ck055pjm7gyno)
-- World · Fri 25 Dec 19:26 · [South African influencer Sbahle Mpisane, 33, found dead in Johannesburg](https://www.bbc.co.uk/news/articles/c3ewwx2r91eko)
-- UK · Fri 25 Dec 18:38 · [Strictly Come Dancing crowns its Christmas champions](https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o)
-- World · Fri 25 Dec 16:09 · [Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing](https://www.bbc.co.uk/news/articles/crp331wp7gnlo)
-- UK · Fri 25 Dec 15:19 · [Wham's Last Christmas makes history as the 75th Christmas number one](https://www.bbc.co.uk/news/articles/cqy778zkn448o)
-- World · Fri 25 Dec 14:55 · [Why are tensions high between the US and Cuba right now?](https://www.bbc.co.uk/news/articles/c6vggln8l99do)
-- UK · Fri 25 Dec 14:18 · [Camilla misses traditional service at Sandringham due to flu](https://www.bbc.co.uk/news/articles/crz66j8wze87o)
-- World · Fri 25 Dec 14:01 · [China warns of global economic chaos over US chip law](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno)
-- UK · Fri 25 Dec 13:50 · [I spent time in prison but now I cook Christmas meals for those in need](https://www.bbc.co.uk/news/articles/c6q88x522gyko)
-- UK · Fri 25 Dec 12:41 · [Man in serious condition after Christmas Eve crash](https://www.bbc.co.uk/news/articles/cwddd644v17do)
-- UK · Fri 25 Dec 12:21 · [Hundreds brave wintery waters for Christmas Day dips](https://www.bbc.co.uk/news/articles/cmy00nllz017o)
-- UK · Fri 25 Dec 12:09 · [Ignore talk of a divided society, Archbishop of Canterbury says](https://www.bbc.co.uk/news/articles/crgjj73p2pvvo)
+- World · Sat 26 Dec 23:03 · [Beirut suspends all flights as protests block roads again after Christmas pause](https://www.bbc.co.uk/news/articles/c6y44ped40gzo)
+- UK · Sat 26 Dec 21:51 · [How the 'Hanging Judge' helped a pub become an Instagram hit](https://www.bbc.co.uk/news/articles/cjn5vnnpre0do)
+- World · Sat 26 Dec 20:45 · [Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria](https://www.bbc.co.uk/news/articles/cwp883p2qeg5o)
+- UK · Sat 26 Dec 18:27 · [Noisy seals spark coastal search](https://www.bbc.co.uk/news/articles/c6kggn45e27xo)
+- UK · Sat 26 Dec 18:08 · [Boxing Day sales footfall down 11% year on year](https://www.bbc.co.uk/news/articles/cvy00939y8ydo)
+- UK · Sat 26 Dec 18:02 · [The year a Green surge changed London's politics](https://www.bbc.co.uk/news/articles/cjdx15kwn5pko)
+- World · Sat 26 Dec 17:10 · [Why are tensions high between the US and Cuba right now?](https://www.bbc.co.uk/news/articles/c6vggln8l99do)
+- World · Sat 26 Dec 16:48 · [Finland accuses Russia of new airspace violation, days after shooting down suspected missile](https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo)
+- World · Sat 26 Dec 15:19 · [Boko Haram kills 56 Chad soldiers near Niger border, army says](https://www.bbc.co.uk/news/articles/cm700e9dg8xwo)
+- World · Sat 26 Dec 15:12 · [US storm continues to disrupt holiday travel](https://www.bbc.co.uk/news/articles/ck055pjm7gyno)
+- UK · Sat 26 Dec 14:16 · [Two men die in Christmas Day house fire](https://www.bbc.co.uk/news/articles/cq2eex1y23w4o)
+- UK · Sat 26 Dec 13:44 · [Man killed and second in hospital after stabbing](https://www.bbc.co.uk/news/articles/c5zjjdw4yxvzo)
+- UK · Sat 26 Dec 13:33 · [Christmas tree mix-up leads to cannabis arrests](https://www.bbc.co.uk/news/articles/cmjwwl8402lzo)
+- World · Sat 26 Dec 12:10 · [At least 14 elderly people killed in retirement home fire in Brazil](https://www.bbc.co.uk/news/articles/cmy5530nvexxo)
+- UK · Sat 26 Dec 11:07 · [Man dies following Christmas Day crash](https://www.bbc.co.uk/news/articles/ck200ej69p6lo)
+- UK · Sat 26 Dec 10:34 · [More than 12,000 assaults on school staff in five years](https://www.bbc.co.uk/news/articles/c3wy02zej9ero)
+- UK · Sat 26 Dec 09:50 · [Keep the labels and sell it straight away - how to make money from unwanted Christmas presents](https://www.bbc.co.uk/news/articles/c35y19vlx8vpo)
+- UK · Sat 26 Dec 09:29 · [Dad and son rescued from beach mud on Christmas Day](https://www.bbc.co.uk/news/articles/cm2kkx4k04gko)
+- UK · Sat 26 Dec 08:42 · [Arrest after alpacas die in suspected dog attack](https://www.bbc.co.uk/news/articles/cv8eew9dywgno)
+- UK · Sat 26 Dec 08:08 · [Man arrested on suspicion of Christmas Day murder](https://www.bbc.co.uk/news/articles/c35yydj582kvo)
+- UK · Sat 26 Dec 07:43 · [From backstabbing to books - Rachel Duffy a year on from Traitors win](https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo)
 
 ## Tech: Techmeme's top stories, in Techmeme's order
 
-1. Helen Partz / Cointelegraph · [Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals](https://www.techmeme.com/261225/p9#a261225p9) · 15 other outlets
-2. Fang Wu / @wufang40615703 · [A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns](https://www.techmeme.com/261225/p14#a261225p14) · 4 other outlets
-3. Lawrence Abrams / BleepingComputer · [Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10](https://www.techmeme.com/261225/p12#a261225p12) · 7 other outlets
-4. Reuters · [China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship”](https://www.techmeme.com/261225/p8#a261225p8) · 18 other outlets
-5. Rafe Rosner-Uddin / Financial Times · [Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites](https://www.techmeme.com/261226/p1#a261226p1) · 0 other outlets
+1. Steven Troughton-Smith / High Caffeine Content · [AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry](https://www.techmeme.com/261226/p9#a261226p9) · 1 other outlets
+2. Bloomberg · [SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies](https://www.techmeme.com/261227/p1#a261227p1) · 11 other outlets
+3. Wall Street Journal · [Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets](https://www.techmeme.com/261225/p16#a261225p16) · 9 other outlets
+4. Ian Sample / The Guardian · [Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back](https://www.techmeme.com/261226/p7#a261226p7) · 9 other outlets
+5. Bloomberg · [Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan](https://www.techmeme.com/261227/p5#a261227p5) · 3 other outlets
 
 ## Blogs (last 24 hours)
 
-- Simon Willison · Sat 26 Dec 05:10 · [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/) · tags: ai-ethics, anthropic, claude, generative-ai, ai, llms
-  - 5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the…
-- Simon Willison · Fri 25 Dec 15:45 · [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/) · tags: claude
-  - For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude
-- Simon Willison · Fri 25 Dec 11:31 · [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/) · tags: youtube, datasette
-  - My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little…
+Nothing new.
 
 ## YouTube (last 48 hours)
 
-- Theo (t3.gg) · Thu 24 Dec 16:46 · [If you have a Claude sub, watch this](https://www.youtube.com/watch?v=vndWIXZtD1A)
-  - The Claude team is giving everyone a 2x Usage run through the new year so lets break down how you can use it to maximize your work before it goes away
+Nothing new.
+
+Couldn't fetch: Theo (t3.gg), Alec Steele, Pixlriffs.
 
 ## Podcasts (last 72 hours)
 
 - No Such Thing As A Fish · Thu 24 Dec 23:58 · 57 min · No Such Thing As Pumpkin Slippers
   - Merry Christmas from Dan, James, Anna and Andy. Your present is this episode, all about lego sets, Santa and some dangling baubles of varying size. And it's a joint-birthday present too, so enjoy it. The Fact of the Year 2026, our round-up of the funniest, weirdest and best…
-- Syntax · Wed 23 Dec 12:00 · 48 min · 1066: What Happened to Deno? Ryan Dahl Explains
-  - Scott and Wes sit down with Ryan Dahl to talk about Deno joining Cloudflare and running your own Cloudflare at home with workerd's new cluster mode. They dig into Durable Objects, Rust, the JavaScript trademark fight with Oracle, and using TLA+ and fuzzing to trust AI-written…
-- How I AI · Wed 23 Dec 12:00 · 20 min · How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)
-  - Jacob Andreou is the executive vice president of Copilot, Microsoft’s AI assistant built into Windows and Microsoft 365. He gives a rare inside look at how his team turned Copilot around, why context matters more than raw model intelligence at work, and how Copilot Code brings…
 
 ## Bluesky: most-liked posts by topic (last 24 hours)
 
 ### AI
 
-- Ethan Mollick (@emollick.bsky.social) · 79 likes · [post](https://bsky.app/profile/emollick.bsky.social/post/3n5j6ggjhjk2r)
-  - The same project of making a walkable version of the entire library of Umberto Eco from surviving images, videos, and records, but updated from using Fable 5 to Opus 5.6 less than 3 months later. old: eco-library-map.netlify.app new: umberto-eco-library-3d.netlify.app
-- Simon Willison (@simonwillison.net) · 64 likes · [post](https://bsky.app/profile/simonwillison.net/post/3n5ix7jc7622i)
-  - Merry Christmas! I had Claude make this 3D animated scene of a pelican brass band playing classic Christmas carols to an audience of lollipopping harbor seals
+- Nathan Lambert (@natolambert.bsky.social) · 49 likes · [post](https://bsky.app/profile/natolambert.bsky.social/post/3n5lephe36q25)
+  - Got up this morning to see NemoChonk at #1 on our trending models:) love to see more Western models with traction. dashboard.interconnects.ai
+- Ethan Mollick (@emollick.bsky.social) · 41 likes · [post](https://bsky.app/profile/emollick.bsky.social/post/3n5md2inbfs2s)
+  - Solving small historical mysteries with AI: did Napoleon see the Prussians coming before they defeated him at Waterloo? Historians disagree. I had Astra rebuild his view. Napoleon couldn’t see them before the attack, but might have spotted them earlier.…
 
 ### WebDev and CSS
 
-- erin plasma (@plasmasword.blacksky.app) · 38 likes · [post](https://bsky.app/profile/plasmasword.blacksky.app/post/3n5jlzrk7os2a)
-  - die. die right now. you are exemplary of hannah arendt's conception of the 'banality of evil', you gotta die
-- Scott Tolinski (@tolin.ski) · 15 likes · [post](https://bsky.app/profile/tolin.ski/post/3n5j4x5norc2s)
-  - Firefox 147 added CSS anchors. Send your agent this prompt ↓ Where could CSS anchor positioning help us? Find menus or popovers that get clipped or use JS to flip. Which could use position-try: flip-block and why? Link to the code. No edits yet.
-- @gladnod.bsky.social · 15 likes · [post](https://bsky.app/profile/gladnod.bsky.social/post/3n5j6t5aixs2j)
-  - Where websites hide the "No" button. 📦 Manage options. More options. 842 partners. Legitimate interest. Are you sure? Really sure? Ours is right up front: gladnod.cc How many clicks did your last "no" take? #buildinpublic #smallbusiness #indiedev #webdev
-- Alexia (@cyrneko.eu) · 13 likes · [post](https://bsky.app/profile/cyrneko.eu/post/3n5iomhha3b2t)
-  - You can now preview your posts! this includes custom HTML, markdown, CSS, all that pizass:) Just press the little down-arrow next to the "Wooting as" text!
-- Rebane (@rebane2001.bsky.social) · 12 likes · [post](https://bsky.app/profile/rebane2001.bsky.social/post/3n5jpmdry4c25)
-  - Hi! I'll be hanging out at 40c3, as well as doing a couple talks. Do you want to say hi to me? Check my fedi pinned message for my current location and status: Talks? - you're telling me a QR coded this? (27th, 16:35) - Putting the C in CSS (29th, 18:05)
-- Jacob Taylor (@waspventman.co.uk) · 11 likes · [post](https://bsky.app/profile/waspventman.co.uk/post/3n5kbjp2lms2g)
-  - I had an idea for a game and it turned into an excuse to try and design a cool monochrome megastructure I made this all in a day, though I did scoop out some slop from my other projects and bungled it together to help make this #gamedev #indiedev #webdev #html #js #noai
-- Andre • ROOM ESCAPE MAKER Creator | Papercraft Artist (@andrejauneau.bsky.social) · 11 likes · [post](https://bsky.app/profile/andrejauneau.bsky.social/post/3n5inltbtqc2i)
-  - Finally, here's clear info about where the website stands with AI. #indiedev #gamedev #solodev #webdev #escaperoom #escapegame #gamedesign
-- @craigisphotos.bsky.social · 9 likes · [post](https://bsky.app/profile/craigisphotos.bsky.social/post/3n5j6kxyt7c2s)
-  - #FlyDay Merry Christmas. Captured last night! #EastCoastKin #ECK #WestCoastKin #PhotographersUnited #PhotographersOfBlueSky #photography #iphone #wanderings
+- mcc (@dryad.technology) · 70 likes · [post](https://bsky.app/profile/dryad.technology/post/3n5m73ivix226)
+  - I am missing whatever lobe of the brain gives people the capability to fit a fitted sheet on the bed or center elements using CSS
+- zeu (@zeu.dev) · 21 likes · [post](https://bsky.app/profile/zeu.dev/post/3n5mneviovebo)
+  - turning my website to as pure of html css and js as i can is so fun
+- Andre • ROOM ESCAPE MAKER Creator | Papercraft Artist (@andrejauneau.bsky.social) · 18 likes · [post](https://bsky.app/profile/andrejauneau.bsky.social/post/3n5l3g3jtcs2p)
+  - New main page title. I hope this helps make things clear to newcomers. #indiedev #gamedev #solodev #webdev #escaperoom #escapegame #gamedesign #noai
+- Ana Tudor (@anatudor.bsky.social) · 12 likes · [post](https://bsky.app/profile/anatudor.bsky.social/post/3n5lpi6rlc22v)
+  - Why you should use color-scheme: light dark on the:root and light-dark() and not rely solely on MQs For a while, I didn't get the point of it when we have better support MQs, but, after running into issues as a user, issues caused by relying just on MQs...
+- Scott Tolinski (@tolin.ski) · 10 likes · [post](https://bsky.app/profile/tolin.ski/post/3n5lnh5q5zs2d)
+  - CSS field-sizing is now Baseline. Send your agent this prompt ↓ Where in our app would field-sizing: content help? Find fields that resize with JS or scroll too soon. Which would you change and why? Link to the code. No edits yet.
+- 𝐀𝐦𝐨𝐥𝐚𝐢𝐧 (𓋴𓇌𓂧𓅱𓈖𓇋𓋴) (@cydonis.co.uk) · 8 likes · [post](https://bsky.app/profile/cydonis.co.uk/post/3n5lgbhsnps2o)
+  - #solodev #IndieGames #WebDev #threejs
+- Osmose 🔜 MAGfest 2027 (@osmose.bsky.social) · 7 likes · [post](https://bsky.app/profile/osmose.bsky.social/post/3n5mar4nyck2y)
+  - In case you're at MAGFest in January and want to identify a webdev that makes games as a treat and/or want free stickers
+- Hive (@hiveapp.bsky.social) · 7 likes · [post](https://bsky.app/profile/hiveapp.bsky.social/post/3n5laeo6ays24)
+  - Saying no to cookies should be as easy as saying yes. 🍪 Check out our new partner Gladnod is a cookie banner for small sites: • 13 languages, your colours • Google Consent Mode v2 built in • Weekly scans for new trackers #WebDev #WordPress
 
 ### atproto and Bluesky
 
-- Astra ⌬ (@astrra.space) · 58 likes · [post](https://bsky.app/profile/astrra.space/post/3n5iz2w7zu222)
-  - ok i moved it to a normal domain world.witchcraft.systems check it out its very fun
-- Evelyn (@kandake.africa) · 57 likes · [post](https://bsky.app/profile/kandake.africa/post/3n5iueaaqrk2f)
-  - My 2026 wrapped - Private Data ✅ - Social app ✅ - Moderation service ✅ - Atmosphere app clients ✅ - Entryway ✅ - Relay ✅ - Jetstream ✅ - Appview 🟡
-- Sharon 🪳🌹 (@sharonk.bsky.social) · 39 likes · [post](https://bsky.app/profile/sharonk.bsky.social/post/3n5k2g42ipc2j)
-  - can someone remind me again what the atproto solution for longform blogging is again?
-- austin (e/accordion 🪗) (@thebadcode.com) · 29 likes · [post](https://bsky.app/profile/thebadcode.com/post/3n5k6e5u6xk2q)
-  - autocorrect just tried to go “pdx” to “pds” so yeah i guess you could say i’m pretty atproto pilled
-- Alex Wykoff (@distributed.camp) · 25 likes · [post](https://bsky.app/profile/distributed.camp/post/3n5js3bg76k2z)
-  - This is my GTM plan for the projects I make using atproto
-- aly (@aly.gg) · 17 likes · [post](https://bsky.app/profile/aly.gg/post/3n5j35uwmpk2t)
-  - atproto fight club
-- Marius Kimmina (@mariuskimmina.com) · 14 likes · [post](https://bsky.app/profile/mariuskimmina.com/post/3n5jk2ladws2l)
-  - Merry Christmas to the whole ATmosphere ♥
-- lynn ⇒ 40c3 (@chordbug.bsky.social) · 13 likes · [post](https://bsky.app/profile/chordbug.bsky.social/post/3n5ir7fjgu222)
-  - I kinda want to host a minecraft server for my bsky mutuals and involve atproto somehow. simple idea is a bot that posts pics of the world, specifically of structures built by players
+- CodeMonument (@codemonument.com) · 46 likes · [post](https://bsky.app/profile/codemonument.com/post/3n5kv3n77s22h)
+  - TIL that atproto has a container registry! 🤯 Setting up my tangled knot right now 😁 atcr.io
+- garrison (@garrison.corporate.fm) · 37 likes · [post](https://bsky.app/profile/garrison.corporate.fm/post/3n5ltqpcmak2o)
+  - we need to drive web search costs to zero and it's not going to happen without atproto
+- winter (@madoka.systems) · 37 likes · [post](https://bsky.app/profile/madoka.systems/post/3n5lr6j4vj24k)
+  - hey actually speaking of moderation, why is their email address moderation@blueskyweb.xyz? this is the least trustworthy thing on the planet what is wrong with them i also hate how they have so many domains, they have: bsky.social, bsky.app, bsky.network, bsky.team, bsky.chat,…
+- Justin Garrison (@justingarrison.com) · 33 likes · [post](https://bsky.app/profile/justingarrison.com/post/3n5mb4tcdb52w)
+  - I'm going to launch 2 services using atproto before the end of the year I'm worried they'll either be good and my hosting bill will be huge or they'll suck and I spent weeks building something only for myself
+- 🌿 Raptor 🦖 (@raptorettes.bsky.social) · 30 likes · [post](https://bsky.app/profile/raptorettes.bsky.social/post/3n5lgw46iwa2z)
+  - Still working on more #atmosphere integrations, of course couldn't ignore the adorable @atmochi.pet Soon you can find someone's atmochi chilling at their cairn 3 If you pet them, you can give em a snack. Visited @aiueo.ooo and said hi (✿◠‿◠) #cozysky #godot #indiegame #pixelart…
+- Ms Boba (rebuilding community era) (@essentialrandom.bsky.social) · 26 likes · [post](https://bsky.app/profile/essentialrandom.bsky.social/post/3n5ls53ri5r2n)
+  - If you see this, my Christmas present to myself (AtProto-based multiplatform crossposter I can use from my phone) is working.
+- Atmochi (@atmochi.pet) · 22 likes · [post](https://bsky.app/profile/atmochi.pet/post/3n5lmcwsyh22h)
+  - (★ ▽ ★) Atmochi 0.17.0: Now boarding ✈ The Skyport is open: a blimp, a departures board to Atmosphere games, and a carousel for things you earn there Your Cozysky character can walk w/ your atmochi now too. Plus Pixl from @kudai.be art on your TV, a gift box a night mode…
+- Ricardo J. Méndez (@ricardo.bsky.social) · 21 likes · [post](https://bsky.app/profile/ricardo.bsky.social/post/3n5llrcvifc2i)
+  - Just realized I’ve never posted about Kotoba. 🙄 It’s a Japanese reading trainer I built where your lesson packs and progress live on your PDS. It covers kana, vocab, verb de-conjugation, casual speech, and fading-furigana kanji — with Leitner SRS and confusion tracking.…
 
