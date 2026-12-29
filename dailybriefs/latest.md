@@ -1,26 +1,26 @@
-# Morning briefing data for Monday 28 December 2026
+# Morning briefing data for Tuesday 29 December 2026
 
-date: 2026-12-28
-generated: 2026-12-28T04:47:31.425Z (Mon 28 Dec 04:47 London time)
+date: 2026-12-29
+generated: 2026-12-29T04:47:35.065Z (Tue 29 Dec 04:47 London time)
 
 ## Weather in London
 
-Overcast. 7°C to 12°C, rain chance up to 0% (0 mm in all), wind up to 18 km/h. Sunrise 08:06, sunset 15:58.
+Light drizzle. 7°C to 11°C, rain chance up to 37% (0.4 mm in all), wind up to 20 km/h. Sunrise 08:06, sunset 15:58.
 
-- 06:00 to 09:00: 11°C, overcast, 0% chance of rain
-- 09:00 to 12:00: 10°C, overcast, 0% chance of rain
-- 12:00 to 15:00: 11°C, overcast, 0% chance of rain
-- 15:00 to 18:00: 10°C, partly cloudy, 0% chance of rain
-- 18:00 to 21:00: 9°C, mainly clear, 0% chance of rain
-- 21:00 to 00:00: 8°C, overcast, 0% chance of rain
+- 06:00 to 09:00: 7°C, mainly clear, 0% chance of rain
+- 09:00 to 12:00: 8°C, overcast, 0% chance of rain
+- 12:00 to 15:00: 10°C, mainly clear, 5% chance of rain
+- 15:00 to 18:00: 11°C, overcast, 12% chance of rain
+- 18:00 to 21:00: 11°C, overcast, 12% chance of rain
+- 21:00 to 00:00: 10°C, light drizzle, 37% chance of rain
 
 ## Tides at London Bridge
 
-High 04:37 (6.91m), Low 11:32 (0.09m), High 17:04 (7.22m), Low 23:35 (0.93m)
+High 05:23 (6.83m), Low 12:12 (0.18m), High 17:53 (6.98m)
 
 ## Bitcoin
 
-£37,829 (down 1.6% in 24 hours), $48,296 (down 1.8%)
+£38,477 (up 1.7% in 24 hours), $49,189 (up 1.8%)
 
 ---
 
@@ -28,117 +28,101 @@ Everything below is other people's text from news sites, feeds and Bluesky, clea
 
 ## The papers: the BBC's review of today's newspaper front pages
 
-Mon 28 Dec 00:53 · ['Mothers at risk' overnight and 'Guards cut at military bases'](https://www.bbc.co.uk/news/articles/ck877d4jv8rxo)
+Tue 29 Dec 03:46 · [Trump's 'Cuban missile crisis' condemned](https://www.bbc.co.uk/news/articles/c62334k5g27yo)
 
-A range of stories lead Monday's papers. Under the headline "Mothers at risk from lack of NHS night staff", the Daily Telegraph reports that nine in 10 NHS trusts do not require a single maternity consultant to be on site overnight. It says that is despite warnings that delays to accessing an experienced consultant "can cost the lives of mothers and babies".
+All the papers on Tuesday lead with the world's biggest story - the US strikes on a Havana naval base, and the widespread condemnation by many US politicians and global leaders. The Daily Mirror labels Trump a "trigger-happy president" and its headline referencing a "Cuban missile crisis" plays on what was probably the last time hostilities between Cuba and the US were this high - the 13-day Cold War stand off in 1962.
 
-A different staffing issue provides the i Paper with its lead. It carries an analysis of staffing at sensitive UK military bases, which it reports has been cut by a third since 2010. A former senior officer in the Ministry of Defence police tells the paper that the force "lacks crucial technology and kit" to defend naval bases, airfields and nuclear sites.
+The Daily Star uses a bit of wordplay on the same theme to make clear its views of Trump's widely criticised move. Its "Cuban imbecile crisis" headline is accompanied by a single paragraph from its lead story noting the US president had been accused of a "violation of international law" with the attack.
 
-A government pensions advisers warns millions of people could face poverty in old age unless they start saving now, according to the Times. Professor Nick Pearce tells the paper that the country is "facing a slow-burn pensions crisis". Analysis by the Pensions Commission suggests someone earning £40,000 would have to work for 60 years before having enough income for their retirement.
+The Financial Times reports Trump's claim at a post-attack news conference that Cuba had a "short window" to negotiate before he ordered further military action. Its front page also squeezes in a second story - that China's spending on infrastructure is expected to decline for the first time in years, fuelling concerns about the world's second largest economy.
 
-The UK has given more than £1bn to India and China since ministers pledged to end all donations to the countries by 2016, according to Foreign Office data cited by the Daily Mail, which puts the £1bn in red typeface in its headline. Its front page also features a photo of JK Rowling and Emma Watson, whom the paper reports has set up a "rival" literary institute to the author of Harry Potter.
+The Daily Telegraph centres a photo of celebrations in support of Trump's strikes, held by members of the Cuban community in Miami. The paper also says it can reveal that Raul Castro - Cuba's 95-year-old former president, a revolutionary, and brother to the late president Fidel Castro - has instructed his family to kill him if US troops invade, to ensure he isn't taken alive.
 
-Prime Minister Andy Burnham must confront the risks posed by AI in 2027 or the UK will be "at the whims of a handful of tech billionaires", according to trade unionist Paul Nowak. The general secretary of the TUC tells the Independent that next year will be "pivotal" in taking control of the artificial intelligence agenda.
+The Guardian also leads on Trump's threats to extend his attack on Cuba, saying the rhetoric signals a possible push to topple Cuba's communist government. A dispatch from Havana hears from Cubans left terrified and "baffled" by the events.
 
-The Conservative Party predicts poorer households could be up to £670 worse off in the new year due to higher taxes, food prices and energy prices. The Daily Express writes that the "triple whammy" is leading to accusations the prime minister is failing in his pledge to cut household bills.
+The Times notes Trump's description of the attack as "phase one" of a mission to restore democracy on the island, plus Downing Street suggestions that the operation could have broken international law.
 
-The Sun leads with a photo of Thomas Markle, father of the Duchess of Sussex, next to a computer, which the paper says "blows apart" his defence against allegations of of possessing child sexual abuse images. The paper writes that the photo of Markle was taken 15 months ago and therefore contravenes his claim that, for two years, he had no access to a computer seized in the Philippines. Markle strongly denies the allegations of possessing images of child sexual abuse.
+Trump's suggestion that he is not done with Cuba yet also leads the Daily Mail, headlining with the president's declaration that "We're not finished". The front page also finds room to hype the paper's special investigation into the "dark side" of the second-hand shopping app, Vinted.
 
-Police chiefs are calling for more powers to temporarily seize the licences of those caught drug-driving, which far outweighs the number of people in the UK caught drink-driving. Police data highlighted by the Guardian shows 2,976 drug-drivers were arrested between 1 December and Christmas Eve, compared to just 983 drink-drivers over the same period.
+At the time most papers went to print there was one photo of the apparent strike site going around, and the i Paper has used the image on its front page. The headline follows a similar theme encompassing Trump's warning of more to come and the condemnation of world leaders. Also on the front page, predictions on what 2027 will bring with AI, and advice on how to talk to your teens were flagged.
 
 
 ## News: BBC (last 24 hours)
 
 ### Front page, in the BBC's order
 
-1. [Trump says he will not sign bill that puts tight limits on AI chip exports](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo) · Sun 27 Dec 22:57
-   - Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.
-2. [Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles](https://www.bbc.co.uk/news/articles/cx2447z85m8do) · Sun 27 Dec 23:05
-   - Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
-3. [Why the pressure on Burnham to deliver will ratchet up in 2027](https://www.bbc.co.uk/news/articles/c6702ldj0r45o) · Mon 28 Dec 03:49
-   - The prime minister has announced his plans for the next 10 years - but what about the next 12 months?
-4. [Funeral held for Hezbollah commander killed in Israeli strike](https://www.bbc.co.uk/news/articles/cw5yy4l24873o) · Sun 27 Dec 17:51
-   - It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
-5. [Public sector workers can't afford pay cuts, TUC leader warns](https://www.bbc.co.uk/news/articles/c9n77mk86jr7o) · Mon 28 Dec 04:29
-   - Paul Nowak told the BBC that the PM would fail to give employees promised "breathing space", unless he "put more money on the pockets of working people".
-6. [Singapore becomes first country to charge Megaspeed in Nvidia chip scandal](https://www.bbc.co.uk/news/articles/c6wyy9080x2mo) · Mon 28 Dec 03:37
-   - The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.
-7. [Astronauts complete six-hour spacewalk to fix faulty pump on ISS](https://www.bbc.co.uk/news/videos/cm700qxlwqylo) · Sun 27 Dec 19:07
-   - Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.
-8. [Serbia's student-led movement declares victory in presidential election](https://www.bbc.co.uk/news/articles/cw2447qzr0vro) · Mon 28 Dec 03:10
-   - Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
-9. [Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services](https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo) · Sun 27 Dec 19:16
-   - Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.
-10. [Ruth Jones rules out return of Gavin and Stacey to screens](https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo) · Sun 27 Dec 15:45
-    - Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.
-11. [Surprise sisters and epic adventures - five remarkable stories we heard this year](https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro) · Mon 28 Dec 02:36
-    - We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
-12. [Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?](https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo) · Mon 28 Dec 01:01
-    - How much attention did you pay to what happened in the world over the last three months of 2026.
-13. [You don't need a receipt - your rights to return Christmas presents](https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro) · Mon 28 Dec 00:45
-    - Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.
-14. [The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'](https://www.bbc.co.uk/news/articles/ck877d4jv8rxo) · Mon 28 Dec 00:53
-    - A first look at what is dominating Monday's front page headlines.
-15. ['No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues](https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o) · Sun 27 Dec 18:22
-    - Simon Harris says the Irish government will step up its planning for unification in the new year.
-16. [Record Himalayan snow and rain raises threat of avalanches and landslides](https://www.bbc.co.uk/news/articles/cq788x74yjz2o) · Sun 27 Dec 22:37
-    - At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
-17. [Trump says he plans to ban US cash transfers to Somalia](https://www.bbc.co.uk/news/articles/cqm223kp3py8o) · Sun 27 Dec 21:44
-    - The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.
-18. [Man charged with murder of teen stabbed in Eltham](https://www.bbc.co.uk/news/articles/cv8eedpjkle5o) · Sun 27 Dec 15:14
-    - Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.
-19. [US northeast braces for another powerful winter storm](https://www.bbc.co.uk/news/articles/c3x22jev7rpqo) · Sun 27 Dec 22:04
-    - Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.
-20. [More than 20 killed in crush at Cameroon stadium before Tiakola concert](https://www.bbc.co.uk/news/articles/cv5yye85lrrro) · Sun 27 Dec 21:55
-    - People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.
-21. [Two police motorcyclists seriously injured in M40 crash](https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo) · Sun 27 Dec 19:55
-    - Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
+1. ['It's bombs, not thunder': Cubans at home and abroad react](https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o) · Mon 28 Dec 20:14
+   - The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
+2. [Putin admits Russian cruise missile entered Finnish airspace](https://www.bbc.co.uk/news/articles/c9m223jg817po) · Mon 28 Dec 20:03
+   - The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
+3. [Special educational needs reform rollout 'patchy', minister says](https://www.bbc.co.uk/news/articles/cqn00l7z008zo) · Tue 29 Dec 03:11
+   - Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
+4. [Be vigilant for end-of-year heart attack spike, NHS warns](https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo) · Tue 29 Dec 03:21
+   - NHS warns festive period seems to increase risk - and sets out the signs to look out for.
+5. [British couple in Iran sign letter appealing for help](https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o) · Mon 28 Dec 18:24
+   - The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
+6. [Sir Tony Robinson to join EastEnders for special appearance](https://www.bbc.co.uk/news/articles/c65yyv74y2vqo) · Mon 28 Dec 20:00
+   - The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.
+7. [Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh](https://www.bbc.co.uk/news/articles/cm755z9y31plo) · Mon 28 Dec 10:58
+   - Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
+8. [Man accused of teen's murder appears in court](https://www.bbc.co.uk/news/articles/c94gg365ge5eo) · Mon 28 Dec 12:02
+   - Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
+9. [One of the few dogs in the world to wear contact lenses qualifies for Crufts](https://www.bbc.co.uk/news/articles/ck0jxxxdny65o) · Mon 28 Dec 21:34
+   - Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.
+10. [Trump said Cuba's drones and weapons were a threat - what do analysts believe?](https://www.bbc.co.uk/news/articles/c6d99q3lgje4o) · Tue 29 Dec 02:49
+    - Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
+11. [Trump chose a limited strike on Cuba - but what comes next is unclear](https://www.bbc.co.uk/news/articles/c3lyyerrvewqo) · Tue 29 Dec 02:51
+    - The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
+12. [What we know so far about US attack on Cuba](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo) · Tue 29 Dec 02:58
+    - Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+13. [Cross-party MPs urge Burnham to condemn US strike on Cuba](https://www.bbc.co.uk/news/articles/cm1wweylqrpvo) · Mon 28 Dec 21:49
+    - The group of MPs and peers say the US strike on Havana "bypasses the international rule of law".
+14. [VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027](https://www.bbc.co.uk/news/articles/cm8e00xw37lno) · Tue 29 Dec 01:44
+    - Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.
+15. [Hasina's foiled homecoming tests India's gamble on Bangladesh](https://www.bbc.co.uk/news/articles/c68jj8vmkvpko) · Tue 29 Dec 00:02
+    - Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
+16. [How Canada is turning its cultural hits into a soft power play](https://www.bbc.co.uk/news/articles/ckwy99w40rrjo) · Tue 29 Dec 00:08
+    - From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.
+17. [I travelled six hours a day to watch my husband die](https://www.bbc.co.uk/news/articles/cvze72gk09n2o) · Mon 28 Dec 21:34
+    - Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.
+18. [The Papers: Trump's 'Cuban missile crisis' condemned](https://www.bbc.co.uk/news/articles/c62334k5g27yo) · Tue 29 Dec 03:46
+    - Tuesday's papers are dominated by Donald Trump's air strikes on Cuba, and his warnings that more action may come.
+19. [Former fetish club site could reopen as church](https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo) · Mon 28 Dec 19:53
+    - Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.
 
 ### Other headlines, newest first
 
-- UK · Sun 27 Dec 19:27 · [Tributes to men killed in Christmas Day house fire](https://www.bbc.co.uk/news/articles/c68005drrme8o)
-- UK · Sun 27 Dec 18:52 · [Man in his 30s dies after Christmas Eve house fire](https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko)
-- UK · Sun 27 Dec 18:01 · [Rare The Hobbit book found in charity shop sells for £5,200](https://www.bbc.co.uk/news/articles/c5n44x07mrx8o)
-- UK · Sun 27 Dec 17:57 · [Man arrested in Christmas Day murder investigation](https://www.bbc.co.uk/news/articles/cmvggl8wzp8zo)
-- World · Sun 27 Dec 16:09 · [Historic Paris BHV department store closes after 170 years](https://www.bbc.co.uk/news/articles/c60rrq5gnxpro)
-- World · Sun 27 Dec 13:34 · [El Niño-linked heatwave in Bolivia kills 13, president says](https://www.bbc.co.uk/news/articles/c3y0085rxvlko)
-- World · Sun 27 Dec 12:01 · [Two women killed by intercepted Houthi missile debris in Riyadh, officials say](https://www.bbc.co.uk/news/articles/cmrllk3glgp1o)
-- UK · Sun 27 Dec 10:29 · [Investigation launched after Royal Navy warship HMS Glasgow took on water](https://www.bbc.co.uk/news/articles/cvrllk3l9598o)
-- UK · Sun 27 Dec 09:20 · [Man charged with murdering woman on Christmas Day](https://www.bbc.co.uk/news/articles/ckj00r3050rro)
-- World · Sun 27 Dec 09:18 · [Beirut flights to resume after street protests stopped air travel](https://www.bbc.co.uk/news/articles/c6y44ped40gzo)
-- World · Sun 27 Dec 09:13 · [Scores injured as pro-Netanyahu protesters clash with Israeli police](https://www.bbc.co.uk/news/articles/c50mmvep8xwzo)
-- World · Sun 27 Dec 08:33 · [US ambassador says Cuba's regime is 'shaky' as military activity draws attention](https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo)
-- UK · Sun 27 Dec 07:28 · [How the 'Hanging Judge' helped a pub become an Instagram hit](https://www.bbc.co.uk/news/articles/cjn5vnnpre0do)
-- UK · Sun 27 Dec 07:18 · [The 'human beavers' building dams to stop flooding](https://www.bbc.co.uk/news/articles/c3gre8kgex8zo)
-- UK · Sun 27 Dec 07:09 · [From 'raining gold coins' to Blue Peter - man relives finding treasure as a boy](https://www.bbc.co.uk/news/articles/cmy49qxjpd0ko)
-- UK · Sun 27 Dec 06:25 · [The 'chatter-and-natter' cafe that has a welcome for everyone](https://www.bbc.co.uk/news/articles/c8e33z37rpkro)
+- UK · Mon 28 Dec 14:56 · [Why the pressure on Burnham to deliver will ratchet up in 2027](https://www.bbc.co.uk/news/articles/c6702ldj0r45o)
+- UK · Mon 28 Dec 13:59 · [Man in court accused of Christmas Day murder](https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo)
+- UK · Mon 28 Dec 10:02 · [Surprise sisters to epic journeys - five remarkable stories we heard this year](https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro)
+- UK · Mon 28 Dec 09:09 · [Alcohol-related liver disease surges in over-60s in England, requiring more hospital care](https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o)
+- World · Mon 28 Dec 08:29 · [Trump says he will not sign bill that puts tight limits on AI chip exports](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo)
+- UK · Mon 28 Dec 07:33 · [Parents urged to swap screens for balls and bats or risk skills crisis](https://www.bbc.co.uk/news/articles/cqrmm2492pgeo)
+- World · Mon 28 Dec 07:15 · [Japan executes man who stabbed 19 people to death in a care home](https://www.bbc.co.uk/news/articles/cv5yyewknr3go)
+- UK · Mon 28 Dec 07:06 · [Dog attack victim meets doctor who saved her sight](https://www.bbc.co.uk/news/articles/cm1dv22z4q6po)
 
 ## Tech: Techmeme's top stories, in Techmeme's order
 
-1. Alex Isenstadt / Axios · [Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan “inevitable”, days after he said he'd sign it](https://www.techmeme.com/261227/p12#a261227p12) · 18 other outlets
-2. Google DeepMind · [Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy](https://www.techmeme.com/261227/p9#a261227p9) · 14 other outlets
-3. Bloomberg · [Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan](https://www.techmeme.com/261227/p5#a261227p5) · 7 other outlets
-4. Katie Silver / BBC · [Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing](https://www.techmeme.com/261227/p18#a261227p18) · 11 other outlets
-5. Bloomberg · [SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies](https://www.techmeme.com/261227/p1#a261227p1) · 20 other outlets
+1. Addy Osmani / @addyosmani · [After users found a Claude Desktop module profiling PCs, Anthropic says it was a test to catch account farms and resellers, didn't read chats, and is now off](https://www.techmeme.com/261228/p6#a261228p6) · 24 other outlets
+2. Zac Hall / 9to5Mac · [OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode](https://www.techmeme.com/261228/p20#a261228p20) · 8 other outlets
+3. Reuters · [The US removes CXMT from the Pentagon's “Chinese military companies” list, citing an August appeals court ruling, after CXMT sued earlier this year](https://www.techmeme.com/261228/p17#a261228p17) · 20 other outlets
+4. Lava · [An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates](https://www.techmeme.com/261228/p21#a261228p21) · 6 other outlets
+5. Financial Times · [Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes](https://www.techmeme.com/261228/p22#a261228p22) · 5 other outlets
 
 ## Blogs (last 24 hours)
 
-- Simon Willison · Sun 27 Dec 12:25 · [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) · tags: git, open-source
-  - Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's " dumb protocol ", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git,…
-- Simon Willison · Sun 27 Dec 11:54 · [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) · tags: armin-ronacher, open-source, ai, generative-ai, llms, coding-agents
-  - Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are…
-- Simon Willison · Sun 27 Dec 10:05 · [You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/) · tags: technical-debt, hacker-news, coding-agents
-  - My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a…
+Nothing new.
 
 ## YouTube (last 48 hours)
 
-- Theo (t3.gg) · Sun 27 Dec 13:00 · [Anthropic is being weird again...](https://www.youtube.com/watch?v=1O_OzyG6AuQ)
-  - In another world, we'd be asking why Dario is so cool but instead we're trying to get them to stop being weird.
+Nothing new.
 
-Couldn't fetch: Pixlriffs.
+Couldn't fetch: Theo (t3.gg), Alec Steele, Colin Furze, Pixlriffs.
 
 ## Podcasts (last 72 hours)
 
+- How I AI · Mon 28 Dec 12:00 · 27 min · Inside Loom’s AI playbook: Codex, Cursor, and tiny teams
+  - Loom, Atlassian’s video messaging tool, gave engineer Zach Waugh and designer Rick Messer six weeks to prove they could replace its old Mac app with a new one built from scratch with AI. They show how they pulled it off, and how designers and PMs on the team now ship code…
 - No Such Thing As A Fish · Sun 27 Dec 23:58 · 32 min · Little Fish: Whee, Madam, Whee
   - James tells the story of his cat's big break into the media industry, while he, Dan and Anna discuss YOUR facts. This week's subjects include lumberjacking and letterwriting. And the gang announce eight more Friend of the Podcast custodians. Join Club Fish for ad-free episodes…
 
@@ -146,44 +130,46 @@ Couldn't fetch: Pixlriffs.
 
 ### AI
 
-- Ethan Mollick (@emollick.bsky.social) · 27 likes · [post](https://bsky.app/profile/emollick.bsky.social/post/3n5ov3lltrk2m)
-  - So what is the term for the moment where, due to some combination of context windows, local attractors, & AI ability you end up looping infinitely where asking the model to fix A breaks B and asking the model to fix B breaks A? (It is rarer than it used to be, but still happens…
+- Ethan Mollick (@emollick.bsky.social) · 59 likes · [post](https://bsky.app/profile/emollick.bsky.social/post/3n5qgtrz6dk2u)
+  - Gartner put out this very weird Hype Cycle for AI. So I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061 dots!) & compared them to Hacker News coverage & UK job ads. Little pattern of predicting either And in 32 Hype Cycles, it couldn’t find a…
+- Nathan Lambert (@natolambert.bsky.social) · 19 likes · [post](https://bsky.app/profile/natolambert.bsky.social/post/3n5r4ox2zq72p)
+  - Working on a very big model. Very smart. Surely SOTA. 4000 parameters.
 
 ### WebDev and CSS
 
-- The Haunted Bookshop (@thehauntedbookshop.com) · 146 likes · [post](https://bsky.app/profile/thehauntedbookshop.com/post/3n5p2mxacbc2m)
-  - If you go to our website because you want to look for something, we promise not to force you to provide your email to get a discount code before you've even seen the search page. Does nobody in web dev realize how irritating it is to be told to sign up *before* seeing any…
-- wrongtom (@wrongtom.bsky.social) · 20 likes · [post](https://bsky.app/profile/wrongtom.bsky.social/post/3n5oaogyg3s27)
-  - I doubt I'll ever top a late 00s sighting of Lovefoxxx from CSS vehemently protesting about the instant coffee that whatshisname out of the Klaxons was trying to buy in the Dalston branch of Sainsbury's
-- Brooke! (Mox) (@moxsully.bsky.social) · 14 likes · [post](https://bsky.app/profile/moxsully.bsky.social/post/3n5ooripps22g)
-  - If I click on a link and watch a web page load and the web page works fine but then that web page instantly sends me to the app store to download an app I should legally be allowed to perform The Cask of Amontillado on that web dev
-- lazsoft.bsky.social (@lazsoft.bsky.social) · 13 likes · [post](https://bsky.app/profile/lazsoft.bsky.social/post/3n5nvurzdjk2x)
-  - CHATTY, is runnin smooth again! Fixed the drawing in the chat bubble 2day, no more acciden. dot on the 1st click etc... #BuildInPublic #IndieDev #WebDev #DevLog #SoftwareEngineering #Coding #OS #WebDesign #GUI #gamedev #Xmas #個人開発 #ゲーム開発 #プログラミング #クリスマス #雪 #Programmieren…
-- Hive (@hiveapp.bsky.social) · 9 likes · [post](https://bsky.app/profile/hiveapp.bsky.social/post/3n5nazm43ys2d)
-  - To make Hive even better, we are bringing you an all-in-one bot designed to take on Mee6. More images are coming as the features are revealed. #indiedev #WebDev
-- morgan ♡ (@morganvoisin.dev) · 6 likes · [post](https://bsky.app/profile/morganvoisin.dev/post/3n5pa2lo4fk2p)
-  - another project almost across the finish line. support v2 is becoming a reality, built from the ground up over a very intense weekend and plenty of late nights. #indiedev #webdev #linux #buildinpublic #freelance
-- Gogledd the Otter (@gogledd.bsky.social) · 5 likes · [post](https://bsky.app/profile/gogledd.bsky.social/post/3n5oosoq5l22f)
-  - Been making a website for myself and my synthesisers lately. Getting oddly engrossed in learning how to code this infernal thing, even if I hate every line of CSS and HTML I have to do.:P When ready, it shall be the new home of Dwyfor Tech, including the storefront. Bye bye…
-- AI World (@aiworldtools.bsky.social) · 5 likes · [post](https://bsky.app/profile/aiworldtools.bsky.social/post/3n5ngm4oftc2s)
-  - Loved those viral laser-projected stick-figure wall games, but didn't want to buy $500+ laser hardware? Turn any wall into a neon stick-figure arena right in your browser (Live Camera AR, Room Photo edge-mapping, or mini-projector mode): wallstage-ai.apps.grok.bot #gamedev…
+- soppy foppy (@ribbon.dog) · 62 likes · [post](https://bsky.app/profile/ribbon.dog/post/3n5rgzoodgk2h)
+  - the person who made Triple-A Minesweeper made a css framework to intentionally make your website look like it's cuck coded slop
+- Ana Tudor (@anatudor.bsky.social) · 28 likes · [post](https://bsky.app/profile/anatudor.bsky.social/post/3n5qfws75bs2e)
+  - CSS now has a... what?! 👀 #CSS
+- Scott Tolinski (@tolin.ski) · 20 likes · [post](https://bsky.app/profile/tolin.ski/post/3n5qogvezjs2s)
+  - Firefox 159 shipped CSS scroll(). Send your agent this prompt ↓ Where could CSS scroll() replace JS? Find progress bars or animations driven by scroll events. Link to the code and explain which to change or keep and why. No edits yet.
+- a slug🍚🐝🌱🦌💽🫙🚉 (@drunk.moe) · 20 likes · [post](https://bsky.app/profile/drunk.moe/post/3n5pkjyl3jc2n)
+  - thanks for trying to block me from copying and pasting commands on your ai generated posts that have code blocks you idiots, also thanks for naming the js and css that block it 'anti-scrape' makes my life really easy
+- nono🔜MAGFest (@notnonoe.bsky.social) · 12 likes · [post](https://bsky.app/profile/notnonoe.bsky.social/post/3n5rjcrmkjs27)
+  - i'm sad so i'm learning how to mess with css code again
+- 𝕍𝕚 | 🧡💚 𝚍𝚎𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎 (@vienvi.bsky.social) · 12 likes · [post](https://bsky.app/profile/vienvi.bsky.social/post/3n5qifmm7l22w)
+  - A friend is helping me make a BKDK-themed ao3 site skin and it looks so cool?? If anyone is interested once it's ready, I'd be happy to share the CSS!!
+- Stef Walter (@stephaniewalter.bsky.social) · 12 likes · [post](https://bsky.app/profile/stephaniewalter.bsky.social/post/3n5qfi2zrsf2p)
+  - Here's a little wrap up of a couple of new things coming to the web and to CSS, from the Chrome team. I really like the customizable select listbox, it’s something we often need in enterprise UX.
+- Hive (@hiveapp.bsky.social) · 12 likes · [post](https://bsky.app/profile/hiveapp.bsky.social/post/3n5pwckyw3s2v)
+  - You can now import your Discord server into Hive. Paste your server template link, untick anything you don't want, and your channels, roles and permissions come across. Then just invite your people. It all runs in your browser: hiveapp.site #IndieDev #WebDev
 
 ### atproto and Bluesky
 
-- ændra. (@aendra.com) · 56 likes · [post](https://bsky.app/profile/aendra.com/post/3n5ny54tgmk2i)
-  - Doing a quick tally of everything I've supported via @shoots.green and looks like I've donated around $1800 USD to various ATProto-related projects over the last two years, mostly from News Feed promoted post earnings.
-- Brittany Ellich (@brittanyellich.com) · 50 likes · [post](https://bsky.app/profile/brittanyellich.com/post/3n5mvgwrmy226)
-  - Is anyone using the Paperclip app? paperclip.ing I've got the local version going and I REALLY like it. Working on an atproto plugin for storing agent identity/docs/etc. on atproto 👀
-- Brookie (@brookie.blog) · 45 likes · [post](https://bsky.app/profile/brookie.blog/post/3n5ojotcbgw2v)
-  - hi! please post about anything other than atproto on redth.at
-- Marius Kimmina (@mariuskimmina.com) · 32 likes · [post](https://bsky.app/profile/mariuskimmina.com/post/3n5neigl6w227)
-  - Setup a recurring contribution to @colibri.social and I am slowly moving all my discord activity over to it. Amazing project 💜
-- Trezy (@trezy.codes) · 21 likes · [post](https://bsky.app/profile/trezy.codes/post/3n5on23pm4s2x)
-  - Hey #atproto, has anybody been thinking about a family-friendly PDS (e.g. allowing users under 13, parental controls, etc)? I'm thinking about this for @birb.house games. I want to be able to save user data to their account, but I also want to be able to support younger kiddos.…
-- Alex Garcia (@alexgarcia.xyz) · 21 likes · [post](https://bsky.app/profile/alexgarcia.xyz/post/3n5mzyvputc27)
-  - well that worked extremely well I'm working on a "gateway" that sits between your scripts and your PDS to give scope-able, revokable, expire-able API keys for ATProto records (bsky posts, tangled stars, dbshare databases, etc) no more app passwords!
-- Guido X Jansen (@gui.do) · 16 likes · [post](https://bsky.app/profile/gui.do/post/3n5oy7o45vc2p)
-  - We need a modern version of this book but about why mom and dad are selfhosting their PDS. (but without it being a Microsoft ad like this one is....)
-- Jake Gold (@jacob.gold) · 11 likes · [post](https://bsky.app/profile/jacob.gold/post/3n5o57ff2ik22)
-  - Keep getting signed out of the Bluesky webapp. Hopefully it's just me and not an app or PDS problem. Always reminds me just how bad these bugs are because each time I'm tempted to just stop using the app entirely. I might trade a day of unplanned downtime vs a sign out bug. FYI…
+- jared (@awarm.space) · 90 likes · [post](https://bsky.app/profile/awarm.space/post/3n5qjv2thn22b)
+  - An internet new year intention: I want to be a better participant in the atmosphere, write more, respond more, show up more but/and I want to get waay out of the atproto niche, I want to talk about books and games and econ and game theory and photography, and make new friends
+- patak (@patak.dev) · 83 likes · [post](https://bsky.app/profile/patak.dev/post/3n5qh7xa6v22v)
+  - I just grabbed my @atmosphereconf.org 2027 ticket! This year in Vancouver was so inspiring. We need a better internet, and the atproto community makes me hopeful that change is in the air. See you in Amsterdam!
+- Rudy Fraser (@rude1.blacksky.team) · 79 likes · [post](https://bsky.app/profile/rude1.blacksky.team/post/3n5qype4rjs2q)
+  - Hubble + rsky-wintermute is how I'm able to stand up a full, Bluesky-compatible appview in ~5 days, shoving 48M accounts into a very big postgres database with aggregate counts. I was going to do a blog about this but I probably won't. In any case, it's fairly trivial if you…
+- zeu (@zeu.dev) · 53 likes · [post](https://bsky.app/profile/zeu.dev/post/3n5pi3qom72ns)
+  - rip to an atproto og
+- Alex McRoberts (@alex.mcroberts.me) · 45 likes · [post](https://bsky.app/profile/alex.mcroberts.me/post/3n5r7niz4kk2z)
+  - Getting close to a time when we can ask: Did you see the post on @bsky.app about the @leaflet.pub article in @standard-reader.app that included the @grain.social gallery that was on @redth.at about all the @colibri.social users meeting at @atmosphereconf.org? AT Proto *all the…
+- kazusa (@okami.mom) · 36 likes · [post](https://bsky.app/profile/okami.mom/post/3n5qu32jras2b)
+  - that atproto "decentralized computing" thing is gonna quickly experience all of the pain that ethereum node hosters go thru every day
+- Grace (@gracekind.net) · 31 likes · [post](https://bsky.app/profile/gracekind.net/post/3n5qqqwgtlslz)
+  - Reminder in @impro.social if the Bluesky AppView isn’t working you can switch to another one in Advanced Settings! (Posted with Eurosky)
+- Witchcraft Systems (@witchcraft.systems) · 31 likes · [post](https://bsky.app/profile/witchcraft.systems/post/3n5plr4cb5f2c)
+  - You can now join.witchcraft.systems
 
